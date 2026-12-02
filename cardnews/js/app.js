@@ -24,9 +24,11 @@
     const right = last ? '<span class="swipe">SAVE ✓</span>' : `<span class="swipe">${i === 0 ? 'SWIPE' : 'NEXT'} ${ARROW}</span>`;
     if (c.t === 'cover') {
       const ph = iss.photo;
-      const scene = ph ? `<img src="${ph.src}" alt="" style="object-position:${ph.pos || '50% 50%'}${ph.zoom ? `;transform:scale(${ph.zoom});transform-origin:${ph.pos || '50% 50%'}` : ''}">` : SC[iss.id]();
+      const scene = !ph ? SC[iss.id]()
+        : ph.cutout ? `<div class="cut-bg"></div><div class="cut-floor"></div><img class="cut" src="${ph.src}" alt="">`
+        : `<img src="${ph.src}" alt="" style="object-position:${ph.pos || '50% 50%'}${ph.zoom ? `;transform:scale(${ph.zoom});transform-origin:${ph.pos || '50% 50%'}` : ''}">`;
       const labels = ((ph && ph.labels) || c.labels || []).map((l) => `<span class="dchip" style="left:${l.x}px;top:${l.y}px">${l.t}${l.s ? `<small>${l.s}</small>` : ''}</span>`).join('');
-      return `<section class="card cover${c.lt && !ph ? ' lt' : ''}${ph ? ' photo' : ''}" data-t="${iss.id}"><div class="scene">${scene}</div><div class="scrim"></div>${labels}
+      return `<section class="card cover${(c.lt && !ph) || (ph && ph.cutout) ? ' lt' : ''}${ph ? ' photo' : ''}${ph && ph.cutout ? ' cutout' : ''}" data-t="${iss.id}"><div class="scene">${scene}</div><div class="scrim"></div>${labels}
         <div class="inner">${top}<div class="cv-body"><span class="cv-chip">${c.chip}</span><h2 class="cv-h">${c.h}</h2><p class="cv-sub">${c.sub}</p></div>
         <footer class="foot"><span class="src">${ph ? 'PHOTO · ' + ph.credit : 'ILLUSTRATION · TREND BRIEF'}</span>${right}</footer></div></section>`;
     }

@@ -442,3 +442,10 @@
 .cover.photo .scene::after{content:"";position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.7),rgba(0,0,0,.35) 55%,transparent)}
 .cover.photo .scrim{height:66%;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--ink) 55%,transparent) 28%,color-mix(in srgb,var(--ink) 92%,transparent) 58%,var(--ink) 100%)}
 .cover.photo .foot .src{max-width:720px;white-space:normal}
+
+/* product cut-out covers (transparent PNG on a set) */
+.cover.cutout .scene::after{display:none}
+.cover .scene .cut-bg{position:absolute;inset:0;background:radial-gradient(ellipse 75% 50% at 50% 36%,#FFF1F4 0%,#FFC9D5 55%,#F7A3B8 100%)}
+.cover .scene .cut-floor{position:absolute;left:0;right:0;top:700px;bottom:0;background:linear-gradient(#6B2038,#2A0F18 60%)}
+.cover .scene .cut-floor::before{content:"";position:absolute;left:50%;top:-14px;width:620px;height:60px;margin-left:-310px;border-radius:50%;background:rgba(20,5,10,.45);filter:blur(10px)}
+.cover .scene img.cut{position:absolute;left:50%;top:150px;width:800px;height:auto;transform:translateX(-50%);object-fit:contain;filter:drop-shadow(0 30px 28px rgba(42,15,24,.4))}
