@@ -21,14 +21,11 @@
 
 ## 표지 사진
 
-- 메인 표지(`out/hyrox_01.png`)는 실제 HYROX 경기 사진이에요.
-  - 사진: "Stockholm HYROX lunges"
-  - 작가: HybridFitty / Wikimedia Commons
-  - 라이선스: CC BY 4.0, 크롭·텍스트 추가
-  - 원본: https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg
-- 같은 크레딧이 표지 상단과 `caption.md`에 들어가 있어요.
-- 그래픽 표지는 `out/hyrox_01g.png`로 함께 남겨뒀어요.
-- 다른 사진으로 바꾸려면 `photos/cover.jpg`를 덮어쓰고 `cards.html`의 크레딧과 `--focus` 위치를 고친 뒤 `node render.js`를 실행해요.
+- **메인 표지(`out/hyrox_01.png`):** 2026년 5월 AirAsia 하이록스 인천 대회 출발 게이트 사진이에요. 하이록스 코리아 보도자료 사진이고, [우리일보 게재 기사](https://wooriilbo.com/news/article.html?no=100560)에서 가져왔어요.
+- **대체 사진(`photos/cover_alt.jpg`):** 출발 아치를 달려 나오는 장면이에요. 기사에 "사진=하이록스 제공"으로 실린 사진이고, [한스경제 기사](https://www.hansbiz.co.kr/news/articleView.html?idxno=837473)에서 가져왔어요. 쓰려면 `photos/cover.jpg`에 덮어쓰고 `node render.js`를 실행하면 돼요.
+- **그래픽 표지:** `out/hyrox_01g.png`로 남겨뒀어요.
+- **저작권:** 두 사진 모두 주최 측이 언론에 제공한 사진이라 저작권은 하이록스 측에 있어요. 출처 표기는 사용 허락이 아니어서, 권리자가 요청하면 내려야 해요.
+- **초상권:** 일반 참가자 얼굴이 보여요. 연예인이 나온 사진(결승선 포즈)은 초상권 문제로 뺐어요.
 
 계정명·호수는 `cards.html`에서 `TREND BRIEF`, `NO.01`을 찾아 바꾸면 됩니다.
 폰트는 모두 SIL OFL 라이선스(Pretendard, Anton, IBM Plex Mono)라 상업적 사용 가능.
