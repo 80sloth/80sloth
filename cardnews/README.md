@@ -1,0 +1,36 @@
+# TREND BRIEF 12월 카드뉴스 6편
+
+인스타그램 캐러셀(1080×1350, 4:5) 38장과, 같은 카드를 넘기고 눌러보는 웹 뷰어.
+
+| 주제 | 장수 | 인터랙션 (웹) | PNG |
+|---|---|---|---|
+| 서울 등산 | 7 | 대여 바구니 합계, "나도 빌릴 수 있을까" 퀴즈, 체크리스트 | `out/hiking/` |
+| 잠실 크리스마스 마켓 | 7 | 오늘 기준 운영 기간 바, 예약 오픈 카운트다운, 입장 방법 선택 | `out/market/` |
+| 멜론 1위 AI 노래 | 7 | 1위까지 타임라인, 사람/AI 역할 펼치기, 저작권 아코디언 | `out/aisong/` |
+| 와플대학 모찌시트 | 5 | 단면 비교 슬라이더 | `out/waffle/` |
+| 크리스마스 케이크 예약 | 6 | 예약가/할인율 정렬 막대, 마감 D-day, 예산 슬라이더 | `out/cake/` |
+| 붕어빵 | 6 | 개당 가격 계산기, 내 첫 붕어빵 인증 카드 만들기 | `out/boong/` |
+
+- 업로드용 이미지: `out/<주제>/01.png ~` (PNG는 2026.12.02 기준으로 날짜·D-day가 고정돼 있어요)
+- 캡션·해시태그: `out/<주제>/caption.txt`
+- 한눈에 보기: `out/sheets/<주제>.png`
+- 레퍼런스 분석: `STYLE_GUIDE.md`, 사실 확인 메모: `RESEARCH.md`
+
+## 파일 구조
+
+- `index.html` 웹 뷰어 (Artifact 게시용이라 `<html>` 골격 없이 본문만 있어요)
+- `css/cards.css` 카드 디자인 시스템과 주제별 색
+- `js/issues.js` 모든 카드 문구·데이터·캡션·출처 (문구 수정은 여기서)
+- `js/scenes.js` 표지 일러스트 (SVG)
+- `js/app.js` 뷰어와 인터랙션, `?export=<주제>` 출력 모드
+- `render.js` PNG 다시 뽑기: `node render.js` 또는 `node render.js cake boong`
+
+## 표지를 실제 사진으로 바꾸기
+
+1. 저작권자에게 허락받은 사진(또는 직접 찍은 사진)을 `photos/<주제>/cover.jpg`로 저장해요.
+2. `js/issues.js`에서 해당 주제에 `photo: 'photos/<주제>/cover.jpg', credit: '@계정'`을 추가해요.
+3. `node render.js <주제>`를 실행하면 일러스트 대신 사진 표지가 나와요. 하단 그라데이션과 헤드라인 위치는 그대로예요.
+
+## 폰트
+
+Pretendard, Anton, IBM Plex Mono 모두 SIL OFL 라이선스라 상업적으로 써도 돼요.

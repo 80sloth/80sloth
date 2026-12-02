@@ -1,0 +1,90 @@
+<title>TREND BRIEF 카드뉴스</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="css/cards.css">
+<style>
+/* VOICE everyday: a magazine's Instagram desk, six issues to flip through
+   IDEA the phone carousel itself: swipe the real cards and tap their live parts
+   PICTURE the current card at full size, its issue's colours flooding the page
+   COLOUR each issue's own paper, ink and accent; the page ground follows the open issue
+   TYPE Pretendard throughout, Anton for figures inside the cards
+   LAYOUT laptop: carousel left, caption and fact notes right; phone: tabs, carousel, notes */
+:root{color-scheme:light dark;--i-ink:#0E1210;--i-paper:#EDF0E4;--i-accent:#C8F23C;--i-on:#F2F4EC;--bg:light-dark(var(--i-paper),var(--i-ink));--fg:light-dark(var(--i-ink),var(--i-on));--mu:color-mix(in srgb,var(--fg) 68%,var(--bg));--ln:color-mix(in srgb,var(--fg) 18%,transparent);--pn:color-mix(in srgb,var(--fg) 5%,var(--bg))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Pretendard",system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased;transition:background-color .35s,color .35s}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hd{padding-block:22px 4px}
+.hd-in,.wrap{max-width:1240px;margin:0 auto}
+.hd h1{margin:0;font-size:clamp(26px,3.2vw,40px);line-height:1.08;letter-spacing:-.035em;font-weight:880}
+.hd p{margin:6px 0 0;color:var(--mu);font-size:15px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:16px 0 6px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ln);color:var(--fg);text-decoration:none;font-weight:750;font-size:15px;white-space:nowrap}
+.tab i{width:10px;height:10px;border-radius:50%;background:var(--d);box-shadow:0 0 0 1.5px color-mix(in srgb,var(--fg) 25%,transparent)}
+.tab:hover{border-color:var(--fg)}
+.tab[aria-current=page]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tab:focus-visible,.nb:focus-visible,.copy:focus-visible{outline:3px solid var(--i-accent);outline-offset:2px}
+main{padding-block:14px 56px}
+.wrap{display:grid;gap:28px}
+@media(min-width:900px){.wrap{grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:56px;align-items:start}.viewer{position:sticky;top:16px}}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:14px;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.cbox{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:var(--i-ink)}
+.cbox>.card{position:absolute;left:0;top:0;transform-origin:0 0;transform:scale(var(--s,.45))}
+.ctrl{display:flex;align-items:center;gap:12px;margin-top:14px}
+.nb{width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid var(--fg);background:none;color:var(--fg);display:grid;place-items:center;cursor:pointer}
+.nb:hover:not(:disabled){background:var(--fg);color:var(--bg)}
+.nb:disabled{opacity:.28;cursor:default}
+.nb svg{width:20px;height:20px}
+.dots{flex:1;display:flex;gap:6px;justify-content:center;align-items:center}
+.dots span{width:8px;height:8px;border-radius:4px;background:var(--ln);transition:width .25s,background .25s}
+.dots span.on{width:22px;background:var(--fg)}
+.count{font-variant-numeric:tabular-nums;font-weight:750;font-size:15px;min-width:44px;text-align:center}
+.hint{margin:12px 0 0;font-size:15px;color:var(--mu);min-height:3.1em}
+.side h2{margin:0;font-size:clamp(24px,2.6vw,34px);line-height:1.15;letter-spacing:-.03em;font-weight:850}
+.blurb{margin:10px 0 0;color:var(--mu);font-size:17px}
+.panel{margin-top:20px;border:1.5px solid var(--ln);border-radius:14px;padding:16px 18px;background:var(--pn)}
+.panel h3{margin:0 0 10px;font-size:15px;font-weight:850;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cap{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.65;margin:0;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--fg);color:var(--bg);font:inherit;font-weight:800;font-size:14px;cursor:pointer;white-space:nowrap}
+.panel ul{margin:0;padding-left:18px}
+.panel li{margin:6px 0;font-size:15px}
+.panel a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+.foot-note{margin-top:18px;font-size:13px;color:var(--mu)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.export{background:#222}
+.export #xp{display:flex;flex-direction:column;gap:40px;padding:40px;align-items:flex-start}
+</style>
+
+<header class="hd band"><div class="hd-in">
+  <h1>TREND BRIEF</h1>
+  <p>12월 카드뉴스 6편. 넘겨보고, 표시된 카드는 눌러보세요.</p>
+  <nav class="tabs" id="tabs" aria-label="주제"></nav>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <section class="viewer" aria-roledescription="carousel" aria-label="카드뉴스">
+    <div class="track" id="track"></div>
+    <div class="ctrl">
+      <button class="nb" id="prev" aria-label="이전 카드"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <span class="count" id="count" aria-live="polite">1 / 7</span>
+      <button class="nb" id="next" aria-label="다음 카드"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7.5 4l6 6-6 6"/></svg></button>
+    </div>
+    <p class="hint" id="hint"></p>
+  </section>
+  <aside class="side">
+    <h2 id="iss-title"></h2>
+    <p class="blurb" id="iss-blurb"></p>
+    <div class="panel"><h3>인스타 캡션<button class="copy" id="copy">캡션 복사</button></h3><pre class="cap" id="cap"></pre></div>
+    <div class="panel"><h3>올리기 전 확인할 것</h3><ul id="checks"></ul></div>
+    <div class="panel"><h3>출처</h3><ul id="srcs"></ul></div>
+    <p class="foot-note">표지는 일러스트예요. 직접 찍은 사진으로 바꾸면 레퍼런스 계정처럼 사진 표지가 돼요. 인스타 업로드용 PNG는 저장소 cardnews/out 폴더에 있어요.</p>
+  </aside>
+</div></main>
+
+<script src="js/scenes.js"></script>
+<script src="js/issues.js"></script>
+<script src="js/app.js"></script>
