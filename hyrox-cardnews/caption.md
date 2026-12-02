@@ -21,7 +21,8 @@
 
 출처: HYROX 공식 홈페이지·룰북, Athletech News, Inc., Fortune, Red Bull, Box Life Magazine, 한스경제, 골든타임즈, 파이낸셜투데이 (2026.12 기준)
 
-(사진 표지 사용 시) 📸 Photo by @선수_계정 — 허락 받고 사용했어요
+📸 표지 사진: HybridFitty / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가
+https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg
 
 #하이록스 #HYROX #하이록스서울 #하이브리드트레이닝 #피트니스레이스 #러닝 #러닝크루 #오운완 #운동트렌드 #카드뉴스
 

@@ -19,12 +19,16 @@
 | 라벨 | IBM Plex Mono 대문자 (섹션 번호·출처·페이지) |
 | 프레임 | 상단: 매체명 + 페이지 / 하단: 출처 + NEXT — 모든 카드 공통 |
 
-## 사진 표지 버전 (`out/hyrox_01b.png`)
+## 표지 사진
 
-1. **저작권자에게 사용 허락 먼저.** 선수 사진도 저작권은 보통 촬영자에게 있어요. 태그만으로는 사용 허락이 되지 않아요.
-2. 사진을 `photos/cover.jpg`로 저장해요. 세로 사진이 좋고, 인물은 위쪽 절반에 오게 해주세요.
-3. `cards.html`에서 `@선수_계정`을 실제 크레딧으로 바꾸고, 인물 위치는 `--focus: 50% 30%`로 조절해요.
-4. `node render.js`를 실행한 뒤, 업로드할 때 `hyrox_01.png` 대신 `hyrox_01b.png`를 쓰면 돼요.
+- 메인 표지(`out/hyrox_01.png`)는 실제 HYROX 경기 사진이에요.
+  - 사진: "Stockholm HYROX lunges"
+  - 작가: HybridFitty / Wikimedia Commons
+  - 라이선스: CC BY 4.0, 크롭·텍스트 추가
+  - 원본: https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg
+- 같은 크레딧이 표지 상단과 `caption.md`에 들어가 있어요.
+- 그래픽 표지는 `out/hyrox_01g.png`로 함께 남겨뒀어요.
+- 다른 사진으로 바꾸려면 `photos/cover.jpg`를 덮어쓰고 `cards.html`의 크레딧과 `--focus` 위치를 고친 뒤 `node render.js`를 실행해요.
 
 계정명·호수는 `cards.html`에서 `TREND BRIEF`, `NO.01`을 찾아 바꾸면 됩니다.
 폰트는 모두 SIL OFL 라이선스(Pretendard, Anton, IBM Plex Mono)라 상업적 사용 가능.
