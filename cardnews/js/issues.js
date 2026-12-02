@@ -20,7 +20,7 @@ window.TB = (() => {
   const SUM = (title, items, save, sub, src) => `${K('SUMMARY', '3줄 요약')}${H(title)}
     <ol class="sum">${items.map((t, i) => `<li data-n="${i + 1}">${t}</li>`).join('')}</ol>
     <div class="save">${ICON.mark}<div><b>${save}</b><span>${sub}</span></div></div>
-    {{NEXT}}<p class="srcs">${src}</p>`;
+    <p class="srcs push">${src}</p>`;
   const RV = (head, body, open, small) => `<div class="rv${open ? ' open' : ''}" role="button" tabindex="0" aria-expanded="${open ? 'true' : 'false'}"><div class="rv-h"><span>${head}${small ? `<small>${small}</small>` : ''}</span><span class="plus" aria-hidden="true">+</span></div><div class="rv-b"><div><p>${body}</p></div></div></div>`;
 
   /* cross-section of a folded waffle, with or without the mochi sheet */
