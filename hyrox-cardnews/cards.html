@@ -218,6 +218,26 @@
   .next .l { font-family: "Plex Mono", "Pretendard"; font-weight: 600; font-size: 22px; letter-spacing: .06em; }
   .next .t { font-size: 40px; font-weight: 820; letter-spacing: -0.045em; margin-top: 8px; }
   .sources { font-size: 18px; line-height: 1.5; color: var(--muted); font-weight: 500; margin-top: 22px; }
+  /* ───────── 01-B 사진 표지 (photos/cover.jpg — 저작권자 허락받은 사진만!) ───────── */
+  .pcover { padding: 0; }
+  .pcover .photo { position: absolute; inset: 0; background: repeating-linear-gradient(135deg, #1b1b1b 0 18px, #222 18px 36px); }
+  .pcover .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50% 30%); display: block; }
+  .pcover .ph { position: absolute; left: 0; right: 0; top: 300px; text-align: center; font-family: "Plex Mono", "Pretendard", monospace; font-size: 26px; line-height: 1.8; color: var(--muted-dark); letter-spacing: 0; }
+  .pcover .ph b { display: block; font-family: "Pretendard"; font-size: 40px; font-weight: 800; color: var(--on-dark); letter-spacing: -0.03em; margin-bottom: 8px; }
+  .pcover .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,14,14,.7) 0%, rgba(14,14,14,0) 16%, rgba(14,14,14,0) 34%, rgba(14,14,14,.78) 56%, #0E0E0E 74%); }
+  .pcover .inner { position: relative; height: 100%; padding: 60px 72px 56px; display: flex; flex-direction: column; }
+  .pcover .credit { align-self: flex-end; margin-top: 16px; font-family: "Plex Mono", "Pretendard", monospace; font-weight: 500; font-size: 20px; letter-spacing: .04em; background: rgba(14,14,14,.6); padding: 6px 12px; }
+  .pcover .bottom { margin-top: auto; }
+  .pcover .word { display: flex; align-items: center; gap: 22px; margin-bottom: 26px; }
+  .pcover .word .anton { font-size: 96px; line-height: .9; }
+  .pcover .word .track { flex: 1; height: 28px; }
+  .pcover .word .track .st { width: 28px; height: 28px; font-size: 0; }
+  .pcover .chips { display: flex; gap: 12px; margin-bottom: 26px; }
+  .pcover .chips span { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; padding: 8px 18px; border: 2px solid var(--line-dark); border-radius: 999px; background: rgba(14,14,14,.4); }
+  .pcover .chips span.on { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+  .pcover .headline { font-weight: 860; font-size: 108px; line-height: 1.12; letter-spacing: -0.055em; }
+  .pcover .sub { margin-top: 26px; font-size: 34px; line-height: 1.5; font-weight: 500; color: var(--muted-dark); letter-spacing: -0.02em; }
+  .pcover .sub b { color: var(--on-dark); font-weight: 700; }
 </style>
 </head>
 <body>
@@ -241,6 +261,31 @@
     <div class="sub">첫 대회 650명 → 지난 시즌 <b>150만 명</b>.<br>지금 가장 빠르게 크는 ‘피트니스 레이스’ 총정리</div>
   </div>
   <div class="foot"><span>NO.01 · 2026.12</span><span class="swipe">SWIPE <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="22" cy="22" r="20.5"/><path d="M14 22h16M24 15l7 7-7 7"/></svg></span></div>
+</section>
+
+<!-- ═════════════════ 01-B PHOTO COVER (대체 표지) ═════════════════
+     사진: photos/cover.jpg 에 넣으면 자동 적용. 인물 위치는 style="--focus: 50% 30%" 로 조절.
+     크레딧: 아래 PHOTO 줄의 계정명을 실제 저작권자로 수정. -->
+<section class="card dark pcover" id="c01b" style="--focus: 50% 30%">
+  <div class="photo">
+    <div class="ph"><b>사진 자리</b>photos/cover.jpg<br>세로 사진 · 인물은 위쪽 절반에</div>
+    <img src="photos/cover.jpg" alt="" onerror="this.remove()">
+  </div>
+  <div class="shade"></div>
+  <div class="inner">
+    <div class="top"><div class="brand"><i></i>TREND BRIEF</div><div class="meta"><span>SPORTS · TREND</span><b>01 / 10</b></div></div>
+    <div class="rule"></div>
+    <div class="credit">PHOTO © @선수_계정</div>
+    <div class="bottom">
+      <div class="word"><span class="anton">HYROX</span>
+        <div class="track"><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div></div>
+      </div>
+      <div class="chips"><span class="on">요즘 뜨는 운동</span><span>8km 러닝 + 8종목</span><span>국내 대회 2만 명</span></div>
+      <div class="headline">러닝 다음 유행,<br><span class="hl-text">하이록스</span>가 뭐길래</div>
+      <div class="sub">첫 대회 650명 → 지난 시즌 <b>150만 명</b>.<br>지금 가장 빠르게 크는 ‘피트니스 레이스’ 총정리</div>
+      <div class="foot"><span>NO.01 · 2026.12</span><span class="swipe">SWIPE <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="22" cy="22" r="20.5"/><path d="M14 22h16M24 15l7 7-7 7"/></svg></span></div>
+    </div>
+  </div>
 </section>
 
 <!-- ═════════════════ 02 WHAT ═════════════════ -->

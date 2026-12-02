@@ -15,7 +15,7 @@ const fs = require('fs');
     const el = await page.$('#' + id);
     // 콘텐츠가 카드 밖으로 넘치는지 검사
     const overflow = await el.evaluate(e => {
-      const main = e.querySelector('.main');
+      const main = e.querySelector('.main') || e;
       return { card: e.scrollHeight > e.clientHeight, main: main.scrollHeight > main.clientHeight + 1 };
     });
     if (overflow.card || overflow.main) console.warn(`⚠ ${id} overflow`, overflow);
@@ -24,7 +24,7 @@ const fs = require('fs');
   // 전체 미리보기 (5×2 그리드, 축소)
   const files = ids.map(id => 'file://' + path.join(outDir, `hyrox_${id.slice(1)}.png`));
   const sheetHtml = path.join(outDir, '_sheet.html');
-  fs.writeFileSync(sheetHtml, `<body style="margin:0;background:#1b1b1b;padding:40px;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;align-content:start">${ids.map(id => `<img src="hyrox_${id.slice(1)}.png" style="width:100%;display:block">`).join('')}</body>`);
+  fs.writeFileSync(sheetHtml, `<body style="margin:0;background:#1b1b1b;padding:40px;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;align-content:start">${ids.filter(id => /^c\d+$/.test(id)).map(id => `<img src="hyrox_${id.slice(1)}.png" style="width:100%;display:block">`).join('')}</body>`);
   const sheet = await browser.newPage({ viewport: { width: 2000, height: 400 }, deviceScaleFactor: 1 });
   await sheet.goto('file://' + sheetHtml);
   await sheet.waitForLoadState('load');
