@@ -12,10 +12,17 @@
 | GTA 6 | GTA VI 스탠더드 에디션 커버 아트 | Rockstar Games · [rockstargames.com/VI](https://www.rockstargames.com/VI) | 게임사 공식 이미지 (윗부분 크롭, 아래 배경색 확장) |
 | 개운 소비 | 이디야커피 붕어빵 액막이 키링 | 이디야커피 제공 · [인사이트](https://www.insight.co.kr/news/534258) | 브랜드 홍보 이미지 (광고 문구 아래 크롭) |
 | 근본이즘 | 아이폰 6S 플러스 | Brett Jordan / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IPhone_6s_Plus_unboxing.jpg) | CC BY 2.0 (배경 확장·텍스트 추가) |
+| 2027 연차 | 1월 달력 (**자료 사진**) | Brooke Lark (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calendar_Year_(Unsplash).jpg) | CC0 (크롭) |
+| 시급 환산 | 김밥 (**자료 사진**) | 최광모 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2015%EB%85%84_3%EC%9B%94_8%EC%9D%BC_%EB%8B%B9%EA%B7%BC%EC%9D%B4_%EB%A7%8E%EC%9D%B4_%EB%93%A4%EC%96%B4%EA%B0%84_%EA%B9%80%EB%B0%A5.jpg) | CC BY-SA 4.0 (크롭·배경 확장·텍스트 추가 → 표지도 CC BY-SA 4.0) |
+| 여행 입국비 | 여권과 서류 (**자료 사진**) | Alex Robert (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg) | CC0 (크롭·배경 확장) |
+| 새해 습관 | 노트와 커피 (**자료 사진**) | Hope House Press (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Planning_over_coffee_(Unsplash).jpg) | CC0 (크롭) |
+| 2026 결산 | 불꽃놀이 (**자료 사진**) | Vernon Raineil Cenzon (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Firework_Bouquet_(Unsplash).jpg) | CC0 (크롭) |
+| 근본이즘 5번 카드 | 와플과 커피 (비교 예시) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 (필터 연출) |
 
 ## 사용 전에 알아둘 것
 
-- **CC0 / CC BY 사진(등산·모찌시트·붕어빵·연말정산·근본이즘):** 표기한 출처만으로 쓸 수 있어요.
+- **CC0 / CC BY 사진(등산·모찌시트·붕어빵·연말정산·근본이즘·연차·여행·습관·결산):** 표기한 출처만으로 쓸 수 있어요.
+- **CC BY-SA 사진(시급 환산 김밥):** 출처와 라이선스를 적으면 쓸 수 있고, 손본 표지 이미지도 같은 CC BY-SA 4.0으로 공개되는 걸로 봐요.
 - **브랜드 공식 이미지·앨범 아트(잠실·AI 노래·케이크·GTA 6·개운 소비):** 저작권은 롯데백화점, 배스킨라빈스(비알코리아), 앨범 권리자, Rockstar Games, 이디야커피에 있어요. 출처 표기는 사용 허락이 아니에요.
   - 언론·정보 계정에서 보도 목적으로 흔히 쓰이지만, 권리자가 삭제를 요청하면 내려야 해요.
   - 걱정되면 각 브랜드 홍보팀에 사용 허락을 받는 게 가장 안전해요.

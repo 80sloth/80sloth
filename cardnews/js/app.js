@@ -224,6 +224,53 @@
       inp.addEventListener('input', upd);
       upd();
     },
+    /* 2027 leave planner: toggle bridge plans, sum leave days and days off */
+    leave(el) {
+      const ps = [...el.querySelectorAll('.plan')];
+      const upd = () => {
+        const on = ps.filter((p) => p.classList.contains('on'));
+        const used = on.reduce((s, p) => s + +p.dataset.l, 0), off = on.reduce((s, p) => s + +p.dataset.d, 0);
+        el.querySelector('.pl-l').textContent = used;
+        el.querySelector('.pl-d').textContent = off;
+        el.querySelector('.pl-x').textContent = used ? `연차 1일당 ${(off / used).toFixed(1)}일 쉬어요` : '연휴를 골라보세요';
+      };
+      ps.forEach((p) => p.addEventListener('click', () => { p.classList.toggle('on'); p.setAttribute('aria-pressed', String(p.classList.contains('on'))); upd(); }));
+      upd();
+    },
+    /* minutes of work at a given hourly wage */
+    wage(el) {
+      const inp = el.querySelector('input'), btns = [...el.querySelectorAll('.presets button')];
+      const fmt = (x) => { const m = Math.max(1, Math.round(x)); return m < 60 ? `${m}분` : `${Math.floor(m / 60)}시간${m % 60 ? ` ${m % 60}분` : ''}`; };
+      const upd = () => {
+        const w = +inp.value;
+        inp.style.setProperty('--v', ((w - inp.min) / (inp.max - inp.min)) * 100 + '%');
+        el.querySelector('.w-in').textContent = num(w);
+        el.querySelectorAll('.wl div').forEach((d) => { d.querySelector('span').textContent = fmt((+d.dataset.p / w) * 60); });
+        btns.forEach((b) => b.classList.toggle('on', +b.dataset.w === w));
+      };
+      btns.forEach((b) => b.addEventListener('click', () => { inp.value = b.dataset.w; upd(); }));
+      inp.addEventListener('input', upd);
+      upd();
+    },
+    /* 66-day habit tracker, saved on this device */
+    track(el, ctx) {
+      const key = `tb:${ctx.iss.id}:trk`, gk = `tb:${ctx.iss.id}:goal`;
+      const dots = [...el.querySelectorAll('.trk button')], goal = el.querySelector('input');
+      const saved = (!EXPORT && store.get(key) || '').split(',');
+      if (!EXPORT && store.get(gk)) goal.value = store.get(gk);
+      const upd = () => { el.querySelector('.trk-n').textContent = dots.filter((d) => d.classList.contains('on')).length; };
+      dots.forEach((d, k) => {
+        if (saved.includes(String(k))) d.classList.add('on');
+        d.addEventListener('click', () => {
+          d.classList.toggle('on');
+          d.setAttribute('aria-pressed', String(d.classList.contains('on')));
+          store.set(key, dots.map((x, j) => (x.classList.contains('on') ? j : '')).filter((x) => x !== '').join(','));
+          upd();
+        });
+      });
+      goal.addEventListener('input', () => store.set(gk, goal.value));
+      upd();
+    },
     wipe(el) {
       const inp = el.querySelector('input'), top = el.querySelector('.top-l'), div = el.querySelector('.div');
       const upd = () => { const v = inp ? inp.value : 50; top.style.clipPath = `inset(0 0 0 ${v}%)`; div.style.left = v + '%'; if (inp) inp.style.setProperty('--v', v + '%'); };

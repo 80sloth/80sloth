@@ -26,7 +26,7 @@ const HYROX_ALT = ['하이록스 카드뉴스 표지. 러닝 다음 유행, 하�
 const posts = [
   { slug: '01_hyrox', alt: HYROX_ALT, title: '러닝 다음 유행, 하이록스가 뭐길래', dir: 'hyrox-cardnews/out', files: Array.from({ length: 10 }, (_, i) => `hyrox_${String(i + 1).padStart(2, '0')}.png`), caption: hyroxCaption,
     checks: ['참가자 수는 출처마다 달라요(지난 시즌 130만~150만 명). 카드에 "주최 측 발표 기준"으로 적어뒀어요.', '일반인 완주 시간은 추정치예요.', '표지는 하이록스 인천 2026 결승선 보도 사진에서 민호·김동현만 잘라낸 거예요. 제공처 표기가 없어 권리자는 확인되지 않았어요.'] },
-  ...['hiking', 'market', 'aisong', 'waffle', 'cake', 'boong', 'tax', 'gta', 'luck', 'retro'].map((id, k) => {
+  ...['hiking', 'market', 'aisong', 'waffle', 'cake', 'boong', 'tax', 'gta', 'luck', 'retro', 'leave', 'wage', 'travel', 'habit', 'recap'].map((id, k) => {
     const x = issues.find((i) => i.id === id);
     const dir = `cardnews/out/${id}`;
     return { slug: `${String(k + 2).padStart(2, '0')}_${id}`, title: x.title, dir, files: fs.readdirSync(path.join(ROOT, dir)).filter((f) => /^\d+\.png$/.test(f)).sort(), caption: x.caption, checks: x.checks, alt: altOf(x) };
@@ -73,11 +73,13 @@ index += `
 - 하루에 여러 편을 몰아 올리기보다 하루 1편씩 같은 시간대에.
 - 설정 → 계정 상태(Account Status)에서 '추천 가능' 상태인지 가끔 확인하기.
 
-## 올리는 순서 제안
-1. 연말정산(08) · GTA 6(09): 시기가 중요해요. 연말정산은 12월 중순 전에, GTA는 출시 직후 화제가 식기 전에 올리는 게 좋아요.
-2. 케이크(06) · 잠실 마켓(03): 크리스마스 전.
-3. 액막이(10): 연말·새해 분위기에 맞춰 12월 말~1월 초.
-4. 나머지(근본이즘 11, 붕어빵, 등산, AI 노래, 모찌시트)는 시기를 덜 타요.
+## 올리는 순서 제안 (하루 1편, 같은 시간대)
+1. 지금 바로: 연말정산(08) · GTA 6(09) · 여행 입국비(14). 연말정산은 12월 중순 전에, GTA는 화제가 식기 전에.
+2. 크리스마스 전: 케이크(06) · 잠실 마켓(03).
+3. 12월 넷째 주: 2027 연차(12), 액막이(10).
+4. 12월 마지막 주: 2026 결산 퀴즈(16). 다른 편을 먼저 올린 뒤에 올려야 "이 숫자 기억나?"가 살아나요.
+5. 12월 31일~1월 1일: 66일 습관(15), 최저시급 환산(13, 1월 1일 시행).
+6. 시기를 덜 타는 편: 근본이즘(11), 붕어빵, 등산, AI 노래, 모찌시트, 하이록스.
 `;
 index += '\n## 참고\n- 카드 속 D-day·"오늘" 표시는 2026.12.02 기준이에요. 다른 날 올리면 그 날짜로 다시 뽑는 게 좋아요(잠실 2·5번, 케이크 4번, 연말정산 2번 카드).\n- 마지막 장에 다음 편 예고가 없어서 올리는 순서는 자유롭게 바꿔도 돼요.\n- 표지 사진 출처: `cardnews/photos/CREDITS.md`, `hyrox-cardnews/README.md`\n';
 fs.writeFileSync(path.join(OUT, 'README.md'), index);

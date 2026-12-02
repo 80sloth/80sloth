@@ -6,7 +6,7 @@ const fs = require('fs');
 
 const ROOT = __dirname;
 const NOW = '2026-12-02';
-const ALL = ['hiking', 'market', 'aisong', 'waffle', 'cake', 'boong', 'tax', 'gta', 'luck', 'retro'];
+const ALL = ['hiking', 'market', 'aisong', 'waffle', 'cake', 'boong', 'tax', 'gta', 'luck', 'retro', 'leave', 'wage', 'travel', 'habit', 'recap'];
 
 (async () => {
   const ids = process.argv.slice(2).length ? process.argv.slice(2) : ALL;

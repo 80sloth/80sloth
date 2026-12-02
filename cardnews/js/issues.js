@@ -715,6 +715,340 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       checks: ['519%·28%는 2026년 2월 보도(번개장터 수치)예요. 최신 수치가 아니라는 점을 카드에 적었어요.', '시세(10만 원 미만~30만 원대)는 2026년 4월 보도 기준이에요.', '5번 카드 비교 사진은 실제 아이폰 6S 사진이 아니라 필터 연출이라고 카드에 적었어요.', '표지는 아이폰 6S Plus 사진(CC BY 2.0)이에요. 아랫부분은 배경을 늘려 채웠어요.'],
       sources: [['스포츠경향 · 돌고 돌아 클래식, 2026년 MZ 소비 키워드 근본이즘 (2026.2.12)', 'https://sports.khan.co.kr/article/202602121512003/'], ['아이뉴스24(다음) · 10년 전 아이폰 다시 사는 2030 (2026.4.11)', 'https://v.daum.net/v/20260411074403864'], ['Wikipedia · iPhone 6S (지원 iOS 버전)', 'https://en.wikipedia.org/wiki/IPhone_6S'], ['비교 사진 · Fruit waffles and coffee (Unsplash), CC0', 'https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg']],
     },
+
+    /* ============ 2027 연차 설계도 ============ */
+    {
+      id: 'leave', label: '2027 연차', tag: 'HOLIDAY PLAN',
+      pal: { ink: '#0F2342', paper: '#F2F5FA', accent: '#FFD23F', on: '#F2F5FA' },
+      title: '연차 2일로 9일 쉬는 법, 2027 연차 설계도',
+      blurb: '2027년 공휴일 전체, 연차 1일당 쉬는 날 순위, 내 연차로 짜보는 연휴 플래너. 7장.',
+      cards: [
+        { t: 'cover', chip: '2027 달력', h: '연차 2일로<br><span class="hl">9일</span> 쉬는 법', sub: '2027년 공휴일과 연차 효율 순위' },
+        { t: 'dark', src: 'SOURCE · 우주항공청 2027 월력요항 (2026.6.29 발표), 위키트리 (2026.7.5)', html: `${K('2027', '숫자로 보면')}${H('2027년 쉬는 날,<br><span class="hl">숫자 4개</span>')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">119</span><span class="u">일</span><p>주 5일 직장인이 쉬는 날<br>2026년보다 하루 적어요</p></div>
+            <div class="stat"><span class="an">10</span><span class="u">번</span><p>3일 이상 이어지는 연휴</p></div>
+            <div class="stat"><span class="an">7</span><span class="u">일</span><p>대체공휴일</p></div>
+            <div class="stat"><span class="an">2</span><span class="u">개</span><p>새로 관공서 공휴일이 된 날<br>노동절 · 제헌절</p></div>
+          </div>
+          <div class="qt sm"><span>왜 하루 줄었나</span><b>설 연휴 첫날·노동절·제헌절·<br>한글날·성탄절이 토요일</b></div>` },
+        { t: 'paper', src: 'SOURCE · 우주항공청 2027 월력요항, 위키트리 (2026.7.5) · 요일은 달력 기준', html: `${K('CALENDAR', '2027 공휴일 전체')}${H('저장해둘<br><span class="hl">2027 공휴일</span>')}
+          <div class="hol">
+            <div><span class="an">1.1</span><b>신정<small>금요일</small></b></div>
+            <div><span class="an">2.6–9</span><b>설 연휴<small>설날 2.7(일) → 대체 2.9(화)</small></b></div>
+            <div><span class="an">3.1</span><b>삼일절<small>월요일</small></b></div>
+            <div class="new"><span class="an">5.1</span><b>노동절<small>토요일 → 대체 5.3(월)</small></b></div>
+            <div><span class="an">5.5</span><b>어린이날<small>수요일</small></b></div>
+            <div><span class="an">5.13</span><b>부처님오신날<small>목요일</small></b></div>
+            <div><span class="an">6.6</span><b>현충일<small>일요일 · 대체 없음</small></b></div>
+            <div class="new"><span class="an">7.17</span><b>제헌절<small>토요일 → 대체 7.19(월)</small></b></div>
+            <div><span class="an">8.15</span><b>광복절<small>일요일 → 대체 8.16(월)</small></b></div>
+            <div><span class="an">9.14–16</span><b>추석 연휴<small>화~목요일</small></b></div>
+            <div><span class="an">10.3</span><b>개천절<small>일요일 → 대체 10.4(월)</small></b></div>
+            <div><span class="an">10.9</span><b>한글날<small>토요일 → 대체 10.11(월)</small></b></div>
+            <div><span class="an">12.25</span><b>성탄절<small>토요일 → 대체 12.27(월)</small></b></div>
+            <div class="new"><span class="an">NEW</span><b>새 공휴일<small>노란 칸 · 노동절·제헌절</small></b></div>
+          </div>` },
+        { t: 'dark', src: 'CALCULATION · 2027 월력요항 기준 에디터 계산 (주 5일, 토·일 휴무)', html: `${K('RANKING', '연차 효율')}${H('연차 1일로<br><span class="hl">며칠</span> 쉴까')}
+          <div class="tb loose">
+            <div class="tb-r hot"><b>설 연휴<small>연차 1일(2.10) → 2.6~2.10</small></b><div class="tb-t"><i style="width:100%"></i><span>5.0<small>일</small></span></div></div>
+            <div class="tb-r hot"><b>노동절~어린이날<small>연차 1일(5.4) → 5.1~5.5</small></b><div class="tb-t"><i style="width:100%"></i><span>5.0<small>일</small></span></div></div>
+            <div class="tb-r hot"><b>추석<small>연차 2일(9.13·9.17) → 9.11~9.19</small></b><div class="tb-t"><i style="width:90%"></i><span>4.5<small>일</small></span></div></div>
+            <div class="tb-r"><b>부처님오신날<small>연차 1일(5.14) → 5.13~5.16</small></b><div class="tb-t"><i style="width:80%"></i><span>4.0<small>일</small></span></div></div>
+            <div class="tb-r"><b>개천절~한글날<small>연차 4일 → 10.2~10.11</small></b><div class="tb-t"><i style="width:50%"></i><span>2.5<small>일</small></span></div></div>
+            <div class="tb-r"><b>성탄절~신정<small>연차 4일 → 12.25~1.2</small></b><div class="tb-t"><i style="width:45%"></i><span>2.3<small>일</small></span></div></div>
+          </div>
+          <p class="note push">연차 1일당 쉬는 날이에요. 제헌절(7.20)·광복절(8.17)도 연차 1일이면 4일 연휴예요.</p>` },
+        { t: 'paper', hint: '쓰고 싶은 연휴를 눌러 연차를 계산해보세요', src: 'PLANNER · 2027 월력요항 기준 에디터 계산', html: `${K('PLANNER', '내 연휴 짜기', '눌러서 선택')}${H('내 연차로<br><span class="hl">며칠</span> 쉴 수 있나')}
+          <div data-mod="leave">
+            <div class="plans">
+              ${[['설 연휴', '2.6~2.10', 1, 5, 1], ['노동절~어린이날', '5.1~5.5', 1, 5, 1], ['부처님오신날', '5.13~5.16', 1, 4], ['제헌절', '7.17~7.20', 1, 4], ['광복절', '8.14~8.17', 1, 4], ['추석', '9.11~9.19', 2, 9, 1], ['개천절~한글날', '10.2~10.11', 4, 10], ['성탄절~신정', '12.25~1.2', 4, 9]].map(([n, d, l, o, on]) => `<div class="plan${on ? ' on' : ''}" role="button" tabindex="0" aria-pressed="${on ? 'true' : 'false'}" data-l="${l}" data-d="${o}"><b>${n}</b><span>${d}</span><em>연차 ${l} → ${o}일</em></div>`).join('')}
+            </div>
+            <div class="pl-read"><span class="an"><b class="pl-l">4</b><small>일 써서</small></span><span class="an"><b class="pl-d">19</b><small>일 쉼</small></span><p><span>선택한 연휴 합계</span><b class="pl-x">연차 1일당 4.8일 쉬어요</b></p></div>
+          </div>` },
+        { t: 'dark', src: 'SOURCE · 위키트리 (2026.7.5), 근로기준법 (5인 이상 사업장 공휴일 유급휴일)', html: `${K('CHECK', '알아둘 것')}${H('달력만 보면<br><span class="hl">놓치는</span> 것')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>노동절·제헌절도 대체공휴일</b><p>관공서 공휴일이 되면서 토요일과 겹쳐도 <strong>월요일에 쉬어요</strong>(5.3, 7.19).</p></div></li>
+            <li><span class="n">2</span><div><b>현충일은 대체 없음</b><p>6.6이 일요일이지만 <strong>대체공휴일 대상이 아니에요</strong>.</p></div></li>
+            <li><span class="n">3</span><div><b>5인 미만 사업장은 달라요</b><p>공휴일 유급휴일은 5인 이상 사업장 기준이에요. 회사 규정을 확인하세요.</p></div></li>
+          </ol>
+          <div class="ask">${ICON.chat}<div><b>2027년, 가장 기대되는 연휴는?</b><span>추석 9일? 10월 10일? 댓글로 알려주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('2027 연차,<br>이것만 기억하세요', ['직장인 쉬는 날 119일, 3일 이상 연휴 10번', '효율 1위는 설(2.10)·노동절~어린이날(5.4), 연차 1일로 5일', '추석은 연차 2일(9.13·9.17)이면 9일 연휴'], '연차 신청할 때 꺼내보기', '같은 팀 동료에게 보내주세요', '출처: 우주항공청 2027 월력요항(2026.6.29), 위키트리(2026.7.5). 연차 효율은 주 5일 기준 에디터 계산이에요.') },
+      ],
+      caption: `연차 2일로 9일 쉬는 법, 2027 연차 설계도 🗓️
+
+2027년 공휴일이 나왔어요. 주 5일 직장인 기준 쉬는 날은 119일, 3일 이상 연휴는 10번이에요.
+노동절·제헌절이 관공서 공휴일이 되면서 대체공휴일도 생겼고요.
+
+✔️ 2027 공휴일·대체공휴일 한 장 정리
+✔️ 연차 1일당 쉬는 날 순위 (1위는 연차 1일로 5일)
+✔️ 추석은 연차 2일(9.13·9.17)이면 9일 연휴
+✔️ 내 연차로 연휴 짜보는 플래너
+
+📌 연차 신청할 때 다시 보려면 저장해두세요.
+같은 팀 동료에게 보내면 연차 겹치기 전에 정할 수 있어요.
+
+* 5인 미만 사업장은 공휴일 유급휴일 적용이 달라요. 회사 규정을 확인하세요.
+출처: 우주항공청 2027 월력요항(2026.6.29), 위키트리(2026.7.5)
+
+#2027공휴일 #황금연휴 #연차 #직장인 #2027달력`,
+      checks: ['공휴일·대체공휴일 날짜는 월력요항을 정리한 기사(위키트리 2026.7.5) 기준이에요. 부처님오신날 5.13은 음력 계산 사이트로 확인했어요.', '연차 효율 순위와 플래너는 주 5일(토·일 휴무) 기준 에디터 계산이에요.', '임시공휴일은 아직 없어요. 지정되면 카드를 다시 뽑아야 해요.', '노동절·제헌절이 관공서 공휴일이 된 시점은 기사에 "올해부터"로만 나와 카드엔 연도를 적지 않았어요.'],
+      sources: [['위키트리 · 황금연휴만 무려 10번, 2027년 달력 (2026.7.5)', 'https://www.wikitree.co.kr/articles/1143707'], ['파이낸셜뉴스 · 2027 월력요항 (2026.6.30)', 'https://www.fnnews.com/news/202606300006323866'], ['달력 · 2027년 부처님오신날 (음력 4월 8일)', 'https://dallyeok.com/holiday/buddha/2027/']],
+    },
+
+    /* ============ 최저시급 환산 ============ */
+    {
+      id: 'wage', label: '시급 환산', tag: 'MIN WAGE',
+      pal: { ink: '#0E1328', paper: '#EEF1FA', accent: '#6E97FF', on: '#EEF1FA' },
+      title: '시급 1만 700원, 김밥 한 줄은 22분',
+      blurb: '2027년 최저시급으로 환산한 서울 점심값과 연말 물가. 내 시급을 넣어보는 계산기까지. 6장.',
+      cards: [
+        { t: 'cover', chip: '2027 최저임금', h: '시급 1만 700원,<br>김밥 한 줄은 <span class="hl">22분</span>', sub: '내년 최저시급으로 환산한 서울 점심값' },
+        { t: 'dark', src: 'SOURCE · 최저임금위원회 의결(2026.7.14), 고용노동부 고시, 위키트리 (2026.11.17)', html: `${K('2027', '내년 최저임금')}${H('내년 최저시급,<br><span class="hl">1분에 178원</span>')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">10,700</span><span class="u">원</span><p>2027년 시급<br>올해보다 380원(3.7%) ↑</p></div>
+            <div class="stat"><span class="an">223.6</span><span class="u">만 원</span><p>월 환산액<br>주 40시간 · 월 209시간</p></div>
+            <div class="stat"><span class="an">178</span><span class="u">원</span><p>1분에 버는 돈</p></div>
+            <div class="stat"><span class="an">1.1</span><span class="u">부터</span><p>2027년 1월 1일 적용</p></div>
+          </div>
+          <div class="qt sm"><span>환산하면</span><b>최저 월급으로 서울 김밥 570줄</b><p>2,236,300원 ÷ 3,923원 (2026년 9월 서울 평균)</p></div>` },
+        { t: 'paper', src: 'SOURCE · 한국소비자원 참가격 서울 평균 (2026.9) via 위키트리·뉴시스 · 시급 10,700원 기준 계산', html: `${K('LUNCH', '점심 한 끼')}${H('서울 점심,<br>몇 분 <span class="hl">일한 값</span>일까')}
+          <div class="tb">
+            <div class="tb-r hot"><b>김밥<small>3,923원</small></b><div class="tb-t"><i style="width:18%"></i><span>22<small>분</small></span></div></div>
+            <div class="tb-r"><b>자장면<small>7,808원</small></b><div class="tb-t"><i style="width:37%"></i><span>44<small>분</small></span></div></div>
+            <div class="tb-r"><b>김치찌개 백반<small>8,846원</small></b><div class="tb-t"><i style="width:42%"></i><span>50<small>분</small></span></div></div>
+            <div class="tb-r"><b>칼국수<small>10,038원</small></b><div class="tb-t"><i style="width:47%"></i><span>56<small>분</small></span></div></div>
+            <div class="tb-r"><b>비빔밥<small>12,000원</small></b><div class="tb-t"><i style="width:56%"></i><span>1<small>시간</small> 7<small>분</small></span></div></div>
+            <div class="tb-r"><b>삼겹살 200g<small>21,321원</small></b><div class="tb-t"><i style="width:100%"></i><span>2<small>시간</small></span></div></div>
+          </div>
+          <p class="note push">2026년 9월 서울 평균 가격을 2027년 최저시급(1만 700원)으로 나눈 값이에요.</p>` },
+        { t: 'dark', hint: '막대를 밀거나 버튼을 눌러 시급을 바꿔보세요', src: 'CALCULATOR · 가격: 참가격(2026.9), 세계일보·ZDNet(2026.11), 이디야(2025.12), 2025 보도', html: `${K('CALCULATOR', '내 시급으로')}${H('내 시급이면<br><span class="hl">몇 분</span> 일해야 할까')}
+          <div data-mod="wage">
+            <div class="in-row"><span>내 시급</span><span class="an"><b class="w-in">10,700</b><small>원</small></span></div>
+            <input class="slider" type="range" min="10000" max="30000" step="10" value="10700" aria-label="시급 (원)">
+            <div class="presets"><button data-w="10320">2026 최저 10,320</button><button class="on" data-w="10700">2027 최저 10,700</button><button data-w="15000">15,000</button><button data-w="20000">20,000</button></div>
+            <div class="wl">
+              ${[['붕어빵 1개', 1000, '1,000원'], ['서울 김밥', 3923, '3,923원'], ['액막이 키링', 5900, '이디야 5,900원'], ['자장면', 7808, '7,808원'], ['김치찌개 백반', 8846, '8,846원'], ['비빔밥', 12000, '12,000원'], ['삼겹살 200g', 21321, '21,321원'], ['크리스마스 케이크', 23900, '배라 예약가 23,900원']].map(([n, p, s]) => `<div data-p="${p}"><b>${n}<small>${s}</small></b><span></span></div>`).join('')}
+            </div>
+          </div>` },
+        { t: 'paper', src: 'SOURCE · 뉴시스·파이낸셜뉴스 (2026.10.19, 참가격 서울), 최저임금위원회', html: `${K('INSIGHT', '1년 사이')}${H('김밥은 <span class="hl">8.3%</span>,<br>시급은 2.9%')}
+          <div class="big2"><div><span class="an">+8.3%</span><p>서울 김밥 평균<br>2025.9 3,623원 → 2026.9 3,923원</p></div><div><span class="an">+2.9%</span><p>2026년 최저시급<br>10,030원 → 10,320원</p></div></div>
+          <div class="rows">
+            <div class="row"><div class="k">2025.9</div><div class="v">김밥 한 줄 = 21.7분<small>당시 최저시급 10,030원</small></div></div>
+            <div class="row"><div class="k">2026.9</div><div class="v">김밥 한 줄 = 22.8분<small>올해 최저시급 10,320원</small></div></div>
+            <div class="row"><div class="k">2027</div><div class="v">22.0분, 김밥값이 그대로라면<small>내년 최저시급 10,700원</small></div></div>
+          </div>
+          <div class="ask">${ICON.chat}<div><b>우리 동네 김밥은 얼마예요?</b><span>댓글로 동네와 가격을 남겨주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('최저시급 환산,<br>이것만 기억하세요', ['2027년 최저시급 1만 700원, 1분에 178원', '서울 김밥 22분, 비빔밥 1시간 7분, 삼겹살 200g 2시간', '1년 새 김밥은 8.3%, 올해 시급은 2.9% 올랐다'], '장 보러 가기 전에 꺼내보기', '첫 알바 시작하는 친구에게 보내주세요', '출처: 최저임금위원회(2026.7.14), 위키트리(2026.11.17), 뉴시스(2026.10.19), 한국소비자원 참가격(서울, 2026.9).') },
+      ],
+      caption: `시급 1만 700원, 김밥 한 줄은 22분 🍙
+
+2027년 최저시급이 1만 700원으로 정해졌어요. 1분에 178원이에요.
+이걸로 서울 점심값을 시간으로 바꿔봤어요.
+
+✔️ 김밥 22분 · 자장면 44분 · 비빔밥 1시간 7분
+✔️ 최저 월급(223만 6,300원)이면 서울 김밥 570줄
+✔️ 1년 새 김밥은 8.3%, 올해 최저시급은 2.9% 올랐어요
+✔️ 내 시급을 넣어보는 계산기
+
+💬 우리 동네 김밥은 얼마예요?
+
+출처: 최저임금위원회(2026.7.14), 한국소비자원 참가격 서울 평균(2026.9, 뉴시스·위키트리 보도)
+
+#최저임금 #최저시급 #물가 #김밥 #2027최저임금`,
+      checks: ['메뉴 가격은 한국소비자원 참가격 서울 평균(2026년 9월)을 보도한 기사 기준이에요. 10월 이후 값은 확인하지 못했어요.', '분 단위는 반올림했어요(김밥 3,923 ÷ 10,700 × 60 = 22.0분).', '계산기의 붕어빵(1,000원)은 2025년 보도, 케이크는 2026년 11월 예약가, 키링은 2025년 12월 판매가예요.', '김밥 +8.3%는 2025.9 → 2026.9 서울 평균, 최저시급 +2.9%는 2025 → 2026년이에요.'],
+      sources: [['위키트리 · 2027년 최저임금 시급 1만 700원, 월급 223만 원대 (2026.11.17)', 'https://www.wikitree.co.kr/articles/1175291'], ['다음(뉴스1 등) · 2027년 최저임금 1만700원 확정', 'https://v.daum.net/v/20260715085108633'], ['파이낸셜뉴스(뉴시스) · 서울 비빔밥 1.2만원·김밥 4000원 목전 (2026.10.19)', 'https://www.fnnews.com/news/202610191207019169'], ['위키트리 · 올해 외식비 가장 많이 오른 음식 (2026.11.11)', 'https://www.wikitree.co.kr/articles/1173669']],
+    },
+
+    /* ============ 해외여행 입국 비용 ============ */
+    {
+      id: 'travel', label: '여행 입국비', tag: 'TRAVEL FEES',
+      pal: { ink: '#0F2A2C', paper: '#F1F7F6', accent: '#FFB648', on: '#F1F7F6' },
+      title: '항공권 말고 이 돈도 든다, 2027 여행 입국비',
+      blurb: '일본 출국세 3배, 미국 ESTA 2배, 영국 ETA, 유럽 ETIAS, 발리·교토 관광세까지. 출국 전 체크리스트. 6장.',
+      cards: [
+        { t: 'cover', chip: '해외여행 전 필수', h: '항공권 말고<br><span class="hl">이 돈</span>도 든다', sub: '일본 출국세 3배, 미국 ESTA 2배… 나라별 입국 비용' },
+        { t: 'dark', src: 'SOURCE · 일본 국토교통성·JNTO, 미국 CBP, GOV.UK, EU 집행위원회, 발리주, 교토시', html: `${K('FEES', '나라별 정리')}${H('나라별<br><span class="hl">입국 비용</span>')}
+          <div class="rows">
+            <div class="row"><div class="k">일본</div><div class="v">출국세 1,000 → 3,000엔<small>2026.7.1 출국분부터 · 항공권에 포함 · 2세 미만 면제</small></div></div>
+            <div class="row"><div class="k">미국</div><div class="v">ESTA 21 → 40달러<small>2025.9.30부터</small></div></div>
+            <div class="row"><div class="k">영국</div><div class="v">ETA 16 → 20파운드<small>2026.4.8부터</small></div></div>
+            <div class="row"><div class="k">유럽</div><div class="v">ETIAS 20유로, 시행일 미정<small>2026년 4분기 목표였다가 연기 · 3년 유효</small></div></div>
+            <div class="row"><div class="k">발리</div><div class="v">관광세 15만 루피아<small>2024.2.14부터 · 외국인 1회</small></div></div>
+          </div>` },
+        { t: 'paper', src: 'SOURCE · 교토시 공식 관광 사이트 kyoto.travel (2026.3.1 시행)', html: `${K('KYOTO', '교토 숙박세')}${H('교토는 1박에<br>최대 <span class="hl">1만 엔</span>')}
+          <div class="tb">
+            <div class="tb-r"><b>6,000엔 미만<small>1인 1박 요금</small></b><div class="tb-t"><i style="width:4%"></i><span>200<small>엔</small></span></div></div>
+            <div class="tb-r"><b>6,000~2만 엔</b><div class="tb-t"><i style="width:6%"></i><span>400<small>엔</small></span></div></div>
+            <div class="tb-r"><b>2만~5만 엔</b><div class="tb-t"><i style="width:12%"></i><span>1,000<small>엔</small></span></div></div>
+            <div class="tb-r"><b>5만~10만 엔</b><div class="tb-t"><i style="width:40%"></i><span>4,000<small>엔</small></span></div></div>
+            <div class="tb-r hot"><b>10만 엔 이상</b><div class="tb-t"><i style="width:82%"></i><span>10,000<small>엔</small></span></div></div>
+          </div>
+          <p class="note push">객실이 아니라 <b>1인 1박</b> 기준이고, 호텔·료칸·게스트하우스 모두 내요. 2018년 도입 후 첫 인상이에요(이전 최고 1,000엔).</p>` },
+        { t: 'dark', hint: '준비한 항목을 눌러 지워보세요. 이 기기에 저장돼요', src: 'SOURCE · 미국 CBP, GOV.UK, EU 집행위원회, Love Bali (발리주 공식)', html: `${K('CHECKLIST', '출국 전에', '눌러서 체크')}${H('출국 전<br><span class="hl">6가지</span> 체크')}
+          <div class="cks two big" data-mod="check">
+            ${['ESTA는 72시간 전<small>미국 · 40달러</small>', '영국 ETA 미리<small>보통 3영업일 안에 결과</small>', 'ETIAS 시행일 확인<small>시행 전엔 필요 없어요</small>', '발리 관광세 사전 납부<small>공식 Love Bali에서</small>', '교토 숙박세 예산<small>숙소 요금과 별도일 수 있어요</small>', '대행 사이트 주의<small>공식 사이트만 이용</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
+          </div>
+          <p class="note push">ESTA·ETA를 대신 신청해준다는 사이트는 공식 수수료보다 훨씬 비쌀 수 있어요.</p>` },
+        { t: 'paper', src: 'SOURCE · 일본 국토교통성, 교토시, 발리주 (2026)', html: `${K('WHY', '왜 다들 올릴까')}${H('관광객이 늘수록<br><span class="hl">여행세</span>도 는다')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>일본: 과잉관광 대응</b><p>늘어난 세수는 <strong>오버투어리즘 대응</strong>에 써요. 2026회계연도 약 1,300억 엔 예상.</p></div></li>
+            <li><span class="n">2</span><div><b>교토: 8년 만의 첫 인상</b><p>최고 세율이 <strong>1,000엔 → 10,000엔</strong>으로 올랐어요.</p></div></li>
+            <li><span class="n">3</span><div><b>발리: 낸 사람은 3명 중 1명</b><p>2025년 외국인 관광객 700만 명 중 <strong>240만 명</strong>만 냈다고 발표했어요.</p></div></li>
+          </ol>
+          <div class="ask">${ICON.chat}<div><b>2027년 첫 해외여행, 어디로 가요?</b><span>댓글로 여행지를 남겨주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('여행 입국비,<br>이것만 기억하세요', ['일본 출국세 3,000엔, 미국 ESTA 40달러, 영국 ETA 20파운드', '유럽 ETIAS(20유로)는 아직 시행일 미정', '교토 숙박세는 1인 1박 최대 1만 엔, 발리는 15만 루피아'], '여행 예약할 때 꺼내보기', '같이 여행 가는 사람에게 보내주세요', '출처: 일본 국토교통성·JNTO, 미국 CBP, GOV.UK, EU 집행위원회, 교토시, 발리주. 출국 전 각 공식 사이트에서 최종 확인하세요.') },
+      ],
+      caption: `항공권 말고 이 돈도 든다, 2027 여행 입국비 ✈️
+
+해외여행 비용, 항공권·숙소만 보면 안 돼요. 나라마다 입국·출국 때 내는 돈이 올랐어요.
+
+✔️ 일본 출국세 1,000 → 3,000엔 (2026.7.1부터, 항공권에 포함)
+✔️ 미국 ESTA 21 → 40달러, 영국 ETA 16 → 20파운드
+✔️ 유럽 ETIAS 20유로는 아직 시행일 미정
+✔️ 교토 숙박세 1인 1박 최대 1만 엔, 발리 관광세 15만 루피아
+✔️ 출국 전 체크리스트 6가지
+
+📌 여행 예약할 때 다시 보려면 저장해두세요.
+같이 가는 사람에게 보내두면 예산 짤 때 편해요.
+
+* 출국 전 각 나라 공식 사이트에서 최종 확인하세요. 대행 사이트는 수수료가 더 비쌀 수 있어요.
+출처: 일본 국토교통성·JNTO, 미국 CBP, GOV.UK, EU 집행위원회, 교토시, 발리주
+
+#해외여행 #일본여행 #출국세 #ESTA #여행꿀팁`,
+      checks: ['ETIAS는 2026년 12월 현재 시행일 미정이에요(EU 연기 발표). 시행되면 카드를 바꿔야 해요.', '미국 ESTA는 2026년 10월부터 40.62달러로 물가 조정됐다는 보도가 한 곳 있어 확인이 필요해요. 카드엔 공식 발표된 40달러를 적었어요.', '일본 출국세는 2026.6.30까지 발권한 항공권엔 1,000엔 경과조치가 있어요.', '발리 납부 인원(700만 명 중 240만 명)은 발리주 발표를 인용한 자료 기준이에요.'],
+      sources: [['JNTO · 2026년 7월 1일부터 국제관광여객세 인상 안내', 'https://www.japan.travel/ko/kr/topic/2026nyeon-7weol-1ilbuteo-jeogyongdoeneun-gugjegwangwangyeogaegse-insang-annae/'], ['일본 국토교통성 관광청 · 국제관광여객세 안내 (PDF)', 'https://www.mlit.go.jp/kankocho/content/001997103.pdf'], ['Business Travel News Europe · US confirms ESTA fee increase from 30 September', 'https://www.businesstravelnewseurope.com/Management/US-confirms-increase-in-ESTA-fee-from-30-September'], ['GOV.UK · Apply for an electronic travel authorisation (ETA)', 'https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta'], ['EU 집행위원회 · ETIAS will cost EUR 20', 'https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en'], ['Which? · European visa waiver no longer confirmed for 2026', 'https://www.which.co.uk/news/article/etias-visa-waiver-europe-aUyAH7U3Hd2p'], ['교토시 공식 관광 · 숙박세 변경 안내', 'https://kyoto.travel/ko/news/tax-change'], ['Love Bali · 발리주 관광세 FAQ', 'https://lovebali.baliprov.go.id/faq']],
+    },
+
+    /* ============ 새해 습관 66일 ============ */
+    {
+      id: 'habit', label: '새해 습관', tag: 'NEW YEAR',
+      pal: { ink: '#1B1530', paper: '#F4F1FB', accent: '#C3A6FF', on: '#F4F1FB' },
+      title: '습관이 되려면 21일 말고 66일',
+      blurb: '"21일이면 습관" 말의 진짜 출처, 실험에서 나온 66일, 새해 목표를 지키는 법과 66일 트래커. 6장.',
+      cards: [
+        { t: 'cover', chip: '새해 목표', h: '습관이 되려면<br>21일 말고 <span class="hl">66일</span>', sub: '새해 목표가 몸에 붙기까지 실제로 걸린 시간' },
+        { t: 'dark', src: 'SOURCE · UCL 보도자료 (2009), Scientific American, James Clear', html: `${K('MYTH', '21일의 출처')}${H('"21일이면 습관",<br><span class="hl">연구가 아니었다</span>')}
+          <div class="cmp">
+            <div><h3>21일</h3><div class="big">한 의사의 관찰</div><p>1960년대 성형외과 의사 맥스웰 몰츠가 "환자가 새 얼굴에 익숙해지는 데 최소 21일"이라고 쓴 데서 퍼졌어요.</p></div>
+            <div class="on"><h3>66일</h3><div class="big">실험 결과</div><p>영국 UCL 연구팀이 96명을 12주 동안 관찰해서 나온 평균이에요.</p></div>
+          </div>
+          <p class="note push">'최소 21일'이 어느새 '21일이면 된다'로 바뀌어 알려졌어요.</p>` },
+        { t: 'paper', src: 'SOURCE · Lally 외 (European Journal of Social Psychology, 2010), UCL 보도자료', html: `${K('STUDY', '실험 결과')}${H('96명에게<br><span class="hl">12주</span> 동안 시켜보니')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">66</span><span class="u">일</span><p>행동이 자동으로 나오기까지<br>걸린 평균</p></div>
+            <div class="stat"><span class="an">18</span><span class="u">일</span><p>가장 빨랐던 사람</p></div>
+            <div class="stat"><span class="an">254</span><span class="u">일</span><p>가장 느린 사람 (추정치)</p></div>
+            <div class="stat"><span class="an">1</span><span class="u">일</span><p>하루 빠져도<br>결과에 큰 차이 없음</p></div>
+          </div>
+          <p class="note push">참가자들은 '점심에 물 한 병', '저녁 전 15분 달리기'처럼 매일 같은 상황에서 행동 하나를 반복했어요.</p>` },
+        { t: 'dark', src: 'SOURCE · UCL (2009), Strava 연례 분석 (\'Quitter\'s Day\')', html: `${K('HOW', '실험에서 나온 팁')}${H('작심삼일을<br><span class="hl">넘기는</span> 법')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>같은 시간, 같은 상황</b><p>'아침 먹고 나서'처럼 <strong>신호</strong>를 정해두면 자동으로 나와요.</p></div></li>
+            <li><span class="n">2</span><div><b>하루 빠져도 그냥 이어가기</b><p>한 번 놓친 건 습관 형성에 <strong>큰 영향이 없었어요</strong>.</p></div></li>
+            <li><span class="n">3</span><div><b>작게 시작하기</b><p>물 마시기처럼 쉬운 행동이 운동보다 <strong>빨리</strong> 습관이 됐어요.</p></div></li>
+            <li><span class="n">4</span><div><b>1월 둘째 주를 조심</b><p>스트라바는 새해 운동을 가장 많이 놓는 때로 <strong>1월 둘째 주</strong>를 꼽아요.</p></div></li>
+          </ol>
+          <div class="ask">${ICON.chat}<div><b>2027년, 66일 동안 만들 습관은?</b><span>댓글로 남기면 66일 뒤에 다시 확인해봐요.</span></div></div>` },
+        { t: 'paper', hint: '목표를 적고 한 날을 눌러 채워보세요. 이 기기에 저장돼요', src: 'TRACKER · 화면을 캡처해 잠금화면에 두고 써도 좋아요', html: `${K('TRACKER', '66일 트래커', '눌러서 체크')}${H('2027.1.1 →<br><span class="hl">3.7</span>까지 66일')}
+          <div data-mod="track">
+            <label class="trk-goal"><span>내 목표</span><input type="text" maxlength="18" value="매일 물 한 병 마시기" aria-label="내 목표"></label>
+            <div class="trk">${Array.from({ length: 66 }, (_, i) => `<button type="button" aria-pressed="false" aria-label="${i + 1}일째"${[0, 20, 65].includes(i) ? ' class="m"' : ''}>${i + 1}</button>`).join('')}</div>
+            <div class="trk-l"><span>1일 · 1월 1일</span><b><b class="trk-n">0</b> / 66일</b><span>66일 · 3월 7일</span></div>
+          </div>
+          <p class="note push">21일째(1월 21일)에서 멈추지 마세요. 평균은 66일이에요.</p>` },
+        { t: 'accent', html: SUM('새해 습관,<br>이것만 기억하세요', ['"21일이면 습관"은 연구가 아니라 한 의사의 관찰', 'UCL 실험 평균 66일, 사람마다 18~254일', '같은 상황에서 작게, 하루 빠져도 그냥 이어가기'], '1월 1일에 다시 꺼내보기', '새해 목표 같이 지킬 친구에게 보내주세요', '출처: UCL(2009), Lally 외(2010), Scientific American, Strava. 254일은 연구 기간(84일) 밖의 추정치예요.') },
+      ],
+      caption: `습관이 되려면 21일 말고 66일 🗓️
+
+"21일만 하면 습관이 된다"는 말, 연구에서 나온 게 아니래요.
+영국 UCL 실험에선 새 행동이 자동으로 나오기까지 평균 66일이 걸렸어요.
+
+✔️ 21일 법칙의 진짜 출처
+✔️ 96명 실험 결과: 평균 66일, 사람마다 18~254일
+✔️ 하루 빠져도 괜찮다는 연구 결과
+✔️ 2027.1.1 → 3.7, 66일 트래커
+
+📌 1월 1일에 다시 보려면 저장해두세요.
+새해 목표 같이 지킬 친구에게 보내면 서로 체크하기 좋아요.
+
+💬 2027년, 66일 동안 만들고 싶은 습관은?
+
+출처: UCL(2009), Lally 외(2010), Scientific American, Strava
+
+#새해목표 #습관만들기 #갓생 #작심삼일 #자기계발`,
+      checks: ['254일은 연구 기간(84일)을 넘어선 추정치라 카드에 "추정치"로 적었어요.', '스트라바의 Quitter\'s Day는 보도마다 1월 둘째 금요일/둘째 화요일로 달라 "1월 둘째 주"로만 적었어요.', '트래커 카드는 2027년 1월 1일 시작 기준이에요(66일째 = 3월 7일).'],
+      sources: [['UCL News · How long does it take to form a habit? (2009)', 'https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit'], ['British Psychological Society · How to form a habit', 'https://bps.org.uk/research-digest/how-form-habit'], ['Scientific American · How Long Does It Really Take to Form a Habit?', 'https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/'], ['James Clear · How Long Does it Actually Take to Form a New Habit?', 'https://jamesclear.com/new-habit'], ['TechRadar · Strava reveals the date January gyms go quiet', 'https://www.techradar.com/health-fitness/tired-of-your-busy-january-gym-strava-reveals-the-exact-date-itll-be-quiet-again']],
+    },
+
+    /* ============ 2026 결산 퀴즈 ============ */
+    {
+      id: 'recap', label: '2026 결산', tag: '2026 RECAP',
+      pal: { ink: '#121212', paper: '#F5F1E8', accent: '#E9C46A', on: '#F5F1E8' },
+      title: '올해를 숫자 10개로, 몇 개 알아요?',
+      blurb: '2026년 화제였던 숫자 10개 퀴즈. 문제 다음 장에 정답이 있어요. 6장.',
+      cards: [
+        { t: 'cover', chip: '2026 결산 퀴즈', h: '올해를 숫자 10개로,<br><span class="hl">몇 개</span> 알아요?', sub: '문제 다음 장에 정답이 있어요' },
+        { t: 'paper', src: 'QUIZ · 정답은 다음 장에', html: `${K('Q 1–5', '이 숫자는 뭘까')}${H('이 숫자,<br><span class="hl">뭘까?</span> ①')}
+          <div class="qz">
+            <div><span class="n">01</span><span class="an">29<small>배</small></span><p><b>요즘 2030이 사는 것</b>1~10월, 한 패션 플랫폼에서</p></div>
+            <div><span class="n">02</span><span class="an">519<small>%</small></span><p><b>다시 팔리는 10년 넘은 것</b>중고 시장 등록 건수</p></div>
+            <div><span class="n">03</span><span class="an">37.9<small>억 달러</small></span><p><b>13년 만에 나온 것</b>출시 하루 만에</p></div>
+            <div><span class="n">04</span><span class="an">1.9<small>만 명</small></span><p><b>러닝 다음 유행</b>11월 서울 대회에 모인 사람</p></div>
+            <div><span class="n">05</span><span class="an">1<small>위</small></span><p><b>사람이 부르지 않았는데</b>11월 13일, 멜론에서</p></div>
+          </div>
+          <p class="flag push">넘기기 전에 먼저 맞혀보세요. 정답은 다음 장에 있어요.</p>` },
+        { t: 'dark', hint: '정답을 확인해보세요', src: 'SOURCE · 한국경제, 스포츠경향, Take-Two, HYROX(주최 측), 뉴닉 외', html: `${K('A 1–5', '정답')}${H('정답 <span class="hl">①</span>')}
+          <div class="qz">
+            <div><span class="n">01</span><span class="an">29<small>배</small></span><p><b>액막이 상품 판매량</b>29CM, 전년 대비 (한국경제)</p></div>
+            <div><span class="n">02</span><span class="an">519<small>%</small></span><p><b>아이폰 6S 등록 증가</b>번개장터 (2026.2 보도)</p></div>
+            <div><span class="n">03</span><span class="an">37.9<small>억 달러</small></span><p><b>GTA 6 첫날 판매액</b>약 5조 원, 회사 추정</p></div>
+            <div><span class="n">04</span><span class="an">1.9<small>만 명</small></span><p><b>하이록스 서울 참가자</b>주최 측 발표</p></div>
+            <div><span class="n">05</span><span class="an">1<small>위</small></span><p><b>AI 보컬 곡, 멜론 TOP100</b>머무르 〈꿈꾸던 어른이 되었나요?〉</p></div>
+          </div>` },
+        { t: 'paper', src: 'QUIZ · 정답은 다음 장에', html: `${K('Q 6–10', '이 숫자는 뭘까')}${H('이 숫자,<br><span class="hl">뭘까?</span> ②')}
+          <div class="qz">
+            <div><span class="n">06</span><span class="an">23,900<small>원</small></span><p><b>25일에 먹을 것</b>앱으로 미리 사면 (원)</p></div>
+            <div><span class="n">07</span><span class="an">46 : 1</span><p><b>겨울 간식 모양 굿즈</b>사전 공개 때 경쟁률</p></div>
+            <div><span class="n">08</span><span class="an">148.5<small>만 원</small></span><p><b>12월에 넣으면 돌아오는 돈</b>최대 (원)</p></div>
+            <div><span class="n">09</span><span class="an">10,700<small>원</small></span><p><b>내년 1월부터 바뀌는 것</b>1시간에 (원)</p></div>
+            <div><span class="n">10</span><span class="an">119<small>일</small></span><p><b>2027년 직장인이 받는 것</b>주 5일 기준</p></div>
+          </div>
+          <p class="flag push">넘기기 전에 먼저 맞혀보세요. 정답은 다음 장에 있어요.</p>` },
+        { t: 'dark', hint: '정답을 확인해보세요', src: 'SOURCE · 세계일보·ZDNet, 한국경제, 더나은미래, 최저임금위원회, 우주항공청', html: `${K('A 6–10', '정답')}${H('정답 <span class="hl">②</span>')}
+          <div class="qz">
+            <div><span class="n">06</span><span class="an">23,900<small>원</small></span><p><b>배라 크리스마스 케이크</b>해피오더 예약가 (정가 31,000원)</p></div>
+            <div><span class="n">07</span><span class="an">46 : 1</span><p><b>이디야 붕어빵 액막이 키링</b>사전 공개 경쟁률</p></div>
+            <div><span class="n">08</span><span class="an">148.5<small>만 원</small></span><p><b>연금저축·IRP 세액공제</b>900만 원 납입, 총급여 5,500만 이하</p></div>
+            <div><span class="n">09</span><span class="an">10,700<small>원</small></span><p><b>2027년 최저시급</b>올해보다 3.7% ↑</p></div>
+            <div><span class="n">10</span><span class="an">119<small>일</small></span><p><b>2027년 쉬는 날</b>3일 이상 연휴 10번</p></div>
+          </div>` },
+        { t: 'accent', html: `${K('SCORE', '몇 개 맞혔어요?')}${H('몇 개<br>맞혔어요?')}
+          <div class="score">
+            <div><span class="an">0–3</span><b>올해 정말 바빴던 사람<small>이 시리즈를 처음부터 넘겨보세요</small></b></div>
+            <div><span class="an">4–7</span><b>트렌드 레이더 작동 중<small>대화에 끼는 데 문제없어요</small></b></div>
+            <div><span class="an">8–10</span><b>트렌드 편집장급<small>친구에게 문제 내보세요</small></b></div>
+          </div>
+          <div class="save">${ICON.mark}<div><b>연말 모임에서 퀴즈로 꺼내보기</b><span>점수를 댓글로 남기고, 친구에게도 풀어보게 하세요</span></div></div>
+          <p class="srcs push">출처: 한국경제, 스포츠경향, Take-Two, HYROX, 뉴닉, 세계일보, ZDNet, 더나은미래, 최저임금위원회, 우주항공청. 각 편 카드뉴스에 자세한 출처가 있어요.</p>` },
+      ],
+      caption: `올해를 숫자 10개로, 몇 개 알아요? 🏆
+
+2026년에 화제였던 숫자 10개를 퀴즈로 만들었어요.
+문제 다음 장에 정답이 있으니, 넘기기 전에 먼저 맞혀보세요.
+
+✔️ 29배 · 519% · 37.9억 달러 · 1만 9천 · 1위
+✔️ 23,900 · 46:1 · 148.5만 · 10,700 · 119일
+
+💬 몇 개 맞혔는지 댓글로 남겨주세요.
+연말 모임에서 퀴즈로 내기 좋아요.
+
+출처: 한국경제, 스포츠경향, Take-Two, HYROX, 뉴닉, 세계일보, ZDNet, 더나은미래, 최저임금위원회, 우주항공청
+
+#2026결산 #연말결산 #트렌드 #퀴즈 #올해의트렌드`,
+      checks: ['모든 숫자는 이 시리즈의 각 편에서 확인한 수치예요(각 편 출처 참고).', '하이록스 서울 1만 9천 명은 주최 측 발표예요.', 'GTA 6 37.9억 달러는 회사 추정치예요.', '이 편은 다른 편을 먼저 올린 뒤 연말(12월 말)에 올리는 게 좋아요.'],
+      sources: [['한국경제 · 개운 소비 (2026.12.1)', 'https://www.hankyung.com/article/2026120125761'], ['스포츠경향 · 근본이즘 (2026.2.12)', 'https://sports.khan.co.kr/article/202602121512003/'], ['Take-Two · GTA VI 첫날 판매 (2026.11.20)', 'https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records'], ['골든타임즈 · 하이록스 서울', 'https://www.gdtimes.kr/1243073'], ['뉴닉 · AI가 부른 노래, 멜론 톱100 첫 1위', 'https://newneek.co/@newneek/article/48675'], ['세계일보 · 앱 예약하니 2만3900원', 'https://www.segye.com/newsView/20261123502816'], ['인사이트 · 이디야 붕어빵 액막이 키링', 'https://www.insight.co.kr/news/534258'], ['더나은미래 · 연말정산 (2026.11)', 'https://futurechosun.com/archives/167251'], ['위키트리 · 2027 최저임금 (2026.11.17)', 'https://www.wikitree.co.kr/articles/1175291'], ['위키트리 · 2027 달력 (2026.7.5)', 'https://www.wikitree.co.kr/articles/1143707']],
+    },
   ];
 
   /* cover photos: official brand/label images (market, AI song, cake) and CC0 / CC BY photos (hiking, waffle, boong). See photos/CREDITS.md */
@@ -726,6 +1060,11 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     waffle: { src: 'photos/waffle/cover.jpg', pos: '46% 50%', credit: '자료 사진 · Joseph Gonzalez (Unsplash) / Wikimedia Commons, CC0', page: C + 'Fruit_waffles_and_coffee_(Unsplash).jpg', what: '블루베리·크림 와플 (와플대학 제품 아님)' },
     cake: { src: 'photos/cake/cover.png', cutout: true, labels: [{ x: 96, y: 200, t: '31,000 → 23,900원', s: '해피오더 사전예약가' }, { x: 700, y: 200, t: '팡팡! 홀리데이', s: '배스킨라빈스' }], credit: '배스킨라빈스 공식 홈페이지 제품 사진', page: 'https://www.baskinrobbins.co.kr/menu/list.php?category=B', what: '배스킨라빈스 팡팡! 홀리데이' },
     tax: { src: 'photos/tax/cover.jpg', pos: '50% 50%', labels: [{ x: 96, y: 230, t: '최대 148.5만 원', s: '연금저축·IRP 세액공제' }, { x: 660, y: 330, t: '12.31 마감', s: '올해 지출 인정 마지막 날' }], credit: 'Wikimedia Commons (Unsplash), CC0', page: C + 'Desktop_with_laptop_and_calculator_(Unsplash).jpg', what: '계산기와 노트가 놓인 책상 (자료 사진)' },
+    leave: { src: 'photos/leave/cover.jpg', pos: '50% 50%', labels: [{ x: 640, y: 200, t: '119일', s: '2027 직장인 쉬는 날' }, { x: 64, y: 560, t: '연휴 10번', s: '3일 이상' }], credit: 'Brooke Lark (Unsplash) / Wikimedia Commons, CC0', page: C + 'Calendar_Year_(Unsplash).jpg', what: '1월 달력 (자료 사진)' },
+    habit: { src: 'photos/habit/cover.jpg', pos: '50% 50%', labels: [{ x: 640, y: 210, t: '평균 66일', s: 'UCL 실험 (2009)' }, { x: 64, y: 330, t: '18~254일', s: '사람마다 달라요' }], credit: 'Hope House Press (Unsplash) / Wikimedia Commons, CC0', page: C + 'Planning_over_coffee_(Unsplash).jpg', what: '노트와 커피 (자료 사진)' },
+    recap: { src: 'photos/recap/cover.jpg', pos: '50% 50%', credit: 'Vernon Raineil Cenzon (Unsplash) / Wikimedia Commons, CC0', page: C + 'A_Firework_Bouquet_(Unsplash).jpg', what: '불꽃놀이 (자료 사진)' },
+    wage: { src: 'photos/wage/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 200, t: '10,700원', s: '2027 최저시급 (+3.7%)' }, { x: 700, y: 560, t: '3,923원', s: '서울 김밥 평균 (2026.9)' }], credit: '최광모 / Wikimedia Commons, CC BY-SA 4.0, 크롭·텍스트 추가', page: C + '2015%EB%85%84_3%EC%9B%94_8%EC%9D%BC_%EB%8B%B9%EA%B7%BC%EC%9D%B4_%EB%A7%8E%EC%9D%B4_%EB%93%A4%EC%96%B4%EA%B0%84_%EA%B9%80%EB%B0%A5.jpg', what: '김밥 (자료 사진)' },
+    travel: { src: 'photos/travel/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 210, t: '¥1,000 → ¥3,000', s: '일본 출국세 (2026.7~)' }, { x: 660, y: 520, t: '$21 → $40', s: '미국 ESTA (2025.9~)' }], credit: 'Alex Robert (Unsplash) / Wikimedia Commons, CC0', page: C + 'Passport_documents_desk_(Unsplash).jpg', what: '여권과 서류 (자료 사진)' },
     gta: { src: 'photos/gta/cover.jpg', pos: '50% 0%', credit: 'Rockstar Games 공식 커버 아트 (rockstargames.com)', page: 'https://www.rockstargames.com/VI', what: 'GTA VI 스탠더드 에디션 커버' },
     luck: { src: 'photos/luck/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 560, t: '×29', s: '29CM 액막이 상품 판매량' }, { x: 730, y: 250, t: '46 : 1', s: '이디야 키링 사전 경쟁률' }], credit: '이디야커피 제공 (인사이트), 크롭', page: 'https://www.insight.co.kr/news/534258', what: '이디야커피 붕어빵 액막이 키링' },
     retro: { src: 'photos/retro/cover.jpg', pos: '50% 0%', credit: 'Brett Jordan / Wikimedia Commons, CC BY 2.0, 배경 확장·텍스트 추가', page: C + 'IPhone_6s_Plus_unboxing.jpg', what: '아이폰 6S 플러스' },
