@@ -224,6 +224,11 @@
   .pcover .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50% 30%); display: block; }
   .pcover .ph { position: absolute; left: 0; right: 0; top: 300px; text-align: center; font-family: "Plex Mono", "Pretendard", monospace; font-size: 26px; line-height: 1.8; color: var(--muted-dark); letter-spacing: 0; }
   .pcover .ph b { display: block; font-family: "Pretendard"; font-size: 40px; font-weight: 800; color: var(--on-dark); letter-spacing: -0.03em; margin-bottom: 8px; }
+  /* fitw: wide photo kept at its own ratio near the top, fading into the ink below */
+  .pcover.fitw .photo { background: var(--ink); }
+  .pcover.fitw .ph { display: none; }
+  .pcover.fitw .photo img { inset: auto; left: 0; top: var(--top, 150px); width: 100%; height: auto; object-fit: initial; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 70%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 70%, transparent 100%); }
+  .pcover.fitw .shade { background: linear-gradient(180deg, rgba(14,14,14,0) 0%, rgba(14,14,14,0) 44%, rgba(14,14,14,.7) 58%, #0E0E0E 70%); }
   .pcover .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,14,14,.7) 0%, rgba(14,14,14,0) 16%, rgba(14,14,14,0) 34%, rgba(14,14,14,.78) 56%, #0E0E0E 74%); }
   .pcover .inner { position: relative; height: 100%; padding: 60px 72px 56px; display: flex; flex-direction: column; }
   .pcover .credit { align-self: flex-end; margin-top: 16px; font-family: "Plex Mono", "Pretendard", monospace; font-weight: 500; font-size: 20px; letter-spacing: .04em; background: rgba(14,14,14,.6); padding: 6px 12px; }
@@ -264,9 +269,10 @@
 </section>
 
 <!-- ═════════════════ 01 PHOTO COVER (메인 표지) ═════════════════
-     사진: photos/cover.jpg — 하이록스 서울 2026, 김동현과 어머니(혼성 더블스). ⓒ 하이록스, 데일리안 게재 https://www.dailian.co.kr/news/view/1716672
-     원본 1200x1800에서 위 280px부터 1200x1500으로 잘라 얼굴을 위로 올림. 대체 사진: photos/alt/. 위의 c01g는 그래픽 대체 표지. -->
-<section class="card dark pcover" id="c01" style="--focus: 50% 50%">
+     사진: photos/cover.jpg — "샥즈 아시아 팀 홍범석, 김동현 선수 [사진=샥즈]", 하이록스 싱가포르 2026
+     출처: 디지털포스트(PC사랑) https://www.ilovepc.co.kr/news/articleView.html?idxno=61522 · 디지털데일리 https://ddaily.co.kr/page/view/2026120109172872252
+     가로 사진이라 fitw(위쪽 배치) 모드. 위치는 --top 으로 조절. 대체 사진: photos/alt/. 위의 c01g는 그래픽 대체 표지. -->
+<section class="card dark pcover fitw" id="c01" style="--top: 150px">
   <div class="photo">
     <div class="ph"><b>사진 자리</b>photos/cover.jpg<br>세로 사진 · 인물은 위쪽 절반에</div>
     <img src="photos/cover.jpg" alt="" onerror="this.remove()">
@@ -275,7 +281,7 @@
   <div class="inner">
     <div class="top"><div class="brand"><i></i>TREND BRIEF</div><div class="meta"><span>SPORTS · TREND</span><b>01 / 10</b></div></div>
     <div class="rule"></div>
-    <div class="credit">PHOTO · 하이록스 제공 · 하이록스 서울 2026, 김동현과 어머니</div>
+    <div class="credit">PHOTO · 샥즈 제공 · 하이록스 싱가포르 2026, 홍범석·김동현</div>
     <div class="bottom">
       <div class="word"><span class="anton">HYROX</span>
         <div class="track"><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div><div class="run"></div><div class="st"></div></div>
