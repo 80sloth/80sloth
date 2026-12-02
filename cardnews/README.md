@@ -1,9 +1,10 @@
-# TREND BRIEF 12월 카드뉴스 6편
+# TREND BRIEF 12월 카드뉴스 7편
 
-인스타그램 캐러셀(1080×1350, 4:5) 38장과, 같은 카드를 넘기고 눌러보는 웹 뷰어.
+인스타그램 캐러셀(1080×1350, 4:5) 48장과, 같은 카드를 넘기고 눌러보는 웹 뷰어.
 
 | 주제 | 장수 | 인터랙션 (웹) | PNG |
 |---|---|---|---|
+| 하이록스 | 10 | 이미지 카드 (원본 덱: `hyrox-cardnews/`) | `hyrox-cardnews/out/` |
 | 서울 등산 | 7 | 대여 바구니 합계, "나도 빌릴 수 있을까" 퀴즈, 체크리스트 | `out/hiking/` |
 | 잠실 크리스마스 마켓 | 7 | 오늘 기준 운영 기간 바, 예약 오픈 카운트다운, 입장 방법 선택 | `out/market/` |
 | 멜론 1위 AI 노래 | 7 | 1위까지 타임라인, 사람/AI 역할 펼치기, 저작권 아코디언 | `out/aisong/` |
@@ -24,6 +25,7 @@
 - `js/scenes.js` 표지 일러스트 (SVG)
 - `js/app.js` 뷰어와 인터랙션, `?export=<주제>` 출력 모드
 - `render.js` PNG 다시 뽑기: `node render.js` 또는 `node render.js cake boong`
+- `build_hyrox.js` 하이록스 편을 뷰어에 넣기: `hyrox-cardnews`에서 다시 뽑은 뒤 `node build_hyrox.js`
 
 ## 표지 사진
 

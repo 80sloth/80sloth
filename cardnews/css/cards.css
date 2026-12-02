@@ -449,3 +449,7 @@
 .cover .scene .cut-floor{position:absolute;left:0;right:0;top:700px;bottom:0;background:linear-gradient(#6B2038,#2A0F18 60%)}
 .cover .scene .cut-floor::before{content:"";position:absolute;left:50%;top:-14px;width:620px;height:60px;margin-left:-310px;border-radius:50%;background:rgba(20,5,10,.45);filter:blur(10px)}
 .cover .scene img.cut{position:absolute;left:50%;top:150px;width:800px;height:auto;transform:translateX(-50%);object-fit:contain;filter:drop-shadow(0 30px 28px rgba(42,15,24,.4))}
+
+/* image-only cards (HYROX issue) */
+.card.imgcard{padding:0;background:#0E0E0E}
+.card.imgcard img{width:1080px;height:1350px;display:block}

@@ -451,9 +451,12 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
   /* summary cards tease the next issue */
   issues.forEach((x, i) => {
     const nx = issues[i + 1];
-    const html = nx ? `<div class="nx"><span class="l">NEXT ISSUE →</span><b>${nx.title}</b></div>` : '<div class="nx"><span class="l">TREND BRIEF</span><b>12월 시리즈 6편 끝, 다음 주제도 기대해 주세요</b></div>';
+    const html = nx ? `<div class="nx"><span class="l">NEXT ISSUE →</span><b>${nx.title}</b></div>` : '<div class="nx"><span class="l">TREND BRIEF</span><b>12월 시리즈 7편 끝, 다음 주제도 기대해 주세요</b></div>';
     x.cards.forEach((c) => { if (c.html) c.html = c.html.replace('{{NEXT}}', html); });
   });
+
+  /* the HYROX issue (image cards, built by build_hyrox.js) leads the series in the viewer */
+  if (window.HYROX_ISSUE) issues.unshift(window.HYROX_ISSUE);
 
   return { issues, CAKES };
 })();

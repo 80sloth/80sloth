@@ -22,6 +22,7 @@
     const top = `<header class="top"><div class="brand"><i></i>TREND BRIEF</div><div class="meta"><span>${iss.tag}</span><b>${pad(i + 1)} / ${pad(n)}</b></div></header><div class="rule"></div>`;
     const last = i === n - 1;
     const right = last ? '<span class="swipe">SAVE ✓</span>' : `<span class="swipe">${i === 0 ? 'SWIPE' : 'NEXT'} ${ARROW}</span>`;
+    if (c.img) return `<section class="card imgcard" data-t="${iss.id}"><img src="${c.img}" alt="${c.alt || ''}" width="1080" height="1350"></section>`;
     if (c.t === 'cover') {
       const ph = iss.photo;
       const scene = !ph ? SC[iss.id]()

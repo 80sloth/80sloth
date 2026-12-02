@@ -21,13 +21,15 @@
 
 ## 표지 사진
 
-- **메인 표지(`out/hyrox_01.png`):** 하이록스 싱가포르 2026에서 샌드백 런지를 하는 홍범석·김동현 선수예요.
-  - 출처: 샥즈 제공 사진, [디지털포스트(PC사랑)](https://www.ilovepc.co.kr/news/articleView.html?idxno=61522)·[디지털데일리](https://ddaily.co.kr/page/view/2026120109172872252) 기사에 "샥즈 아시아 팀 홍범석, 김동현 선수 [사진=샥즈]"로 실림
-  - 인물은 기사 사진 설명 기준이에요. 가로 사진이라 화면 위쪽에 원래 비율로 두고 아래를 어둡게 이었어요(`fitw` 모드, 위치는 `--top`).
+- **메인 표지(`out/hyrox_01.png`):** 하이록스 인천 2026 결승선에서 포즈를 취한 민호·김동현이에요.
+  - 원본은 남자 릴레이 팀 4명이 함께 찍은 단체 사진이에요. 일반인 팀원 두 분은 빼고 가운데 두 사람만 잘라 2배 확대했어요.
+  - 같은 사진이 [에스콰이어 코리아](https://www.esquirekorea.co.kr/article/1902955), [인천in](https://www.incheonin.com/news/articleView.html?idxno=118067), [지피코리아](https://www.gpkorea.com/news/articleView.html?idxno=142942)에 실렸어요. 제공처 표기는 없어요.
+  - 두 사람이 같은 릴레이 팀이었다는 건 [우리일보 기사](https://wooriilbo.com/news/article.html?no=100560) 기준이에요. 누가 어디 섰는지는 사용자 확인 기준이에요.
 - **대체 사진 (`photos/alt/`):** 쓰려면 `photos/cover.jpg`에 덮어쓰고 `cards.html`의 크레딧과 `--focus`를 고친 뒤 `node render.js`를 실행해요.
 
 | 파일 | 장면 | 출처 |
 |---|---|---|
+| `shokz_singapore_hong_kim.jpg` | 하이록스 싱가포르, 홍범석·김동현 샌드백 런지 (`fitw` 모드로 쓰기) | 사진=샥즈 · [디지털포스트](https://www.ilovepc.co.kr/news/articleView.html?idxno=61522) |
 | `sled_pull_korea.jpg` | 한국 대회 슬레드 풀 | 하이록스 코리아 제공 · [The Korea Herald](https://www.koreaherald.com/article/10932253) |
 | `wallball_venue.jpg` | 월볼, AirAsia·HYROX 대회장과 관중 | 하이록스 코리아 제공 · [The Korea Herald](https://www.koreaherald.com/article/10932253) |
 | `official_start_crowd.jpg` | 레드불 출발 아치, 환호하는 관중 | [하이록스 코리아 공식 대회 페이지](https://korea.hyrox.com/event/airasia-hyrox-incheon-season-25-26-h48hij) (원본 압축이 심해 표지로는 흐림) |
@@ -35,8 +37,8 @@
 | `start_arch_running.jpg` | 출발 아치를 달려 나오는 장면 | 사진=하이록스 제공 · [한스경제](https://www.hansbiz.co.kr/news/articleView.html?idxno=837473) |
 
 - **그래픽 표지:** `out/hyrox_01g.png`
-- **저작권:** 메인 표지는 샥즈, 대체 사진은 하이록스 측에 저작권이 있어요. 출처 표기는 사용 허락이 아니어서, 권리자가 요청하면 내려야 해요.
-- **초상권:** 메인 표지는 공인(홍범석·김동현)이 나온 후원사 보도 사진이에요. 일반인 가족이 나온 사진은 쓰지 않아요. 광고·협찬 게시물에 쓰면 초상권·퍼블리시티권 문제가 될 수 있어요.
+- **저작권:** 메인 표지는 제공처 표기가 없는 보도 사진이라 권리자가 확인되지 않았어요(하이록스 코리아 보도자료로 추정). 출처 표기는 사용 허락이 아니어서, 권리자가 요청하면 내려야 해요.
+- **초상권:** 메인 표지는 공인(민호·김동현)만 나오도록 잘랐어요. 일반인은 쓰지 않아요. 광고·협찬 게시물에 쓰면 초상권·퍼블리시티권 문제가 될 수 있어요.
 
 계정명·호수는 `cards.html`에서 `TREND BRIEF`, `NO.01`을 찾아 바꾸면 됩니다.
 폰트는 모두 SIL OFL 라이선스(Pretendard, Anton, IBM Plex Mono)라 상업적 사용 가능.
