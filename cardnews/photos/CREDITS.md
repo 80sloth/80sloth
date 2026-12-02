@@ -8,11 +8,15 @@
 | 모찌시트 | 블루베리·크림 와플 (**자료 사진**, 와플대학 제품 아님) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 |
 | 케이크 예약 | 배스킨라빈스 팡팡! 홀리데이 | [배스킨라빈스 공식 홈페이지 케이크 메뉴](https://www.baskinrobbins.co.kr/menu/list.php?category=B) | 브랜드 공식 제품 사진 |
 | 붕어빵 | 시장 붕어빵 | Chae Ji-young / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%EC%8B%9C%EC%9E%A5_2.jpg) | CC BY 4.0 (크롭·텍스트 추가) |
+| 연말정산 | 계산기와 노트가 놓인 책상 (**자료 사진**) | [Wikimedia Commons (Unsplash)](https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg) | CC0 (크롭) |
+| GTA 6 | GTA VI 스탠더드 에디션 커버 아트 | Rockstar Games · [rockstargames.com/VI](https://www.rockstargames.com/VI) | 게임사 공식 이미지 (윗부분 크롭, 아래 배경색 확장) |
+| 개운 소비 | 이디야커피 붕어빵 액막이 키링 | 이디야커피 제공 · [인사이트](https://www.insight.co.kr/news/534258) | 브랜드 홍보 이미지 (광고 문구 아래 크롭) |
+| 근본이즘 | 아이폰 6S 플러스 | Brett Jordan / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IPhone_6s_Plus_unboxing.jpg) | CC BY 2.0 (배경 확장·텍스트 추가) |
 
 ## 사용 전에 알아둘 것
 
-- **CC0 / CC BY 사진(등산·모찌시트·붕어빵):** 표기한 출처만으로 쓸 수 있어요.
-- **브랜드 공식 이미지·앨범 아트(잠실·AI 노래·케이크):** 저작권은 롯데백화점, 배스킨라빈스(비알코리아), 앨범 권리자에게 있어요. 출처 표기는 사용 허락이 아니에요.
+- **CC0 / CC BY 사진(등산·모찌시트·붕어빵·연말정산·근본이즘):** 표기한 출처만으로 쓸 수 있어요.
+- **브랜드 공식 이미지·앨범 아트(잠실·AI 노래·케이크·GTA 6·개운 소비):** 저작권은 롯데백화점, 배스킨라빈스(비알코리아), 앨범 권리자, Rockstar Games, 이디야커피에 있어요. 출처 표기는 사용 허락이 아니에요.
   - 언론·정보 계정에서 보도 목적으로 흔히 쓰이지만, 권리자가 삭제를 요청하면 내려야 해요.
   - 걱정되면 각 브랜드 홍보팀에 사용 허락을 받는 게 가장 안전해요.
 - **모찌시트:** 와플대학 공식 사진은 공식 인스타그램에만 있어서 아직 자료 사진이에요. 와플대학 게시물이나 직접 찍은 사진을 주시면 바꿀게요.

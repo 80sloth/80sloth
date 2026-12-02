@@ -183,6 +183,47 @@
       fl.forEach((b) => b.addEventListener('click', () => { b.classList.toggle('on'); upd(true); }));
       upd(false);
     },
+    /* pension savings tax credit: amount slider x rate toggle */
+    irp(el) {
+      const inp = el.querySelector('input'), btns = [...el.querySelectorAll('.seg button')];
+      let rate = 0.165;
+      const upd = () => {
+        const v = +inp.value;
+        inp.style.setProperty('--v', ((v - inp.min) / (inp.max - inp.min)) * 100 + '%');
+        el.querySelector('.i-in').textContent = num(v);
+        const back = v * rate;
+        el.querySelector('.i-out').textContent = back % 1 ? back.toFixed(1) : num(back);
+        el.querySelector('.i-r').textContent = `세액공제율 ${(rate * 100).toFixed(1)}%`;
+      };
+      btns.forEach((b) => b.addEventListener('click', () => { rate = +b.dataset.r; btns.forEach((o) => o.classList.toggle('on', o === b)); upd(); }));
+      inp.addEventListener('input', upd);
+      upd();
+    },
+    /* card deduction starts above 25% of gross pay */
+    thr(el) {
+      const inp = el.querySelector('input');
+      const upd = () => {
+        const v = +inp.value;
+        inp.style.setProperty('--v', ((v - inp.min) / (inp.max - inp.min)) * 100 + '%');
+        el.querySelector('.t-in').textContent = num(v);
+        el.querySelector('.t-out').textContent = num(v * 0.25);
+      };
+      inp.addEventListener('input', upd);
+      upd();
+    },
+    /* how old were you when GTA V came out */
+    age(el) {
+      const inp = el.querySelector('input');
+      const upd = () => {
+        const y = +inp.value;
+        inp.style.setProperty('--v', ((y - inp.min) / (inp.max - inp.min)) * 100 + '%');
+        el.querySelector('.a-y').textContent = y;
+        el.querySelector('.a-5').textContent = 2013 - y;
+        el.querySelector('.a-6').textContent = 2026 - y;
+      };
+      inp.addEventListener('input', upd);
+      upd();
+    },
     wipe(el) {
       const inp = el.querySelector('input'), top = el.querySelector('.top-l'), div = el.querySelector('.div');
       const upd = () => { const v = inp ? inp.value : 50; top.style.clipPath = `inset(0 0 0 ${v}%)`; div.style.left = v + '%'; if (inp) inp.style.setProperty('--v', v + '%'); };

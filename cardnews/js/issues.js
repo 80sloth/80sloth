@@ -120,7 +120,7 @@ window.TB = (() => {
 
 출처: 서울시 미디어허브
 
-#북한산 #서울등산 #K등산 #서울도심등산관광센터 #외국인관광객 #서울여행 #등산 #카드뉴스`,
+#북한산 #서울등산 #등산 #서울여행 #외국인관광객`,
       checks: ['대여 요금은 2023년 기사 기준이에요. 1533-2608로 현재 요금을 확인하세요.', '대여 품목은 2024년 안내 기준 3가지예요. 아이젠·스틱 대여는 확인되지 않았어요.', '이용자 수(4,140명)는 2022년 말 수치예요.'],
       sources: [['서울시 미디어허브 · 물품대여·짐보관', 'https://mediahub.seoul.go.kr/archives/2012761'], ['서울시 미디어허브 · 북한산 오르기 전 들를 곳', 'https://mediahub.seoul.go.kr/archives/2013268'], ['서울시 미디어허브 · 외국인 친구에게 추천하는 센터', 'https://mediahub.seoul.go.kr/archives/2010490'], ['서울시 미디어허브 · 도심 등산관광센터', 'https://mediahub.seoul.go.kr/archives/2005617']],
     },
@@ -188,7 +188,7 @@ window.TB = (() => {
 
 출처: 비즈워치, 머니투데이, 블로그 정리
 
-#잠실크리스마스마켓 #롯데타운 #크리스마스마켓 #잠실데이트 #연말데이트 #서울크리스마스 #카드뉴스`,
+#잠실크리스마스마켓 #크리스마스마켓 #롯데타운 #연말데이트 #잠실데이트`,
       checks: ['운영 시간·입장료·패스트패스·예약 일정은 블로그 정리 기준이고 자료끼리 달라요. 공식 페이지 확인이 필수예요.', '회전목마 영수증 조건도 블로그 기준이에요.', '6번 카드(왜 만들었을까)는 에디터 해석이라고 표시돼 있어요.'],
       sources: [['비즈워치 (2026.11.19)', 'https://news.bizwatch.co.kr/article/consumer/2026/11/19/0021'], ['머니투데이 · 빅벤 닮은 시계탑, 뱅쇼 향까지', 'https://www.mt.co.kr/article/2026111915222866980'], ['코리안센터뉴스 · 트리·회전목마·시계탑', 'https://www.koreancenter.or.kr/news/articleView.html?idxno=1436227'], ['롯데백화점 크리스마스 마켓 안내', 'https://www.lotteshopping.com/contents/christmas-market'], ['trvlogue · 2026 롯데월드 크리스마스 마켓 정리', 'https://www.trvlogue.com/ko/lotte-world-christmas-market-2026']],
     },
@@ -251,7 +251,7 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 
 출처: 뉴닉, 경향 위클리, 위키트리, 코리아데일리
 
-#AI음악 #멜론차트 #머무르 #꿈꾸던어른이되었나요 #수노 #AI노래 #음악뉴스 #카드뉴스`,
+#AI노래 #멜론차트 #머무르 #AI음악 #음악뉴스`,
       checks: ['사람·AI 역할 설명은 보도마다 달라요. 일부는 "작곡·가창 모두 AI"로 전했어요.', '저작권료를 받지 못한다는 내용은 보도 기준이에요.', '가사 원문은 저작권 때문에 싣지 않았어요.'],
       sources: [['뉴닉 · AI가 부른 노래, 멜론 톱100 첫 1위', 'https://newneek.co/@newneek/article/48675'], ['경향 위클리 · AI 작곡·노래 멜론 톱100 첫 1위', 'https://weekly.khan.co.kr/article/202611132235001'], ['코리아데일리', 'https://www.koreadaily.com/article/20261114203402273'], ['위키트리 · 멜론 3위인데 AI 표기는 없다', 'https://www.wikitree.co.kr/articles/1166610'], ['뉴닉 · 수노가 만든 보컬부터 저작권 논란까지', 'https://newneek.co/@newneek/article/47762']],
     },
@@ -298,7 +298,7 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 
 출처: Trend A Word
 
-#와플대학 #모찌시트 #와플 #디저트추천 #간식추천 #요즘디저트 #카드뉴스`,
+#와플대학 #모찌시트 #와플 #디저트추천 #요즘디저트`,
       checks: ['출처가 트렌드 뉴스레터 한 곳뿐이에요.', '모찌시트 가격은 확인하지 못했어요.', '단면은 일러스트예요. 직접 찍은 사진으로 바꾸면 더 좋아요.'],
       sources: [['Trend A Word #658 · 와플대학에 떡 추가요?', 'https://maily.so/trendaword/posts/vpzlk4kdrk9']],
     },
@@ -360,7 +360,7 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 출처: ZDNet Korea, 세계일보, 서울신문, 인사이트, CJ뉴스룸
 📸 케이크 사진: 배스킨라빈스 공식 홈페이지, 파리바게뜨·CJ푸드빌·스타벅스코리아·투썸플레이스 제공
 
-#크리스마스케이크 #케이크예약 #크리스마스 #사전예약 #배스킨라빈스 #파리바게뜨 #뚜레쥬르 #카드뉴스`,
+#크리스마스케이크 #케이크예약 #크리스마스 #사전예약 #케이크추천`,
       checks: ['예약가는 2026년 11월 보도 기준이에요. 결제 직전 앱에서 최종가를 확인하세요.', '스타벅스 제품명은 공식 사진 설명(헬로키티 굴뚝쿠헨) 기준으로 고쳤어요. 지디넷은 "초코 트리바움쿠헨"으로 적었는데, 이 이름은 11/30 온라인 출시된 다른 제품이에요. 가격 3만9000원은 지디넷 기준이에요.', '스타벅스 리워드 10% 할인은 11/26 예약분까지였어요. 지금은 신한·우리카드 결제 시 10% 청구할인(서울신문 보도).', '투썸 마감일(12/20)은 블로그 정리 기준이에요. 파리바게뜨 12/19·뚜레쥬르 12/22는 브랜드 발표로 확인했어요.'],
       sources: [['ZDNet Korea · 크리스마스 케이크 가격 줄세워보니', 'https://zdnet.co.kr/view/?no=20261120165250'], ['세계일보 · 앱 예약하니 2만3900원', 'https://www.segye.com/newsView/20261123502816'], ['세계일보 · 크리스마스 케이크 벌써 품절 대란', 'https://www.segye.com/newsView/20261128502009'], ['케이크 사진 · 배스킨라빈스 공식 홈페이지 케이크 메뉴', 'https://www.baskinrobbins.co.kr/menu/list.php?category=B'], ['케이크 사진 · 파리바게뜨 제공 (인사이트)', 'https://www.insight.co.kr/news/581370'], ['케이크 사진 · CJ푸드빌 뉴스룸 (뚜레쥬르)', 'https://cjnews.cj.net/?p=82414'], ['케이크 사진 · 스타벅스코리아 제공 (서울신문)', 'https://m.seoul.co.kr/news/newsView.php?id=20261115500032'], ['케이크 사진 · 투썸플레이스 제공 (ZDNet Korea)', 'https://zdnet.co.kr/view/?no=20261120165250']],
       cakes: CAKES,
@@ -423,9 +423,297 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 
 출처: 한국경제, 위키트리, 파이낸셜뉴스 (2025년 보도)
 
-#붕어빵 #겨울간식 #붕어빵가격 #물가 #팥 #첫붕어빵 #카드뉴스`,
+#붕어빵 #겨울간식 #붕어빵가격 #물가 #첫붕어빵`,
       checks: ['가격대는 2025년 11~12월 보도 기준이에요. 2026년 평균은 확인하지 못했어요.', '팥 상승률은 기사 표기("20% 넘게")와 계산값(약 18%)이 달라 계산값을 썼어요.', '5번 카드(인증 카드)는 예시 값이에요. 실제 가격으로 바꿔 쓰세요.'],
       sources: [['한국경제 · 1개 1000원 붕어빵', 'https://www.hankyung.com/article/2025112822467'], ['위키트리 · 붕어빵 가격 심상치 않다', 'https://www.wikitree.co.kr/articles/1173761'], ['파이낸셜뉴스 (2025.12)', 'https://www.fnnews.com/news/202512052229102753']],
+    },
+
+    /* ============ 연말정산 ============ */
+    {
+      id: 'tax', label: '연말정산', tag: 'TAX REFUND',
+      pal: { ink: '#0B1E2D', paper: '#EAF2F5', accent: '#4BE3A4', on: '#EEF5F7' },
+      title: '13월의 월급, 이번 달에 갈린다',
+      blurb: '2026년 귀속 연말정산에서 바뀐 것과 12월 31일 전에 해둘 일. 연금계좌 환급 계산기, 카드 공제 계산기, 체크리스트. 8장.',
+      cards: [
+        { t: 'cover', chip: '연말정산', h: '13월의 월급,<br><span class="hl">이번 달에</span> 갈린다', sub: '공제받을 지출은 대부분 12월 31일까지 써야 인정돼요' },
+        { t: 'dark', hint: '12월 31일 자정까지 남은 시간이 실시간으로 줄어요', src: 'SOURCE · 더나은미래 (2026.11)', html: `${K('WHY NOW', '왜 12월인가')}${H('정산은 1월이지만<br>결과는 <span class="hl">12월 31일</span>')}
+          <div class="cd" data-mod="cd" data-at="2026-12-31T23:59:00+09:00"><span class="an cd-d">D-29</span><p>2026년 지출 마감<span class="cd-t">12.31 (목) 23:59</span></p></div>
+          <div class="rows">
+            <div class="row"><div class="k">~12.31</div><div class="v">공제받을 돈을 쓰고 넣는 기간<small>연금저축·IRP 납입, 기부, 카드 결제, 혼인신고</small></div></div>
+            <div class="row"><div class="k">1월</div><div class="v">간소화 자료 조회·회사 제출<small>이미 쓴 돈의 영수증을 모으는 것만 가능해요</small></div></div>
+            <div class="row"><div class="k">2월 무렵</div><div class="v">월급으로 환급 또는 추가 납부<small>지급 달은 회사마다 달라요</small></div></div>
+          </div>` },
+        { t: 'paper', src: 'SOURCE · 더나은미래 (2026.11) · 2026년 1월 1일 지출분부터', html: `${K('NEW', '올해 바뀐 것')}${H('올해부터 <span class="hl">새로</span><br>공제되는 4가지')}
+          <div class="rows">
+            <div class="row"><div class="k">주말부부</div><div class="v">각자 낸 월세, 각자 공제<small>다른 시·군·구에 사는 무주택 부부 · 합산 연 1,000만 원 한도, 15~17%</small></div></div>
+            <div class="row"><div class="k">대학생 자녀</div><div class="v">알바해도 등록금 15% 공제<small>연 900만 원 한도 · 기본공제·카드 공제는 여전히 소득 100만 원 이하만</small></div></div>
+            <div class="row"><div class="k">초등 1·2학년</div><div class="v">예체능 학원비 15% 공제<small>음악·미술·무용 학원, 태권도·수영 등 체육시설 수강료</small></div></div>
+            <div class="row"><div class="k">카드 한도</div><div class="v">자녀 1명당 +50만 원<small>총급여 7,000만 원 이하 기준(초과는 +25만 원) · 최대 400만 원</small></div></div>
+          </div>
+          <p class="flag push">줄어든 것도 있어요. 자녀세액공제가 만 9세 이상으로 바뀌어 2017년생은 올해 빠져요.</p>` },
+        { t: 'dark', hint: '막대를 밀고 연봉 구간을 골라보세요', src: 'SOURCE · 더나은미래 (2026.11) · 공제율은 지방소득세 포함', html: `${K('PENSION', '연금저축·IRP')}${H('12월에 넣으면<br><span class="hl">최대 148.5만 원</span>')}
+          <div data-mod="irp">
+            <div class="seg"><button class="on" data-r="0.165">총급여 5,500만 원 이하</button><button data-r="0.132">5,500만 원 초과</button></div>
+            <div class="in-row"><span>올해 넣을 돈</span><span class="an"><b class="i-in">900</b><small>만 원</small></span></div>
+            <input class="slider" type="range" min="0" max="900" step="50" value="900" aria-label="연금계좌 납입액 (만 원)">
+            <div class="ticks"><span>0</span><span>600 · 연금저축 한도</span><span>900만 원</span></div>
+            <div class="big-read"><span class="an"><b class="i-out">148.5</b><small>만 원</small></span><p><span class="i-r">세액공제율 16.5%</span>돌려받는 세금</p></div>
+          </div>
+          <div class="rows" style="margin-top:30px">
+            <div class="row"><div class="k">연금저축</div><div class="v">600만 원까지</div></div>
+            <div class="row"><div class="k">+ IRP</div><div class="v">연금저축과 합쳐 900만 원까지</div></div>
+          </div>
+          <p class="note push">연금저축 600만 원, IRP와 합쳐 900만 원까지예요. <b>55세 전에 해지하면</b> 공제받은 세금을 다시 내요(16.5%). 마지막 날은 이체가 몰리니 미리 넣어두세요.</p>` },
+        { t: 'paper', hint: '막대를 밀어 내 총급여를 넣어보세요', src: 'SOURCE · 더나은미래 (2026.11) · 신용카드 등 소득공제 공제율', html: `${K('CARD', '카드 공제')}${H('카드는 <span class="hl">연봉의 25%</span><br>넘게 쓴 것부터')}
+          <div data-mod="thr">
+            <div class="in-row"><span>내 총급여</span><span class="an"><b class="t-in">4,000</b><small>만 원</small></span></div>
+            <input class="slider" type="range" min="2000" max="10000" step="100" value="4000" aria-label="총급여 (만 원)">
+            <div class="big-read"><span class="an"><b class="t-out">1,000</b><small>만 원</small></span><p><span>여기까지는 공제 0원</span>넘게 쓴 금액부터 공제</p></div>
+          </div>
+          <div class="rates">
+            <div class="rate"><b>신용카드</b><i style="width:37.5%"></i><span class="an">15%</span></div>
+            <div class="rate hot"><b>체크카드·<br>현금영수증</b><i style="width:75%"></i><span class="an">30%</span></div>
+            <div class="rate hot"><b>전통시장·<br>대중교통</b><i style="width:100%"></i><span class="an">40%</span></div>
+          </div>
+          <p class="note push">1~9월 사용액은 홈택스 <b>연말정산 미리보기</b>에서 볼 수 있어요. 이미 25%를 넘겼다면 남은 12월은 체크카드·현금영수증이 유리해요.</p>` },
+        { t: 'dark', src: 'SOURCE · 더나은미래 (2026.11) · 답례품은 기부액의 30% 이내', html: `${K('DONATION', '고향사랑기부')}${H('20만 원 내고<br><span class="hl">20만 4천 원</span> 받기')}
+          <div class="stack">
+            <div class="row2"><b>기부</b><div class="bar"><div class="give" style="width:98%"><span class="an">200,000</span>원</div></div></div>
+            <div class="row2"><b>돌려받음</b><div class="bar"><div class="tx" style="width:70.6%"><span class="an">144,000</span>세액공제</div><div class="gift" style="width:29.4%"><span class="an">60,000</span>답례품</div></div></div>
+          </div>
+          <div class="rows">
+            <div class="row"><div class="k">10만 원까지</div><div class="v">전액 세액공제<small>지방소득세 포함 10만 원</small></div></div>
+            <div class="row"><div class="k">10~20만 원</div><div class="v">44% 세액공제<small>올해 기부분부터 16.5% → 44%</small></div></div>
+          </div>
+          <p class="note push">답례품은 지자체마다 달라요. 낸 세금이 있어야 공제받을 수 있고, 기부는 12월 31일까지예요.</p>` },
+        { t: 'paper', hint: '해둔 일을 눌러 지워보세요. 이 기기에 저장돼요', src: 'SOURCE · 더나은미래 (2026.11) 정리', html: `${K('CHECKLIST', '12월 31일 전에', '눌러서 체크')}${H('올해 가기 전<br><span class="hl">8가지</span> 체크')}
+          <div class="cks two" data-mod="check">
+            ${['홈택스 미리보기<small>1~9월 카드 사용액 확인</small>', '25% 넘으면 체크카드<small>남은 12월은 공제율 30%</small>', '연금저축·IRP 납입<small>합쳐서 900만 원까지</small>', '고향사랑기부<small>10만 원까지 전액 공제</small>', '혼인신고는 연내에<small>결혼세액공제 12.31 신고분까지</small>', '안경·학원 영수증<small>간소화에 안 뜰 수 있어요</small>', '주말부부 주소 확인<small>부부 주민등록 분리</small>', '보육수당 비과세<small>자녀 1인당 월 20만 원</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
+          </div>
+          <p class="note push">캡처해두고 하나씩 지워보세요.</p>` },
+        { t: 'accent', html: SUM('연말정산,<br>이것만 기억하세요', ['연금저축·IRP·기부·혼인신고는 12월 31일이 마감', '주말부부 월세, 알바하는 대학생 등록금, 초등 예체능 학원비가 새로 공제', '카드는 연봉 25%를 넘긴 뒤엔 체크카드·현금영수증'], '12월 마지막 주에 다시 꺼내보기', '맞벌이 동료나 대학생 자녀 둔 부모님께 보내주세요', '출처: 더나은미래(2026.11). 공제액은 사람마다 달라요. 홈택스 미리보기와 회사 담당자에게 최종 확인하세요.') },
+      ],
+      caption: `13월의 월급, 이번 달에 갈린다 💸
+
+연말정산은 1월에 하지만, 공제받을 돈은 대부분 12월 31일까지 써야 인정돼요.
+올해(2026년 귀속)부터 바뀐 것도 많아요.
+
+✔️ 주말부부는 각자 낸 월세를 각자 공제
+✔️ 알바하는 대학생 자녀도 등록금 15% 공제
+✔️ 초등 1·2학년 예체능 학원비 공제
+✔️ 연금저축·IRP 900만 원 넣으면 최대 148.5만 원 환급
+✔️ 고향사랑기부 20만 원 → 세액공제 14만 4천 원 + 답례품
+
+📌 12월 마지막 주에 다시 보려면 저장해두세요.
+맞벌이 동료, 대학생 자녀 둔 부모님께 보내드려도 좋아요.
+
+* 공제액은 사람마다 달라요. 홈택스 '연말정산 미리보기'와 회사 담당자에게 꼭 확인하세요.
+출처: 더나은미래(2026.11)
+
+#연말정산 #13월의월급 #연말정산꿀팁 #절세 #IRP`,
+      checks: ['수치는 더나은미래(2026.11) 기사 기준이에요. 매체마다 표현이 조금씩 달라요. 고향사랑기부 44%, 자녀세액공제 만 9세 기준은 국세청 안내로 한 번 더 확인하세요.', '결혼세액공제는 기사 기준 "2026년 12월 31일 혼인신고분까지"예요. 연장 여부는 확인하지 못했어요.', '4번 카드 계산기는 세액공제율만 곱한 값이에요. 실제 환급액은 낸 세금(결정세액)을 넘을 수 없어요.', '2번 카드 D-day는 12월 2일 기준이에요. 다른 날 올리면 다시 뽑으세요.'],
+      sources: [['더나은미래 · 돌아온 연말정산의 계절, 13월의 보너스 받는 방법', 'https://futurechosun.com/archives/167251'], ['국세청 홈택스 · 연말정산 미리보기', 'https://www.hometax.go.kr']],
+    },
+
+    /* ============ GTA 6 ============ */
+    {
+      id: 'gta', label: 'GTA 6', tag: 'GTA VI',
+      pal: { ink: '#160B22', paper: '#FBEFF5', accent: '#FF6FAE', on: '#FBEFF5' },
+      title: 'GTA 6, 출시 하루 만에 5조 원',
+      blurb: '13년 만의 GTA 신작이 첫날 세운 기록. 전작·영화와 비교하고, GTA 5 때 내 나이도 계산해보세요. 7장.',
+      cards: [
+        { t: 'cover', chip: '13년 만의 신작', h: '출시 하루 만에<br><span class="hl">5조 원</span> 팔린 게임', sub: 'GTA 6, 엔터테인먼트 역사상 가장 큰 출시' },
+        { t: 'dark', src: 'SOURCE · Take-Two Interactive 보도자료 (2026.11.20)', html: `${K('DAY ONE', '숫자로 보는 첫날')}${H('GTA 6 첫날,<br><span class="hl">숫자 4개</span>')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">$3.79B</span><p>첫날 소매 판매액 (회사 추정)<br>약 5조 원</p></div>
+            <div class="stat"><span class="an">3,250</span><span class="u">만 장</span><p>출시 전 판매량<br>역대 최고</p></div>
+            <div class="stat"><span class="an">99</span><span class="u">점</span><p>메타크리틱 평점</p></div>
+            <div class="stat"><span class="an">13</span><span class="u">년 2개월</span><p>GTA 5 이후 신작까지</p></div>
+          </div>
+          <div class="qt sm"><span>TAKE-TWO 발표</span><b>영화·음악까지 통틀어<br>역사상 가장 큰 출시</b></div>
+          <p class="note push">11월 19일 하루, 전 세계 소매 판매 기준 회사 추정치예요. 원화는 11월 중순 환율(1달러 1,330원대)로 환산했어요.</p>` },
+        { t: 'paper', src: 'SOURCE · Take-Two (2026.11.20 · 2013.9.18), Box Office Mojo', html: `${K('COMPARE', '비교하면')}${H('GTA 5 첫날의<br><span class="hl">4.7배</span>')}
+          <div class="vb"><div><span class="an">8<small>억 달러</small></span><i style="height:18%"></i></div><div><span class="an">12<small>억 달러</small></span><i style="height:27%"></i></div><div class="hot"><span class="an">37.9<small>억 달러</small></span><i style="height:85%"></i></div></div>
+          <div class="vb-x"><div>GTA 5<span>2013 · 첫날</span></div><div>어벤져스: 엔드게임<span>2019 · 개봉 첫 주말</span></div><div>GTA 6<span>2026 · 첫날</span></div></div>
+          <div class="big2"><div><span class="an">4.7<small>배</small></span><p>GTA 5 첫날보다</p></div><div><span class="an">3.1<small>배</small></span><p>엔드게임 개봉 첫 주말보다</p></div></div>
+          <p class="note push">GTA 5는 Take-Two 2013년 발표, 엔드게임은 전 세계 개봉 첫 주말(5일) 흥행 수입이에요. 물가 상승은 반영하지 않았어요.</p>` },
+        { t: 'dark', hint: '연도를 눌러 무슨 일이 있었는지 보세요', src: 'SOURCE · Rockstar Games 공지, Take-Two', html: `${K('TIMELINE', '13년의 기록')}${H('두 번 <span class="hl">미뤄진</span> 끝에')}
+          <div class="tl tight" data-mod="rv">
+            <div class="rv open" role="button" tabindex="0" aria-expanded="true"><div class="d">2013.9<small>전작</small></div><div class="bd"><div class="rv-h">GTA 5 출시</div><div class="rv-b"><div><p>첫날 8억 달러. 지금까지 약 2억 3,500만 장이 팔렸어요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">2023.12<small>공개</small></div><div class="bd"><div class="rv-h">첫 트레일러 공개</div><div class="rv-b"><div><p>영상이 먼저 유출되자 예정보다 일찍 공개했어요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">2025.5<small>1차 연기</small></div><div class="bd"><div class="rv-h">2025년 가을 → 2026년 5월</div><div class="rv-b"><div><p>완성도를 이유로 처음 출시를 미뤘어요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">2025.11<small>2차 연기</small></div><div class="bd"><div class="rv-h">2026년 5월 → 11월 19일</div><div class="rv-b"><div><p>반년을 더 미루며 최종 출시일을 확정했어요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">2026.11<small>출시</small></div><div class="bd"><div class="rv-h">PS5 · Xbox Series X|S 출시</div><div class="rv-b"><div><p>첫날 37.9억 달러, 메타크리틱 99점.</p></div></div></div></div>
+          </div>` },
+        { t: 'paper', src: 'SOURCE · Take-Two Interactive 보도자료 (2026.11.20)', html: `${K('WHY', '왜 이렇게 팔렸나')}${H('기다린 사람이<br><span class="hl">이만큼</span> 많았다')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>13년 쌓인 팬</b><p>GTA 5만 약 <strong>2억 3,500만 장</strong>, 시리즈 전체로는 약 4억 8,000만 장이 팔렸어요.</p></div></li>
+            <li><span class="n">2</span><div><b>미룰수록 커진 기대</b><p>두 번 연기되는 동안 출시 전 판매만 <strong>3,250만 장</strong>(역대 최고).</p></div></li>
+            <li><span class="n">3</span><div><b>역대 최고 평점</b><p>메타크리틱 <strong>99점</strong>. Take-Two는 "역대 최고 평점 게임"이라고 발표했어요.</p></div></li>
+          </ol>
+          <div class="qt sm push"><span>SERIES TOTAL</span><b>GTA 시리즈 누적 약 4억 8,000만 장</b><p>Take-Two 발표 기준, 출고량(sold-in)</p></div>` },
+        { t: 'dark', hint: '막대를 밀어 내 출생연도를 넣어보세요', src: 'CALCULATOR · 출생연도로 센 나이 (생일 전이면 한 살 적어요)', html: `${K('MY AGE', '그때 나는')}${H('GTA 5 나왔을 때<br>나는 <span class="hl">몇 살</span>?')}
+          <div data-mod="age">
+            <div class="in-row"><span>출생연도</span><span class="an"><b class="a-y">1998</b><small>년생</small></span></div>
+            <input class="slider" type="range" min="1975" max="2010" step="1" value="1998" aria-label="출생연도">
+            <div class="cmp age">
+              <div><h3>GTA 5 · 2013.9</h3><span class="big"><b class="an a-5">15</b>살</span></div>
+              <div class="on"><h3>GTA 6 · 2026.11</h3><span class="big"><b class="an a-6">28</b>살</span></div>
+            </div>
+          </div>
+          <div class="ask">${ICON.chat}<div><b>GTA 5 나왔을 때 몇 살이었나요?</b><span>그때 기억을 댓글로 남겨주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('GTA 6,<br>이것만 기억하세요', ['출시 첫날 37.9억 달러(약 5조 원), 엔터테인먼트 역대 최대 출시', 'GTA 5 첫날의 약 4.7배, 출시 전에만 3,250만 장', '두 번 미뤄진 끝에 13년 2개월 만에 나온 신작'], 'GTA 이야기 나올 때 꺼내보기', '같이 기다린 친구에게 보내주세요', '출처: Take-Two Interactive(2026.11.20, 회사 추정치 · 2013.9.18), Box Office Mojo. 원화는 1달러 1,330원대로 환산.') },
+      ],
+      caption: `출시 하루 만에 5조 원 팔린 게임 🎮
+
+GTA 6가 11월 19일 나왔어요. GTA 5 이후 13년 2개월 만의 신작이에요.
+Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). 영화·음악을 통틀어 엔터테인먼트 역사상 가장 큰 출시래요.
+
+✔️ GTA 5 첫날(8억 달러)의 약 4.7배
+✔️ 출시 전에만 3,250만 장, 메타크리틱 99점
+✔️ 두 번 미뤄진 13년의 타임라인
+
+💬 GTA 5 나왔을 때 몇 살이었나요?
+
+* 판매액은 회사 추정치(11월 19일 하루, 전 세계 소매 판매)예요.
+출처: Take-Two Interactive 보도자료(2026.11.20)
+
+#GTA6 #GTA #게임 #락스타게임즈 #게임뉴스`,
+      checks: ['37.9억 달러는 Take-Two 회사 추정치예요(11월 19일 하루, 전 세계 소매 판매). 카드에 "회사 추정"으로 적었어요.', '처음 제안했던 18.4억 달러·1,900만 장은 분석 업체(센서타워) 추정치였는데, 이후 나온 회사 공식 발표로 바꿨어요.', '원화 환산은 11월 중순 환율(1달러 1,330원대) 기준이에요.', '엔드게임 비교(첫 주말 5일, 12억 달러)와 트레일러·연기 날짜는 기존 보도 기준이에요.', '표지는 Rockstar Games 공식 커버 아트예요. 저작권은 Rockstar Games에 있어요. 총기가 보이는 부분은 헤드라인 아래로 가려져요.'],
+      sources: [['Take-Two · GTA VI Shatters Entertainment Box Office Records (2026.11.20)', 'https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records'], ['Rockstar Games · Grand Theft Auto VI', 'https://www.rockstargames.com/VI'], ['Box Office Mojo · Avengers: Endgame', 'https://www.boxofficemojo.com/title/tt4154796/']],
+    },
+
+    /* ============ 개운 소비 ============ */
+    {
+      id: 'luck', label: '개운 소비', tag: 'LUCKY ITEMS',
+      pal: { ink: '#2B0A08', paper: '#FFF4CC', accent: '#FF5B45', on: '#FFF4E6' },
+      title: '불안하면 산다, 액막이 키링이 품절인 이유',
+      blurb: '액막이 북어부터 소금단지, 행운 팔찌까지. 숫자로 보는 개운 소비와 물건별 의미, 재미로 고르는 내년의 운. 7장.',
+      cards: [
+        { t: 'cover', chip: '개운 소비', h: '불안하면 산다,<br>액막이 키링이<br><span class="hl">품절</span>인 이유', sub: '29CM 액막이 상품 판매량, 1년 새 29배' },
+        { t: 'dark', src: 'SOURCE · 한국경제 (2026.11.26, 12.1) · 29CM·카카오 수치', html: `${K('DATA', '숫자로 보면')}${H('운을 사는 사람들,<br><span class="hl">이만큼</span> 늘었다')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">29</span><span class="u">배</span><p>액막이 상품 판매량<br>29CM · 1~10월, 전년 대비</p></div>
+            <div class="stat hot"><span class="an">18</span><span class="u">배</span><p>소금단지 거래액<br>29CM · 같은 기간</p></div>
+            <div class="stat"><span class="an">+74</span><span class="u">%</span><p>'행운' 키워드 검색량<br>29CM</p></div>
+            <div class="stat"><span class="an">+37</span><span class="u">%</span><p>행운·부적 선물 규모<br>카카오톡 선물하기</p></div>
+          </div>
+          <div class="qt sm"><span>KEYWORD</span><b>개운(開運) 소비</b><p>운세를 점치는 대신, 좋은 운을 스스로 만든다는 뜻을 담은 물건에 돈을 쓰는 것</p></div>
+          <p class="note push">카카오톡 선물하기는 2025년 3월~2026년 2월, 전년 같은 기간 대비예요.</p>` },
+        { t: 'paper', src: 'SOURCE · 한국경제 (2026.11.26, 12.1)', html: `${K('HOT ITEMS', '요즘 팔리는 것')}${H('요즘 잘 팔리는<br><span class="hl">개운템</span> 5')}
+          <div class="rows">
+            <div class="row"><div class="k">오늘의집</div><div class="v">액막이 북어<small>검색하면 관련 상품 1,300개 넘게 나와요</small></div></div>
+            <div class="row"><div class="k">29CM</div><div class="v">소금단지<small>거래액 18배 (1~10월, 전년 대비)</small></div></div>
+            <div class="row"><div class="k">조폐공사</div><div class="v">돈명태 마그넷 · 돈달력<small>4차 예약도 바로 소진 · 돈달력은 작년 4,000부 하루 완판</small></div></div>
+            <div class="row"><div class="k">이디야</div><div class="v">붕어빵 액막이 키링<small>사전 공개 경쟁률 약 46대 1 (2025년 말)</small></div></div>
+            <div class="row"><div class="k">명품</div><div class="v">못·T자 팔찌<small>중국 SNS에서 까르띠에·티파니 팔찌에 행운 해석</small></div></div>
+          </div>` },
+        { t: 'dark', hint: '물건을 눌러 담긴 뜻을 보세요', src: 'SOURCE · 한국경제 (2026.11.26, 12.1) · 전해지는 의미예요, 효과 보장 없음', html: `${K('MEANING', '무슨 뜻일까')}${H('왜 하필<br><span class="hl">북어</span>일까?')}
+          <div class="rvs tight" data-mod="rv">
+            ${RV('북어(명태)', '개업식·고사 때 실타래를 감아 걸던 물건이에요.', true, '나쁜 기운을 막는다')}
+            ${RV('소금단지', '나쁜 기운을 막고 재물을 부른다는 뜻이에요.', false, '재물운')}
+            ${RV('네잎클로버', '반클리프 아펠 알함브라(1968)도 이 모양이에요.', false, '행운')}
+            ${RV('뱀', '불가리 세르펜티(1948)에 담긴 상징이에요.', false, '보호와 재생')}
+          </div>` },
+        { t: 'paper', src: 'SOURCE · 한국경제 (2026.11.26, 12.1)', html: `${K('WHY', '왜 지금')}${H('왜 지금<br><span class="hl">운</span>을 살까')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>불안을 달래는 소비</b><p>불확실한 미래에 대한 불안을 <strong>구매로 달래려는 심리</strong>라는 분석이에요.</p></div></li>
+            <li><span class="n">2</span><div><b>적은 돈, 큰 위안</b><p>비교적 적은 비용으로 심리적 만족을 얻고, 선물로 마음도 전해요.</p></div></li>
+            <li><span class="n">3</span><div><b>예언보다 놀이</b><p>운세박람회엔 <strong>1만 3,000명</strong>, 29CM 체험 부스엔 나흘간 1만 4,000건.</p></div></li>
+          </ol>
+          <div class="qt sm"><span>CNN 분석 · 중국</span><b>"장신구로 정서적 위안을"</b><p>고용 불안과 더딘 경기 회복 속 젊은 층의 선택이라는 분석이에요.</p></div>
+          <p class="flag push">새로 생긴 말 · 운테리어(운+인테리어), 럭키슈머(럭키+컨슈머)</p>` },
+        { t: 'dark', hint: '필요한 운을 하나 골라보세요', src: 'SOURCE · 한국경제 (2026.12.1) · 재미로 보는 해석이에요', html: `${K('PICK', '재미로 고르기')}${H('2027년, 나한테<br>필요한 <span class="hl">운</span>은?')}
+          <div class="pks luck" data-mod="pick">
+            <div class="pk" role="button" tabindex="0"><span class="t">재물운</span><span class="p">소금단지</span><ul><li>돈달력·돈명태도 같은 뜻</li></ul></div>
+            <div class="pk" role="button" tabindex="0"><span class="t">직장운</span><span class="p">T자 팔찌</span><ul><li>중국 SNS의 티파니 해석</li></ul></div>
+            <div class="pk" role="button" tabindex="0"><span class="t">나쁜 인연 끊기</span><span class="p">못 팔찌</span><ul><li>까르띠에 저스트 앵 끌루</li></ul></div>
+            <div class="pk" role="button" tabindex="0"><span class="t">무탈한 한 해</span><span class="p">액막이 북어</span><ul><li>현관에 거는 장식</li></ul></div>
+          </div>
+          <div class="ask">${ICON.chat}<div><b>내년에 제일 필요한 운은?</b><span>댓글로 하나만 골라주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('개운 소비,<br>이것만 기억하세요', ['29CM 액막이 상품 판매량 29배, 소금단지 거래액 18배', '북어 장식·소금단지·돈달력·행운 팔찌까지 번진 개운 소비', '불안한 때 적은 돈으로 얻는 위안이라는 분석'], '새해 선물 고를 때 꺼내보기', '집들이·새해 선물 고민하는 친구에게 보내주세요', '출처: 한국경제(2026.11.26, 12.1). 29CM·카카오·오늘의집·한국조폐공사·이디야커피 발표 수치.') },
+      ],
+      caption: `불안하면 산다, 액막이 키링이 품절인 이유 🧿
+
+가방엔 액막이 키링, 현관엔 북어 장식, 거실엔 소금단지.
+좋은 운을 스스로 만든다는 '개운(開運) 소비'가 번지고 있어요.
+
+✔️ 29CM 액막이 상품 판매량 29배, 소금단지 거래액 18배
+✔️ 조폐공사 돈명태·돈달력, 이디야 붕어빵 액막이 키링까지
+✔️ 북어·소금단지·네잎클로버에 담긴 뜻
+
+💬 2027년, 가장 필요한 운은 뭐예요?
+
+* 재미와 의미로 보는 소비예요. 효과를 보장하는 상품은 아니에요.
+출처: 한국경제(2026.11.26, 12.1)
+
+#액막이 #개운 #행운템 #새해선물 #트렌드`,
+      checks: ['29배·18배·74%는 29CM, 37%는 카카오 수치를 인용한 한국경제 보도 기준이에요(원문 확인 완료).', '이디야 붕어빵 액막이 키링은 2025년 말 출시 상품이에요. 지금 판매 중인지는 확인하지 못했어요.', '북어·소금단지 등의 의미는 전해지는 이야기예요. 카드에 "효과 보장 없음"을 적었어요.', '6번 카드의 운별 추천은 재미로 묶은 거예요.'],
+      sources: [['한국경제 · 사주 보고 더 불안했는데 잘됐다, 순식간에 품절 대란 (2026.12.1)', 'https://www.hankyung.com/article/2026120125761'], ['한국경제 · 돈 들어온다길래 샀어요, 요즘 2030 푹 빠진 뜻밖의 물건 (2026.11.26)', 'https://www.hankyung.com/article/202611247863i']],
+    },
+
+    /* ============ 근본이즘 · 올드 아이폰 ============ */
+    {
+      id: 'retro', label: '근본이즘', tag: 'OLD IPHONE',
+      pal: { ink: '#161514', paper: '#F2EFEA', accent: '#FFB59E', on: '#F5F2EE' },
+      title: '10년 넘은 아이폰을 왜 지금 살까',
+      blurb: '아이폰 6S 중고 등록 519%, 코닥 차메라 품절. 원조를 찾는 근본이즘과 중고 6S 사기 전 체크리스트. 7장.',
+      cards: [
+        { t: 'cover', chip: '근본이즘', h: '10년 넘은 아이폰을<br><span class="hl">왜 지금</span> 살까?', sub: '번개장터 아이폰 6S 등록 건수 519% 증가' },
+        { t: 'dark', src: 'SOURCE · 스포츠경향 (2026.2.12), 아이뉴스24 (2026.4.11)', html: `${K('DATA', '숫자로 보면')}${H('아이폰 6S,<br>중고 시장에서 <span class="hl">다시</span>')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">+519</span><span class="u">%</span><p>아이폰 6S 등록 건수<br>번개장터 · 전년 대비</p></div>
+            <div class="stat"><span class="an">+28</span><span class="u">%</span><p>아이폰 6S 거래량<br>번개장터 · 전년 대비</p></div>
+            <div class="stat"><span class="an">2015</span><span class="u">년</span><p>아이폰 6S 출시<br>11년 전 모델</p></div>
+            <div class="stat"><span class="an">~30</span><span class="u">만 원대</span><p>올드 아이폰 시세<br>10만 원 미만부터</p></div>
+          </div>
+          <div class="qt sm"><span>20대 직장인 · 아이뉴스24</span><b>"올드 아이폰은<br>더 따뜻한 느낌이 있어요"</b></div>
+          <p class="note push">번개장터 수치는 2026년 2월, 시세는 2026년 4월 보도 기준이에요.</p>` },
+        { t: 'paper', src: 'SOURCE · 스포츠경향 (2026.2.12)', html: `${K('KEYWORD', '근본이즘')}${H('옛날 감성 말고<br><span class="hl">원조</span>를 산다')}
+          <div class="qt" style="margin-top:30px"><span>DEFINITION</span><b>근본이즘</b><p>빨리 바뀌는 유행에 지친 소비자가 제품의 본질과 브랜드 고유의 헤리티지에 돈을 쓰는 현상</p></div>
+          <div class="rows" style="margin-top:26px">
+            <div class="row"><div class="k">카메라</div><div class="v">코닥 차메라<small>80년대 일회용 카메라 감성 키링, 출시 직후 품절</small></div></div>
+            <div class="row"><div class="k">라면</div><div class="v">삼양1963<small>36년 만에 우지를 다시 쓴 라면, 한 달 700만 개</small></div></div>
+            <div class="row"><div class="k">키링</div><div class="v">관절인형 키링<small>100년 넘은 테디베어 방식의 인형 (오시토이)</small></div></div>
+          </div>` },
+        { t: 'dark', src: 'SOURCE · 아이뉴스24 (2026.4.11), 스포츠경향 (2026.2.12)', html: `${K('WHY 6S', '왜 하필')}${H('왜 하필<br><span class="hl">6S</span>일까')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>AI 보정이 덜한 사진</b><p>저채도 색감과 노이즈가 필름 같다는 평가</p></div></li>
+            <li><span class="n">2</span><div><b>1200만 화소, 렌즈 하나</b><p>6S·SE 1세대 모두 조리개 f/2.2 단일 카메라</p></div></li>
+            <li><span class="n">3</span><div><b>10만 원 미만부터</b><p>상태 따라 30만 원대까지, 일본에서 사 오기도</p></div></li>
+            <li><span class="n">4</span><div><b>찍고 바로 에어드롭</b><p>메인 폰은 따로, 사진용 세컨폰으로 투트랙</p></div></li>
+          </ol>
+          <div class="ask">${ICON.chat}<div><b>여러분의 첫 아이폰은 뭐였나요?</b><span>댓글로 모델명을 남겨주세요.</span></div></div>` },
+        { t: 'paper', hint: '가운데 막대를 밀어 비교해보세요', src: 'PHOTO · Joseph Gonzalez (Unsplash) / Wikimedia Commons, CC0 · 필터 연출', html: `${K('LOOK', '어떤 느낌이길래')}${H('선명함 대신<br><span class="hl">물 빠진</span> 색감')}
+          <div data-mod="wipe">
+            <div class="wipe ph"><img class="base" src="photos/waffle/cover.jpg" alt="카페 테이블 위 와플과 커피"><div class="top-l"><img src="photos/waffle/cover.jpg" alt=""><svg class="grain" viewBox="0 0 300 300" preserveAspectRatio="none" aria-hidden="true"><filter id="grn"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="300" height="300" filter="url(#grn)"/></svg></div><div class="div"></div><span class="lab l">요즘 폰</span><span class="lab r">올드 아이폰 느낌</span></div>
+            <input class="slider vo" type="range" min="0" max="100" value="50" aria-label="비교 위치">
+          </div>
+          <p class="note push">아이폰 6S로 찍은 사진이 아니에요. 기사 속 특징(저채도·빛 번짐·노이즈)을 필터로 흉내 낸 예시예요.</p>` },
+        { t: 'dark', hint: '확인한 항목을 눌러 지워보세요. 이 기기에 저장돼요', src: 'SOURCE · iPhone 6S 지원 iOS 버전 (Wikipedia) · 에디터 정리', html: `${K('CHECKLIST', '사기 전에', '눌러서 체크')}${H('중고 6S 사기 전<br><span class="hl">6가지</span> 체크')}
+          <div class="cks two big" data-mod="check">
+            ${['배터리 성능<small>설정 → 배터리 → 성능 상태</small>', '활성화 잠금 해제<small>이전 주인 Apple ID 로그아웃</small>', 'iOS 15까지만 지원<small>최신 앱은 안 깔릴 수 있어요</small>', '렌즈 흠집·먼지<small>사진용이면 가장 중요</small>', '저장 용량<small>16GB 모델은 금방 차요</small>', '이어폰 단자<small>6S·SE 1세대는 3.5mm 단자</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
+          </div>
+          <p class="note push">유심 없이 와이파이로만 써도 사진 찍고 에어드롭으로 옮기는 데는 문제없어요.</p>` },
+        { t: 'accent', html: SUM('근본이즘,<br>이것만 기억하세요', ['번개장터 아이폰 6S 등록 519%↑, 거래량 28%↑', 'AI 보정 없는 색감을 찾아 올드 아이폰을 사진용 세컨폰으로', '사기 전 배터리·활성화 잠금·iOS 지원 범위부터 확인'], '중고 아이폰 살 때 꺼내보기', '서랍 속 옛날 폰 있는 친구에게 보내주세요', '출처: 스포츠경향(2026.2.12), 아이뉴스24(2026.4.11). 시세는 상태·시기에 따라 달라요.') },
+      ],
+      caption: `10년 넘은 아이폰을 왜 지금 살까? 📱
+
+중고거래 플랫폼 번개장터에서 아이폰 6S 등록 건수가 전년보다 519% 늘었대요.
+코닥 초소형 카메라 '차메라'는 출시 직후 품절됐고요.
+빠르게 바뀌는 유행에 지쳐 '원조'를 찾는 소비, 근본이즘이에요.
+
+✔️ 올드 아이폰 시세: 10만 원 미만~30만 원대
+✔️ 왜 하필 6S? AI 보정 덜한 색감과 노이즈
+✔️ 중고 6S 사기 전 6가지 체크리스트
+
+💬 여러분의 첫 아이폰은 뭐였나요?
+
+출처: 스포츠경향(2026.2.12), 아이뉴스24(2026.4.11)
+
+#아이폰6s #올드아이폰 #근본이즘 #레트로 #세컨폰`,
+      checks: ['519%·28%는 2026년 2월 보도(번개장터 수치)예요. 최신 수치가 아니라는 점을 카드에 적었어요.', '시세(10만 원 미만~30만 원대)는 2026년 4월 보도 기준이에요.', '5번 카드 비교 사진은 실제 아이폰 6S 사진이 아니라 필터 연출이라고 카드에 적었어요.', '표지는 아이폰 6S Plus 사진(CC BY 2.0)이에요. 아랫부분은 배경을 늘려 채웠어요.'],
+      sources: [['스포츠경향 · 돌고 돌아 클래식, 2026년 MZ 소비 키워드 근본이즘 (2026.2.12)', 'https://sports.khan.co.kr/article/202602121512003/'], ['아이뉴스24(다음) · 10년 전 아이폰 다시 사는 2030 (2026.4.11)', 'https://v.daum.net/v/20260411074403864'], ['Wikipedia · iPhone 6S (지원 iOS 버전)', 'https://en.wikipedia.org/wiki/IPhone_6S'], ['비교 사진 · Fruit waffles and coffee (Unsplash), CC0', 'https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg']],
     },
   ];
 
@@ -437,6 +725,10 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
     aisong: { src: 'photos/aisong/cover.jpg', pos: '56% 14%', zoom: 1.34, labels: [{ x: 96, y: 250, t: '11.13 멜론 TOP100 1위', s: 'AI 활용곡 첫 1위 (보도)' }, { x: 96, y: 520, t: '보컬 · SUNO', s: '생성형 음악 AI' }], credit: '머무르 〈꿈꾸던 어른이 되었나요?〉 앨범 커버 · 멜론', page: 'https://www.melon.com/album/detail.htm?albumId=13744621', what: '앨범 커버' },
     waffle: { src: 'photos/waffle/cover.jpg', pos: '46% 50%', credit: '자료 사진 · Joseph Gonzalez (Unsplash) / Wikimedia Commons, CC0', page: C + 'Fruit_waffles_and_coffee_(Unsplash).jpg', what: '블루베리·크림 와플 (와플대학 제품 아님)' },
     cake: { src: 'photos/cake/cover.png', cutout: true, labels: [{ x: 96, y: 200, t: '31,000 → 23,900원', s: '해피오더 사전예약가' }, { x: 700, y: 200, t: '팡팡! 홀리데이', s: '배스킨라빈스' }], credit: '배스킨라빈스 공식 홈페이지 제품 사진', page: 'https://www.baskinrobbins.co.kr/menu/list.php?category=B', what: '배스킨라빈스 팡팡! 홀리데이' },
+    tax: { src: 'photos/tax/cover.jpg', pos: '50% 50%', labels: [{ x: 96, y: 230, t: '최대 148.5만 원', s: '연금저축·IRP 세액공제' }, { x: 660, y: 330, t: '12.31 마감', s: '올해 지출 인정 마지막 날' }], credit: 'Wikimedia Commons (Unsplash), CC0', page: C + 'Desktop_with_laptop_and_calculator_(Unsplash).jpg', what: '계산기와 노트가 놓인 책상 (자료 사진)' },
+    gta: { src: 'photos/gta/cover.jpg', pos: '50% 0%', credit: 'Rockstar Games 공식 커버 아트 (rockstargames.com)', page: 'https://www.rockstargames.com/VI', what: 'GTA VI 스탠더드 에디션 커버' },
+    luck: { src: 'photos/luck/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 560, t: '×29', s: '29CM 액막이 상품 판매량' }, { x: 730, y: 250, t: '46 : 1', s: '이디야 키링 사전 경쟁률' }], credit: '이디야커피 제공 (인사이트), 크롭', page: 'https://www.insight.co.kr/news/534258', what: '이디야커피 붕어빵 액막이 키링' },
+    retro: { src: 'photos/retro/cover.jpg', pos: '50% 0%', credit: 'Brett Jordan / Wikimedia Commons, CC BY 2.0, 배경 확장·텍스트 추가', page: C + 'IPhone_6s_Plus_unboxing.jpg', what: '아이폰 6S 플러스' },
     boong: { src: 'photos/boong/cover.jpg', pos: '34% 50%', credit: 'Chae Ji-young / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가', page: C + '%EC%8B%9C%EC%9E%A5_2.jpg', what: '시장 붕어빵' },
   };
   issues.forEach((x) => {
