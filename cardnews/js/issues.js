@@ -46,7 +46,6 @@ window.TB = (() => {
   const CAKES = [
     { b: '배스킨라빈스', p: '팡팡! 홀리데이 (아이스크림)', list: 31000, pre: 23900, c: '해피오더 예약가 · 일반 사전예약 12/15까지', img: 'photos/cake/lineup/br.jpg' },
     { b: '뚜레쥬르', p: '홀리데이 스트로베리 퀸', list: 38000, pre: 30400, c: '앱 사전예약 20% · 쿠폰 쓰면 27,400원 · 12/22까지', img: 'photos/cake/lineup/tlj.jpg' },
-    { b: '팀홀튼', p: '베리 포레스트 생크림', list: 37000, pre: 31450, c: '15% 할인 · 1차 예약은 11/30 마감' },
     { b: '파리바게뜨', p: '베리밤 케이크', list: 42000, pre: 33600, c: '해피오더 20% · 파바앱 최대 30% · 12/19까지', img: 'photos/cake/lineup/pb.jpg' },
     { b: '스타벅스', p: '헬로키티 굴뚝쿠헨', list: 39000, pre: 35100, c: '리워드 10%는 11/26 종료 · 제휴카드 10% 청구할인 · 12/11까지', img: 'photos/cake/lineup/sb.jpg', pos: '50% 0%' },
     { b: '투썸플레이스', p: '크림탑 스초생', list: 42000, pre: 37800, c: '투썸하트 앱 10%', img: 'photos/cake/lineup/ts.jpg' },
@@ -309,11 +308,11 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
       id: 'cake', label: '케이크 예약', tag: 'XMAS CAKE',
       pal: { ink: '#2A0F18', paper: '#FFF0F2', accent: '#FF6B88', on: '#FFF0F2' },
       title: '25일 케이크, 왜 벌써 예약할까',
-      blurb: '6개 브랜드 크리스마스 케이크 사전예약가와 마감일, 내 예산으로 고르기. 6장.',
+      blurb: '5개 브랜드 크리스마스 케이크 사진과 사전예약가, 마감일, 내 예산으로 고르기. 7장.',
       cards: [
         { t: 'cover', lt: 1, chip: '크리스마스 케이크', h: '25일 케이크,<br><span class="hl">왜 벌써</span> 예약할까', sub: '앱으로 미리 사면 정가보다 10~23% 싸요', labels: [{ x: 96, y: 520, t: '31,000 → 23,900원', s: '배스킨라빈스 해피오더' }, { x: 700, y: 520, t: '12.11 · 12.15', s: '스벅·배라 예약 마감' }] },
-        { t: 'paper', hint: '브랜드별 케이크를 사진으로 먼저 비교해보세요', src: 'PHOTO · 배스킨라빈스 공식 홈페이지 · 파리바게뜨·CJ푸드빌·스타벅스코리아·투썸플레이스 제공', html: `${K('LINEUP', '올해 케이크 6')}${H('올해 케이크, <span class="hl">눈으로</span> 고르기')}
-          <div class="lu">${CAKES.map((c) => `<div class="lu-t">${c.img ? `<div class="lu-i"><img src="${c.img}" alt="${c.b} ${c.p}"${c.pos ? ` style="object-position:${c.pos}"` : ''}></div>` : `<div class="lu-i none"><span>1차 예약 마감<small>11/30 · 공식 사진 없음</small></span></div>`}<div class="lu-b"><b>${c.b}</b><span>${c.p}</span></div><div class="lu-p"><span class="an">${c.pre.toLocaleString('en-US')}</span><s>${c.list.toLocaleString('en-US')}</s><em>−${Math.round((1 - c.pre / c.list) * 100)}%</em></div></div>`).join('')}</div>` },
+        { t: 'paper', hint: '브랜드별 케이크를 사진으로 먼저 비교해보세요', src: 'PHOTO · 배스킨라빈스 공식 홈페이지 · 파리바게뜨·CJ푸드빌·스타벅스코리아·투썸플레이스 제공', html: `${K('LINEUP', '올해 케이크 5')}${H('올해 케이크, <span class="hl">눈으로</span> 고르기')}
+          <div class="lu">${CAKES.map((c) => `<div class="lu-t"><div class="lu-i"><img src="${c.img}" alt="${c.b} ${c.p}"${c.pos ? ` style="object-position:${c.pos}"` : ''}></div><div class="lu-b"><b>${c.b}</b><span>${c.p}</span></div><div class="lu-p"><span class="an">${c.pre.toLocaleString('en-US')}</span><s>${c.list.toLocaleString('en-US')}</s><em>−${Math.round((1 - c.pre / c.list) * 100)}%</em></div></div>`).join('')}<div class="lu-t lu-sum"><div><span>가장 싼 곳</span><b>배스킨라빈스</b><i class="an">23,900원</i></div><div><span>할인 가장 큰 곳</span><b>배스킨라빈스</b><i class="an">−23%</i></div><div><span>가장 빠른 마감</span><b>스타벅스</b><i class="an">12.11</i></div></div></div>` },
         { t: 'dark', hint: '정렬을 바꾸거나 브랜드를 눌러 조건을 보세요', src: 'SOURCE · ZDNet Korea, 세계일보 (2026.11)', html: `${K('PRICE', '사전예약가')}${H('예약만 해도<br><span class="hl">이만큼</span> 싸다')}
           <div data-mod="bars" class="barsw">
             <div class="seg"><button class="on" data-s="pre">예약가 낮은 순</button><button data-s="off">할인율 큰 순</button></div>
@@ -322,7 +321,6 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
           <p class="note push">앱·해피오더 예약가(2026.11 보도), 쿠폰 제외. 점선은 정가예요.</p>` },
         { t: 'paper', hint: '오늘 날짜 기준으로 남은 날이 계산돼요', src: 'SOURCE · 세계일보, ZDNet Korea, 블로그 정리', html: `${K('DEADLINE', '마감 일정')}${H('할인은<br><span class="hl">25일 전</span>에 끝난다')}
           <div class="cal" data-mod="cal">
-            <div class="cl" data-d="2026-11-30"><span class="an">11.30</span><b>팀홀튼<small>1차 예약</small></b><span class="dd"></span></div>
             <div class="cl" data-d="2026-12-11"><span class="an">12.11</span><b>스타벅스<small>사전예약</small></b><span class="dd"></span></div>
             <div class="cl" data-d="2026-12-15"><span class="an">12.15</span><b>배스킨라빈스<small>일반 사전예약</small></b><span class="dd"></span></div>
             <div class="cl" data-d="2026-12-19"><span class="an">12.19</span><b>파리바게뜨<small>사전예약</small></b><span class="dd"></span></div>
@@ -333,11 +331,11 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
           <p class="note push">* 투썸은 블로그 정리 기준이에요. 나머지는 브랜드 발표 기준. 일부 케이크는 벌써 품절됐다는 보도도 있어요(11.28).</p>` },
         { t: 'dark', hint: '막대를 밀어 예산을 바꿔보세요', src: 'SOURCE · ZDNet Korea, 세계일보 (2026.11)', html: `${K('BUDGET', '예산 맞추기')}${H('내 예산이면<br><span class="hl">어디까지</span>?')}
           <div data-mod="budget">
-            <div class="bud-read"><span class="an"><b class="bud-v">32,000</b><small>원</small></span><p><span>사전예약가 기준</span><b class="bud-c">6곳 중 3곳</b></p></div>
+            <div class="bud-read"><span class="an"><b class="bud-v">32,000</b><small>원</small></span><p><span>사전예약가 기준</span><b class="bud-c">5곳 중 2곳</b></p></div>
             <input class="slider" type="range" min="20000" max="40000" step="500" value="32000" aria-label="예산">
             <div class="bud-l"></div>
           </div>
-          <p class="note push">팀홀튼 1차 예약은 11/30에 마감됐어요.</p>` },
+          <p class="note push">쿠폰·제휴카드 적용 전 예약가 기준이에요. 스타벅스는 제휴카드 10% 청구할인 기준.</p>` },
         { t: 'paper', src: 'SOURCE · ZDNet Korea, 세계일보 (2026.11)', html: `${K('CHECK', '비교 전에')}${H('가격표만 보고<br><span class="hl">고르면</span> 안 되는 이유')}
           <ol class="nl">
             <li><span class="n">1</span><div><b>종류가 달라요</b><p>배스킨라빈스는 <strong>아이스크림 케이크</strong>라 다른 케이크와 단순 비교가 어려워요.</p></div></li>
@@ -352,7 +350,7 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 크리스마스 케이크는 앱으로 미리 예약하면 정가보다 10~23% 싸요.
 배스킨라빈스는 31,000원짜리가 해피오더 예약으로 23,900원.
 
-✔️ 6개 브랜드 케이크 사진·사전예약가 한눈에 비교
+✔️ 5개 브랜드 케이크 사진·사전예약가 한눈에 비교
 ✔️ 스타벅스 12/11, 배스킨라빈스 12/15, 파리바게뜨 12/19, 뚜레쥬르 12/22 마감
 ✔️ 아이스크림 케이크와 생크림 케이크는 단순 비교 금물
 
@@ -363,7 +361,7 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 📸 케이크 사진: 배스킨라빈스 공식 홈페이지, 파리바게뜨·CJ푸드빌·스타벅스코리아·투썸플레이스 제공
 
 #크리스마스케이크 #케이크예약 #크리스마스 #사전예약 #배스킨라빈스 #파리바게뜨 #뚜레쥬르 #카드뉴스`,
-      checks: ['예약가는 2026년 11월 보도 기준이에요. 결제 직전 앱에서 최종가를 확인하세요.', '스타벅스 제품명은 공식 사진 설명(헬로키티 굴뚝쿠헨) 기준으로 고쳤어요. 지디넷은 "초코 트리바움쿠헨"으로 적었는데, 이 이름은 11/30 온라인 출시된 다른 제품이에요. 가격 3만9000원은 지디넷 기준이에요.', '스타벅스 리워드 10% 할인은 11/26 예약분까지였어요. 지금은 신한·우리카드 결제 시 10% 청구할인(서울신문 보도).', '팀홀튼은 공식 사진을 찾지 못해 사진 없이 표시했어요.', '투썸 마감일(12/20)은 블로그 정리 기준이에요. 파리바게뜨 12/19·뚜레쥬르 12/22는 브랜드 발표로 확인했어요.', '팀홀튼 1차 예약은 11/30 마감이고, 2차 예약 여부는 확인하지 못했어요.'],
+      checks: ['예약가는 2026년 11월 보도 기준이에요. 결제 직전 앱에서 최종가를 확인하세요.', '스타벅스 제품명은 공식 사진 설명(헬로키티 굴뚝쿠헨) 기준으로 고쳤어요. 지디넷은 "초코 트리바움쿠헨"으로 적었는데, 이 이름은 11/30 온라인 출시된 다른 제품이에요. 가격 3만9000원은 지디넷 기준이에요.', '스타벅스 리워드 10% 할인은 11/26 예약분까지였어요. 지금은 신한·우리카드 결제 시 10% 청구할인(서울신문 보도).', '투썸 마감일(12/20)은 블로그 정리 기준이에요. 파리바게뜨 12/19·뚜레쥬르 12/22는 브랜드 발표로 확인했어요.'],
       sources: [['ZDNet Korea · 크리스마스 케이크 가격 줄세워보니', 'https://zdnet.co.kr/view/?no=20261120165250'], ['세계일보 · 앱 예약하니 2만3900원', 'https://www.segye.com/newsView/20261123502816'], ['세계일보 · 크리스마스 케이크 벌써 품절 대란', 'https://www.segye.com/newsView/20261128502009'], ['케이크 사진 · 배스킨라빈스 공식 홈페이지 케이크 메뉴', 'https://www.baskinrobbins.co.kr/menu/list.php?category=B'], ['케이크 사진 · 파리바게뜨 제공 (인사이트)', 'https://www.insight.co.kr/news/581370'], ['케이크 사진 · CJ푸드빌 뉴스룸 (뚜레쥬르)', 'https://cjnews.cj.net/?p=82414'], ['케이크 사진 · 스타벅스코리아 제공 (서울신문)', 'https://m.seoul.co.kr/news/newsView.php?id=20261115500032'], ['케이크 사진 · 투썸플레이스 제공 (ZDNet Korea)', 'https://zdnet.co.kr/view/?no=20261120165250']],
       cakes: CAKES,
     },
