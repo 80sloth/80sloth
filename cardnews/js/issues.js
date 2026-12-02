@@ -428,6 +428,26 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
     },
   ];
 
+  /* cover photos: CC0 / CC BY only, so a credit is all the license asks (no share-alike). Files and metadata: photos/credits.json */
+  const C = 'https://commons.wikimedia.org/wiki/File:';
+  const PHOTOS = {
+    hiking: { src: 'photos/hiking/cover.jpg', pos: '36% 50%', labels: [{ x: 640, y: 196, t: '북한산센터', s: '우이동 등산로 초입' }, { x: 640, y: 560, t: '대여 품목 3가지', s: '2024년 서울시 안내' }], credit: 'Jo Hanshin / Wikimedia Commons, CC0', page: C + 'Insubong_Peak_of_Bukhansan_in_winter_in_Korea.jpg', what: '북한산 인수봉의 겨울' },
+    market: { src: 'photos/market/cover.jpg', pos: '64% 34%', zoom: 1.3, labels: [{ x: 96, y: 300, t: '11.19 – 1.3', s: '46일 운영' }, { x: 96, y: 560, t: '19세기 영국 콘셉트', s: '잠실 월드파크 잔디광장' }], credit: '자료 사진 · mauveine.kim / Wikimedia Commons, CC0', page: C + 'Seoul_Skyline_Night_2018.jpg', what: '잠실 롯데월드타워 야경 (마켓 현장 사진 아님)' },
+    aisong: { src: 'photos/aisong/cover.jpg', pos: '42% 50%', credit: '자료 사진 · wu yi (Unsplash) / Wikimedia Commons, CC0', page: C + 'Headphones_and_smartphone_(Unsplash).jpg', what: '헤드폰과 스마트폰' },
+    waffle: { src: 'photos/waffle/cover.jpg', pos: '46% 50%', credit: '자료 사진 · Joseph Gonzalez (Unsplash) / Wikimedia Commons, CC0', page: C + 'Fruit_waffles_and_coffee_(Unsplash).jpg', what: '블루베리·크림 와플 (와플대학 제품 아님)' },
+    cake: { src: 'photos/cake/cover.jpg', pos: '50% 40%', credit: '자료 사진 · Shisma / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가', page: C + 'Shortcake_.jpg', what: '딸기 케이크 (특정 브랜드 제품 아님)' },
+    boong: { src: 'photos/boong/cover.jpg', pos: '34% 50%', credit: 'Chae Ji-young / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가', page: C + '%EC%8B%9C%EC%9E%A5_2.jpg', what: '시장 붕어빵' },
+  };
+  issues.forEach((x) => {
+    const p = PHOTOS[x.id];
+    if (!p) return;
+    x.photo = p;
+    x.sources.unshift([`표지 사진 · ${p.what} · ${p.credit}`, p.page]);
+    const at = x.caption.lastIndexOf('\n\n#');
+    const line = `\n\n📸 표지 사진: ${p.credit}\n${decodeURI(p.page)}`;
+    x.caption = at > 0 ? x.caption.slice(0, at) + line + x.caption.slice(at) : x.caption + line;
+  });
+
   /* summary cards tease the next issue */
   issues.forEach((x, i) => {
     const nx = issues[i + 1];

@@ -25,11 +25,19 @@
 - `js/app.js` 뷰어와 인터랙션, `?export=<주제>` 출력 모드
 - `render.js` PNG 다시 뽑기: `node render.js` 또는 `node render.js cake boong`
 
-## 표지를 실제 사진으로 바꾸기
+## 표지 사진
 
-1. 저작권자에게 허락받은 사진(또는 직접 찍은 사진)을 `photos/<주제>/cover.jpg`로 저장해요.
-2. `js/issues.js`에서 해당 주제에 `photo: 'photos/<주제>/cover.jpg', credit: '@계정'`을 추가해요.
-3. `node render.js <주제>`를 실행하면 일러스트 대신 사진 표지가 나와요. 하단 그라데이션과 헤드라인 위치는 그대로예요.
+표지 6장은 위키미디어 공용의 CC0 / CC BY 4.0 실사예요. 출처는 `photos/CREDITS.md`에 정리돼 있어요.
+
+다른 사진으로 바꾸려면 이렇게 해요.
+1. 저작권자에게 허락받은 사진(또는 직접 찍은 사진)을 `photos/<주제>/cover.jpg`에 덮어써요.
+2. `js/issues.js`의 `PHOTOS`에서 해당 주제의 `credit`, `page`, `what`을 고쳐요.
+   - `pos`: 잘리는 위치 (예: '36% 50%')
+   - `zoom`: 확대 배율
+   - `labels`: 데이터 칩 위치
+3. `node render.js <주제>`로 다시 뽑아요.
+
+`PHOTOS`에서 해당 주제를 지우면 일러스트 표지로 돌아가요.
 
 ## 폰트
 

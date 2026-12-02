@@ -437,3 +437,8 @@
 .feel .on .an{color:var(--ink)}
 .feel b{display:block;font-size:96px;font-weight:900;letter-spacing:-.05em;line-height:1.05;margin-top:6px}
 .feel p{font-size:28px;font-weight:700;margin-top:4px}
+/* photo covers: darker top band so the header reads on any photo, stronger scrim under the headline */
+.cover.photo .scene{overflow:hidden}
+.cover.photo .scene::after{content:"";position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.7),rgba(0,0,0,.35) 55%,transparent)}
+.cover.photo .scrim{height:66%;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--ink) 55%,transparent) 28%,color-mix(in srgb,var(--ink) 92%,transparent) 58%,var(--ink) 100%)}
+.cover.photo .foot .src{max-width:720px;white-space:normal}
