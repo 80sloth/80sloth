@@ -470,9 +470,8 @@
 .lu-p s{font-size:20px;font-weight:700;color:var(--mut)}
 .lu-p em{margin-left:auto;font-style:normal;font-size:22px;font-weight:850;background:var(--ink);color:var(--accent);padding:2px 10px;border-radius:999px}
 
-.lu-sum{justify-content:space-between;background:var(--ink);color:var(--paper);border-radius:18px;padding:18px 24px;gap:0}
-.lu-sum>div{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:10px;padding:10px 0;border-top:2px solid color-mix(in srgb,var(--paper) 18%,transparent)}
-.lu-sum>div:first-child{border-top:0}
-.lu-sum span{font-size:20px;font-weight:700;color:color-mix(in srgb,var(--paper) 70%,transparent);white-space:nowrap}
-.lu-sum b{font-size:24px;font-weight:850;letter-spacing:-.03em;text-align:right;white-space:nowrap}
-.lu-sum i{font-style:normal;font-size:30px;color:var(--accent);white-space:nowrap}
+.lu-sum{justify-content:center;background:var(--ink);color:var(--paper);border-radius:18px;padding:16px 26px;gap:0}
+.lu-sum p{font-size:24px;font-weight:850;letter-spacing:-.03em;color:var(--accent);margin-bottom:6px}
+.lu-sum>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-top:2px solid color-mix(in srgb,var(--paper) 16%,transparent)}
+.lu-sum span{font-size:22px;font-weight:600;color:color-mix(in srgb,var(--paper) 78%,transparent);white-space:nowrap}
+.lu-sum b{font-size:25px;font-weight:850;letter-spacing:-.03em;white-space:nowrap}
