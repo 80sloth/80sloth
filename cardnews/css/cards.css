@@ -716,3 +716,10 @@
 .pks.phone .pk .p{font-size:44px;margin:2px 0 10px;line-height:1.1}
 .pks.phone .pk li{font-size:24px}
 .pks.phone{gap:14px;margin-top:28px}
+.card.accent .cl-today{color:var(--ink)}
+.card.accent .cl.soon .dd{background:var(--ink);color:var(--accent)}
+.cal.lg .cl{padding:26px 0;grid-template-columns:170px 1fr auto}
+.cal.lg .cl .an{font-size:56px}
+.cal.lg .cl .an.ko{font-family:"Pretendard";font-weight:850;font-size:38px;letter-spacing:-.03em}
+.cal.lg .cl b{font-size:34px}
+.cal.lg .cl b small{display:block;margin:4px 0 0;font-size:24px}

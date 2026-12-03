@@ -1193,9 +1193,9 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       id: 'olive', label: '올영세일', tag: 'OLIVE YOUNG SALE',
       pal: { ink: '#13261A', paper: '#F2F7EC', accent: '#9BE15D', on: '#F2F7EC' },
       title: '올영세일, 이번 토요일까지',
-      blurb: '올해 마지막 올영세일(11.29~12.5)과 2026 올리브영 어워즈 158개, 기획세트 비교용 100mL당 가격 계산기. 7장.',
+      blurb: '올해 마지막 올영세일(11.29~12.5), 구매 데이터로 고른 2026 올리브영 어워즈 158개, 수상템 팝업과 남은 날짜. 5장.',
       cards: [
-        { t: 'cover', chip: '올해 마지막 올영세일', h: '올영세일,<br><span class="hl">이번 토요일</span>까지', sub: '어워즈 158개 수상템, 기획세트는 100mL당으로 비교하기' },
+        { t: 'cover', chip: '올해 마지막 올영세일', h: '올영세일,<br><span class="hl">이번 토요일</span>까지', sub: '구매 데이터로 고른 어워즈 158개와 남은 날짜' },
         { t: 'dark', hint: '세일 마감까지 남은 시간이 실시간으로 줄어요', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('SALE', '세일 일정')}${H('올해 마지막 세일,<br><span class="hl">12월 5일</span>까지')}
           <div class="cd" data-mod="cd" data-at="2026-12-05T23:59:00+09:00"><span class="an cd-d">D-2</span><p>올영세일 마감<span class="cd-t">12.5 (토) 23:59</span></p></div>
           <div class="rows">
@@ -1209,51 +1209,43 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
             <div class="stat hot"><span class="an">1.9</span><span class="u">억 건</span><p>분석한 구매 데이터<br>2025.7.1 ~ 2026.6.30</p></div>
             <div class="stat"><span class="an">38</span><span class="u">개</span><p>시상 부문</p></div>
             <div class="stat"><span class="an">158</span><span class="u">개</span><p>수상 상품</p></div>
-            <div class="stat"><span class="an">25</span><span class="u">곳</span><p>수상템 팝업 매장<br>올리브영N 성수 포함</p></div>
+            <div class="stat"><span class="an">12</span><span class="u">회째</span><p>올해로 12번째 어워즈</p></div>
           </div>
           <div class="qt sm"><span>올해 새로 생긴 부문</span><b>베러 웰니스 · 서바이벌 뷰티 · 어드밴스드 더마</b><p>글로벌 부문은 외국인 구매 데이터로 따로 시상해요.</p></div>` },
-        { t: 'dark', src: 'SOURCE · 디지털데일리(2026.11.28), 위키트리(2026.11~12) · 브랜드 발표 기준, 광고 아님', html: `${K('EXAMPLES', '보도된 세일 예시')}${H('수상템,<br>이렇게 <span class="hl">나왔다</span>')}
+        { t: 'dark', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('POP-UP', '직접 보러 가기')}${H('수상템,<br><span class="hl">직접</span> 써보려면')}
           <div class="rows">
-            <div class="row"><div class="k">쿠션 1위</div><div class="v">정샘물 에센셜 스킨 누더 쿠션<small>쿠션 부문 1위</small></div></div>
-            <div class="row"><div class="k">패드</div><div class="v">스킨푸드 당근패드<small>패드 부문 6년 연속 수상 · 세일 한정 기획</small></div></div>
-            <div class="row"><div class="k">51% 할인</div><div class="v">닥터지 블랙 스네일 글로우 퍼밍 크림 기획<small>12.4 온라인 '오늘의 특가'엔 52%</small></div></div>
-            <div class="row"><div class="k">+4포</div><div class="v">오니스트 트리플콜라겐 오렌지<small>14포에 4포를 더한 한정 기획</small></div></div>
+            <div class="row"><div class="k">전국</div><div class="v">거점 매장 25곳 팝업<small>서울·경기·부산·제주 등</small></div></div>
+            <div class="row"><div class="k">성수</div><div class="v">트렌드팟 12.1 ~ 12.27<small>올리브영N 성수 팝업 공간, 카테고리별 수상 상품</small></div></div>
+            <div class="row"><div class="k">성수 1층</div><div class="v">트렌드파운틴 12.6 ~ 12.28<small>어워즈 연계 행사</small></div></div>
+            <div class="row"><div class="k">체험</div><div class="v">럭키드로우 · 스쿱 이벤트<small>팝업에서 하는 체험형 프로그램</small></div></div>
           </div>
-          <p class="note push">브랜드 발표를 정리한 거예요. 매장·온라인·회원 등급에 따라 실제 결제가는 달라요.</p>` },
-        { t: 'paper', hint: '두 상품의 가격과 용량을 넣어 비교해보세요', src: 'CALCULATOR · 예시 값이에요. 실제 상품 가격이 아니에요', html: `${K('CALCULATOR', '100mL당 가격', '예시')}${H('기획세트는<br><span class="hl">100mL당</span>으로 비교')}
-          <div data-mod="unit">
-            <div class="up">
-              <div><h3>A · 본품만<em>더 싸요</em></h3><label>가격 (원)<input class="u-p" type="number" inputmode="numeric" value="32000"></label><label>용량 (mL)<input class="u-v" type="number" inputmode="numeric" value="50"></label><label>증정 (mL)<input class="u-g" type="number" inputmode="numeric" value="0"></label><div class="r"><span class="an u-r">64,000</span><small>원 / 100mL · <span class="u-t">총 50mL 기준</span></small></div></div>
-              <div><h3>B · 기획세트<em>더 싸요</em></h3><label>가격 (원)<input class="u-p" type="number" inputmode="numeric" value="36000"></label><label>용량 (mL)<input class="u-v" type="number" inputmode="numeric" value="50"></label><label>증정 (mL)<input class="u-g" type="number" inputmode="numeric" value="25"></label><div class="r"><span class="an u-r">48,000</span><small>원 / 100mL · <span class="u-t">총 75mL 기준</span></small></div></div>
-            </div>
-            <p class="up-m">B가 100mL당 16,000원 싸요 (25%)</p>
+          <p class="note push">매장마다 운영 기간과 프로그램이 달라요.</p>` },
+        { t: 'accent', src: 'SOURCE · CJ올리브영 발표 (2026.11.28~29), CJ뉴스룸', html: `${K('DATES', '남은 날짜')}${H('올영세일,<br><span class="hl">남은 날짜</span>')}
+          <div class="cal lg" data-mod="cal">
+            <div class="cl" data-d="2026-12-04"><span class="an">12.4</span><b>온라인몰 오늘의 특가<small>금요일, 하루만</small></b><span class="dd"></span></div>
+            <div class="cl" data-d="2026-12-05"><span class="an">12.5</span><b>올영세일 마지막 날<small>토요일 밤까지</small></b><span class="dd"></span></div>
+            <div class="cl" data-d="2026-12-06"><span class="an">12.6</span><b>성수 트렌드파운틴 시작<small>12.28까지</small></b><span class="dd"></span></div>
+            <div class="cl" data-d="2026-12-31"><span class="an ko">12월 말</span><b>수상 상품 연계 행사<small>세일 뒤에도 계속</small></b><span class="dd"></span></div>
           </div>
-          <p class="note push">할인율보다 <b>100mL당 가격</b>이 정확해요. 증정 미니어처 용량까지 더해서 계산하세요.</p>` },
-        { t: 'dark', hint: '해둔 일을 눌러 지워보세요. 이 기기에 저장돼요', src: 'CHECKLIST · 에디터 정리', html: `${K('CHECKLIST', '결제 전에', '눌러서 체크')}${H('결제 전<br><span class="hl">6가지</span> 체크')}
-          <div class="cks two big" data-mod="check">
-            ${['장바구니 미리<small>마감 날 몰리기 전에</small>', '12.4 온라인 특가<small>하루만 열려요</small>', '100mL당 가격<small>할인율보다 정확해요</small>', '증정 용량 포함<small>미니어처까지 더하기</small>', '쓰던 제품 재고<small>쟁여둔 게 있는지</small>', '팝업 매장 일정<small>매장마다 달라요</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
-          </div>
-          <div class="ask">${ICON.chat}<div><b>이번 세일 장바구니 1순위는?</b><span>댓글로 카테고리만 알려주세요.</span></div></div>` },
-        { t: 'accent', html: SUM('올영세일,<br>이것만 기억하세요', ['올해 마지막 올영세일은 12월 5일(토)까지, 12.4엔 온라인 특가', '어워즈는 구매 데이터 1억 9천만 건으로 38개 부문 158개 선정', '기획세트는 할인율 말고 100mL당 가격으로 비교'], '결제하기 전에 꺼내보기', '같이 장바구니 고민하는 친구에게 보내주세요', '출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리, 2026.11.28~29), 위키트리. 브랜드에서 받은 것 없이 보도 내용으로 정리했어요.') },
+          <div class="qt sm push"><span>다음 세일</span><b>올영세일은 1년에 네 번, 다음은 3월</b><p>3월 · 6월 · 9월 · 12월에 열려요.</p></div>` },
       ],
       caption: `올영세일, 이번 토요일까지 🛍️
 
 올해 마지막 올영세일이 11월 29일부터 12월 5일(토)까지 열려요.
 '2026 올리브영 어워즈'는 구매 데이터 1억 9천만 건으로 38개 부문 158개 상품을 골랐어요.
 
-✔️ 세일 일정: 12.5까지, 12.4엔 온라인몰 '오늘의 특가'
-✔️ 올해 새로 생긴 부문 3개
-✔️ 보도된 수상템 세일 예시
-✔️ 기획세트는 100mL당 가격으로 비교하는 계산기
+✔️ 12.4(금) 온라인몰 '오늘의 특가', 12.5(토) 마지막 날
+✔️ 올해 새로 생긴 부문: 베러 웰니스 · 서바이벌 뷰티 · 어드밴스드 더마
+✔️ 수상템 팝업: 전국 25개 매장, 성수 트렌드팟 12.27까지
+✔️ 다음 올영세일은 3월 (1년에 네 번)
 
-📌 결제하기 전에 다시 보려면 저장해두세요.
+📌 남은 날짜 확인할 때 다시 보려면 저장해두세요.
 
-* 브랜드에서 받은 것 없이 보도 내용으로 정리했어요. 실제 결제가는 매장·온라인·회원 등급마다 달라요.
-출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리), 위키트리
+출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리), CJ뉴스룸
 
 #올영세일 #올리브영 #올리브영어워즈 #뷰티세일 #연말세일`,
-      checks: ['상품별 실제 판매가는 올리브영 사이트에 접속할 수 없어 확인하지 못했어요. 그래서 5개 상품 가격 비교 대신, 직접 넣어보는 100mL당 계산기(예시 값)로 만들었어요.', '4번 카드 할인율(닥터지 51%·52%)과 기획 구성은 브랜드 발표 보도 기준이에요.', '2번 카드 D-day는 렌더링 날짜(12월 3일) 기준이에요. 올리는 날 다시 뽑아야 해요.', '특정 브랜드가 여럿 나오지만 협찬이 아니라고 카드·캡션에 적었어요.'],
-      sources: [['파이낸셜뉴스(뉴스1) · 1.9억 건 구매 데이터로 2026 어워즈 158개 선정 (2026.11.29)', 'https://www.fnnews.com/news/202611290601095375'], ['디지털데일리 · 올리브영, 구매 데이터 1억9000만건 분석 (2026.11.28)', 'https://www.ddaily.co.kr/page/view/2026112813140053675'], ['CJ올리브영 뉴스룸 · 2026 올리브영 어워즈 공개, 12월 올영세일', 'https://corp.oliveyoung.com/ko/newsroom/press/386'], ['위키트리 · 스킨푸드 당근패드 6년 연속 수상', 'https://www.wikitree.co.kr/articles/1178890'], ['위키트리 · 정샘물 쿠션 6년 연속 수상', 'https://www.wikitree.co.kr/articles/1179646']],
+      checks: ['2번 카드 D-2와 5번 카드 D-day는 12월 3일 기준이에요. 올리는 날 다시 뽑아야 해요.', '"12월 말"(수상 상품 연계 행사)은 정확한 마감일이 발표되지 않아 12월 31일로 계산했어요.', '"1년에 네 번(3·6·9·12월)"은 CJ뉴스룸·보도 기준이에요. 2027년 3월 정확한 날짜는 아직 발표 전이에요.', '팝업 운영 기간은 매장마다 달라요. 카드엔 발표된 성수 일정만 적었어요.'],
+      sources: [['파이낸셜뉴스(뉴스1) · 1.9억 건 구매 데이터로 2026 어워즈 158개 선정 (2026.11.29)', 'https://www.fnnews.com/news/202611290601095375'], ['디지털데일리 · 올리브영, 구매 데이터 1억9000만건 분석 (2026.11.28)', 'https://www.ddaily.co.kr/page/view/2026112813140053675'], ['CJ올리브영 뉴스룸 · 2026 올리브영 어워즈 공개, 12월 올영세일', 'https://corp.oliveyoung.com/ko/newsroom/press/386'], ['CJ뉴스룸 · 올해 첫 올영세일 (연 4회 정기 세일)', 'https://cjnews.cj.net/?p=74161']],
     },
 
     /* ============ 젠틀몬스터 AI 안경 ============ */
