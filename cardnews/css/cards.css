@@ -748,3 +748,7 @@
 .cover .meme-cut.nat{transform:none;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
 .cover .meme-cut.haha.nat{width:600px;left:-10px;top:250px}
 .cover .meme-cut.myungsoo.nat{width:700px;left:-20px;top:300px}
+/* 연말정산 표지만 글자를 한 단계 키움 */
+.cover[data-t=tax] .cv-chip{font-size:34px;padding:11px 24px;margin-bottom:30px}
+.cover[data-t=tax] .cv-h{font-size:116px;line-height:1.12}
+.cover[data-t=tax] .cv-sub{font-size:40px;margin-top:30px}
