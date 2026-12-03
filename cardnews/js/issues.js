@@ -1339,47 +1339,30 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       id: 'tesla', label: '테슬라 리얼리티 뷰', tag: 'TESLA UPDATE',
       pal: { ink: '#0F1012', paper: '#F1F0EB', accent: '#D7F64A', on: '#F1F0EB' },
       title: '테슬라 화면이 왜 드론샷처럼 보이지?',
-      blurb: 'FSD v15의 리얼리티 뷰: 위에 카메라 없이 AI가 그린 화면의 원리, 달라진 점, 받는 차, 한국 테슬라는 언제 볼 수 있는지(미국산·중국산 FSD), 내 차 확인. 6장.',
+      blurb: 'FSD v15의 리얼리티 뷰: 위에 카메라 없이 AI가 그린 화면의 원리, GTA 6 실제 화면과 비교, 한국에선 같은 HW4여도 미국산만 FSD가 되는 이유, 내 차 확인. 5장.',
       cards: [
         { t: 'cover', chip: 'FSD v15 · 리얼리티 뷰', h: '테슬라 화면이<br>왜 <span class="hl">드론샷</span>처럼 보이지?', sub: '찍은 영상이 아니라 AI가 그린 화면이에요' },
-        { t: 'paper', src: 'SOURCE · 머스크 X 설명 (파이낸스투데이 2026.11.24·한국경제 11.30), Teslarati · 모델 크기는 보도 기준', html: `${K('HOW', '원리')}${H('차 위에 카메라도 없는데<br><span class="hl">어떻게</span> 위에서 보일까?')}
+        { t: 'paper', src: 'SOURCE · 머스크 X 설명 (파이낸스투데이 2026.11.24·한국경제 11.30), Teslarati, Electrek · 모델 크기는 보도 기준', html: `${K('HOW', '원리')}${H('차 위에 카메라도 없는데<br><span class="hl">어떻게</span> 위에서 보일까?')}
           <div class="rvfig">${RVFIG}</div>
           <div class="rows tight">
-            <div class="row"><div class="k">원리</div><div class="v">찍은 영상이 아니라 AI가 그린 화면<small>차 카메라가 본 도로·차·사람을 보고 매 순간 새로 그려요</small></div></div>
+            <div class="row"><div class="k">원리</div><div class="v">찍은 영상이 아니라 AI가 그린 화면<small>차 카메라가 본 도로·차·사람을 초당 36프레임으로 새로 그려요</small></div></div>
             <div class="row"><div class="k">두 AI</div><div class="v">운전하는 AI와 '눈'을 같이 써요<small>같은 시각 정보로 운전 AI(약 30억)·그림 AI(약 10억 파라미터)가 따로 일해요</small></div></div>
-            <div class="row"><div class="k">속도</div><div class="v">초당 36프레임<small>AI4 칩 가속기 하나의 절반만 써요 (머스크)</small></div></div>
+            <div class="row"><div class="k">받는 차</div><div class="v">FSD v15를 쓰는 HW4 차<small>11.21 미국부터, 12월 확대 예정 · 한국은 일정 없음</small></div></div>
           </div>` },
-        { t: 'dark', src: 'SOURCE · 한국경제 (2026.11.30), MBC (11월), Teslarati, 머스크 X (11.27)', html: `${K('WHAT\'S NEW', '뭐가 달라졌나')}${H('게임 화면 같다는<br><span class="hl">이유</span>')}
-          <div class="cmp sm">
-            <div><h3>V14까지</h3><div class="big">회색 상자</div><p>인식한 차를 미리 만든 그래픽으로 지도 위에 띄웠어요</p></div>
-            <div class="on"><h3>V15 리얼리티 뷰</h3><div class="big">AI가 그린 실사</div><p>건물·가로수·밤 조명까지 매 순간 그려요. 게임 엔진은 안 써요</p></div>
+        { t: 'dark', src: 'PHOTO · 위: Rockstar Games 공식 스크린샷 (rockstargames.com) · 아래: 테슬라 공식 영상 화면 (한국경제 게재)', html: `${K('VS', 'GTA 6 vs 테슬라')}${H('머스크도 "GTA 같다"<br>나란히 <span class="hl">놓고</span> 보면')}
+          <div class="duo">
+            <figure><img src="photos/tesla/gta6.jpg" alt="GTA 6 공식 스크린샷. 밤의 바이스시티 주유소와 도로를 위에서 내려다본 장면"><figcaption><b>GTA 6 · 게임</b><span>사람이 만든 3D 세계를 게임 엔진이 그려요</span></figcaption></figure>
+            <figure><img src="photos/tesla/reality.jpg" alt="테슬라 리얼리티 뷰 화면. 밤의 도시 도로를 달리는 내 차를 뒤쪽 위에서 본 장면"><figcaption><b>테슬라 · 실제 도로</b><span>게임 엔진 없이 AI가 카메라를 보고 그려요</span></figcaption></figure>
           </div>
-          <div class="rows tight">
-            <div class="row"><div class="k">시점</div><div class="v">손가락으로 끌어서 돌려보기<small>후진할 땐 앞쪽에서 보는 시점으로 바뀌어요</small></div></div>
-            <div class="row"><div class="k">곧</div><div class="v">화면 속 빈자리를 누르면 그 자리로<small>머스크 "1~2주 안" 예고 (11.27), 아직 배포 전</small></div></div>
-            <div class="row"><div class="k">한계</div><div class="v">실제보다 살짝 늦게 그려져요<small>머스크 "지연을 약 35% 줄일 것"</small></div></div>
+          <p class="note push">V14까지는 주변 차가 회색 상자로만 보였어요. GTA 6는 11월 19일 출시된 게임이에요.</p>` },
+        { t: 'paper', src: 'SOURCE · 국토교통부 설명 (ZDNet·EBN 2026.11.20~21), MBC, 테슬라코리아 공지 (보도), 블로터', html: `${K('KOREA', '한국 테슬라는?')}${H('같은 컴퓨터인데<br><span class="hl">미국산</span>만 된다')}
+          <div class="uc">
+            <div class="y"><span class="o">미국산</span><b class="m">모델 S·X<br>사이버트럭</b><div class="s"><span>컴퓨터</span><b>HW4</b></div><div class="s"><span>만든 곳</span><b class="ko">미국</b></div><div class="verdict">FSD 가능</div></div>
+            <div class="n"><span class="o">중국산</span><b class="m">모델 3·Y<small>상하이 · 최근 출고분</small></b><div class="s"><span>컴퓨터</span><b>HW4</b></div><div class="s"><span>만든 곳</span><b class="ko">중국</b></div><div class="verdict">FSD 불가</div></div>
           </div>
-          <p class="note push">테슬라는 v15가 기존보다 "25배 안전"하다고 했지만, 비교 데이터는 공개하지 않았어요.</p>` },
-        { t: 'dark', src: 'SOURCE · Electrek (2026.11.21), Not a Tesla App, Tesla Oracle, 한국경제 (11.30) · 2026.12.3 기준', html: `${K('WHO', '누가 받나')}${H('이 화면,<br><span class="hl">누가</span> 볼 수 있나')}
-          <div class="cond">
-            <div><span class="n">조건 1 · 소프트웨어</span><b>FSD v15</b><p>감독형 FSD를 쓰는 차에 들어가요</p></div>
-            <div><span class="n">조건 2 · 컴퓨터</span><b>HW4</b><p>AI4 탑재차. 2023년 이후 일부 모델 Y부터, HW3는 제외</p></div>
-          </div>
-          <div class="rows tight">
-            <div class="row"><div class="k">11.21</div><div class="v">미국 얼리 액세스 시작<small>지금은 모델 Y 위주</small></div></div>
-            <div class="row"><div class="k">12월</div><div class="v">미국 정식 확대 예정<small>머스크 "다음 달 와이드 릴리스", 날짜는 미정</small></div></div>
-            <div class="row"><div class="k">한국</div><div class="v">일정 없음<small>테슬라코리아 발표 없음</small></div></div>
-          </div>
-          <p class="note push">FSD 없이 리얼리티 뷰만 볼 수 있는지는 테슬라가 아직 밝히지 않았어요.</p>` },
-        { t: 'paper', src: 'SOURCE · 국토교통부 설명 (ZDNet·EBN 2026.11.20~21), 테슬라코리아 공지 (보도), 블로터', html: `${K('KOREA', '한국 테슬라는?')}${H('한국에선<br><span class="hl">FSD 규정</span>이 관문')}
-          <p class="lede">리얼리티 뷰가 FSD v15에 들어 있어서, 한국에선 <b>FSD가 되는 차</b>여야 해요.</p>
-          <div class="fsd">
-            <div class="fh"><span>차</span><span>컴퓨터</span><span>지금 상태</span></div>
-            <div class="fr ok"><b>모델 S·X·사이버트럭<small>미국산</small></b><span class="hw">HW4</span><em>FSD 가능<small>v15 국내 미정</small></em></div>
-            <div class="fr lite"><b>모델 3 · Y<small>미국산</small></b><span class="hw">HW3</span><em>v14 Lite까지<small>v15 대상 아님</small></em></div>
-            <div class="fr no"><b>모델 3 · Y<small>중국산</small></b><span class="hw">HW3·4</span><em>FSD 안 됨<small>특례 심사 중</small></em></div>
-          </div>
-          <div class="qt sm push"><span>왜 중국산만 안 돼?</span><b>FSD는 국내 기준에 안 맞는 기능</b><p>미국산은 한미 FTA로 미국 기준을 인정받아요. 중국산은 따로 특례가 필요해 10.22 신청 → 11.20 보완 요청을 받았어요(반려 아님).</p></div>` },
+          <p class="eq"><b>컴퓨터는 똑같이 HW4(AI4)</b>, 다른 건 만든 나라뿐이에요</p>
+          <div class="qt sm"><span>왜 중국산은 안 돼?</span><b>FSD가 국내 기준에 안 맞아서</b><p>미국산은 한미 FTA로 미국 안전기준을 인정받아요. 중국산은 따로 특례가 필요해 10.22 신청 → 11.20 보완 요청을 받았어요(반려 아님).</p></div>
+          <p class="note push">리얼리티 뷰(v15)는 미국산도 국내 일정이 없어요. 미국산 모델 3·Y(HW3)는 v14 Lite까지만 받아요.</p>` },
         { t: 'accent', src: 'SOURCE · 테슬라 차대번호 제조사 코드 (WMI), 테슬라 차량 화면 메뉴', html: `${K('CHECK', '내 차 확인')}${H('내 차는 될까?<br><span class="hl">두 가지</span>만 보세요')}
           <div class="vin">
             <div class="vn"><span class="an">AI4</span><b>컴퓨터가 AI4(HW4)<small>리얼리티 뷰를 받을 조건이에요</small></b></div>
@@ -1397,20 +1380,19 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
 차 위에 카메라가 없는데도 위에서 내려다본 것처럼 보이는 건, 찍은 영상이 아니라 AI가 매 순간 그린 화면이라서예요.
 
 ✔️ 원리: 차 카메라가 본 걸 AI가 초당 36프레임으로 다시 그려요
-✔️ 이전엔 회색 상자, 이번엔 건물·가로수·밤 조명까지
-✔️ 곧: 화면 속 빈자리를 누르면 그 자리로 이동 (머스크 예고)
-✔️ 받는 차: FSD v15 + HW4(AI4), 미국 얼리 액세스 → 12월 확대 예정
-✔️ 한국: 일정 없음. FSD가 되는 미국산만 후보이고, 중국산은 FSD 특례 심사 중
+✔️ GTA 6 실제 화면과 나란히 비교 (머스크도 "GTA 같다")
+✔️ 받는 차: FSD v15를 쓰는 HW4 차, 미국부터 → 12월 확대 예정
+✔️ 한국: 같은 HW4여도 FSD는 미국산 모델 S·X·사이버트럭만 가능, 중국산 모델 3·Y는 불가
 ✔️ 내 차 확인: 컴퓨터 AI4인지 + 차대번호 첫 글자(L이면 중국산)
 
 📌 국내 업데이트 소식 나오면 다시 보려고 저장해두세요.
 
-* 2026년 12월 3일 기준이에요. 감독형 FSD는 운전자가 계속 주시해야 하는 레벨 2 기능이에요.
-출처: 머스크 X 설명(파이낸스투데이·한국경제), Electrek, Teslarati, 국토교통부 설명(ZDNet·EBN)
+* 2026년 12월 3일 기준이에요. 리얼리티 뷰(v15)는 국내 배포 일정이 아직 없어요. 감독형 FSD는 운전자가 계속 주시해야 하는 레벨 2 기능이에요.
+출처: 머스크 X 설명(파이낸스투데이·한국경제), Electrek, Teslarati, 국토교통부 설명(ZDNet·EBN), Rockstar Games
 
-#테슬라 #리얼리티뷰 #FSD #모델Y #전기차`,
-      checks: ['표지 사진은 테슬라 공식 영상 화면으로 보이는 이미지예요(한국경제 기사 게재). 저작권은 테슬라에 있어요. 직접 쓰신 원본 영상 캡처가 있으면 그걸로 바꿔도 돼요.', '모델 크기(운전 AI 약 30억·그림 AI 약 10억 파라미터)와 초당 36프레임은 머스크 설명을 정리한 보도(Teslarati, 한국경제) 기준이에요. 테슬라 공식 문서는 없어요.', 'FSD 없이 리얼리티 뷰만 쓸 수 있는지는 발표가 없어요. 카드엔 "FSD v15에 들어 있다"로만 적었어요.', "'화면 속 빈자리를 누르면 이동'은 머스크가 11.27에 '1~2주 안'이라고 예고만 했어요. 12.3 기준 배포 확인 안 됨.", '12월 와이드 릴리스는 머스크 발언이고 날짜는 미정이에요.', "'2023년 이후 일부 모델 Y'는 한국경제 보도 기준이에요(HW4 탑재 시점).", "공단 보완 의견 전달일은 대부분 11월 20일, 일부 22일로 보도됐어요. 20일로 적었어요.", '국내 미국산 HW4 모델 3·Y가 있는지는 확인하지 못해 표에서 뺐어요.'],
-      sources: [['한국경제 · 3년 전 나온 차인데 최신 AI가 쌩쌩…테슬라의 비결은? (2026.11.30, 표지 사진 게재)', 'https://www.hankyung.com/article/202611307878i'], ['파이낸스투데이 · 테슬라, AI 기반 자율주행 신기술 공개 (2026.11.24)', 'https://www.fntoday.co.kr/news/articleView.html?idxno=399886'], ['Electrek · Tesla launches FSD v15 (2026.11.21)', 'https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/'], ['Teslarati · FSD v15 first-hand look at Reality View', 'https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/'], ['Teslarati · Reality View 지연 문제와 머스크 답변', 'https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/'], ['Tesla North · Reality View tap-to-go (2026.11.27)', 'https://teslanorth.com/2026/11/27/tesla-fsd-v15-reality-view-tap-to-go/'], ['Tesla Oracle · v15 wide release with Holiday Update', 'https://www.teslaoracle.com/2026/11/21/tesla-fsd-v15-to-go-wide-release-with-the-2026-holiday-update-and-mind-bending-reality-renders-in-december-says-musk/'], ['Not a Tesla App · FSD v15 rolls out to Model Ys', 'https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras'], ['MBC · 리얼리티뷰 후기, 한국 여전히 그림의 떡', 'https://imnews.imbc.com/news/2026/world/article/6867864_36925.html'], ['김한용의모카 · 리얼리티 뷰 원리', 'https://www.mocar.kr/news/articleView.html?idxno=1697'], ['ZDNet Korea · 테슬라 FSD 특례 심사 제동 (2026.11.21)', 'https://zdnet.co.kr/view/?no=20261121002210'], ['EBN · 국토부, 테슬라 FSD 서류 보완 요구', 'https://www.ebn.co.kr/news/articleView.html?idxno=1732530'], ['블로터 · 테슬라코리아, FSD 특례 서류 15일 내 보완 수용', 'https://www.bloter.net/news/articleView.html?idxno=679283'], ['네이트(뉴스) · 국내 모델3·Y에 FSD v14 Lite 배포 (2026.7.10)', 'https://news.nate.com/view/20260710n11709'], ['토픽트리 · 중국산 테슬라 FSD 이용 불가 이유', 'https://topictree.co.kr/automobiles/news/tesla-china-made-model-3-y-korea-fsd-unavailable/']],
+#테슬라 #리얼리티뷰 #FSD #GTA6 #모델Y`,
+      checks: ['표지와 3번 카드 아래 사진은 테슬라 공식 영상 화면으로 보이는 이미지예요(한국경제 기사 게재). 저작권은 테슬라에 있어요. 직접 쓰신 원본 영상 캡처가 있으면 그걸로 바꾸면 3번 카드 화질이 더 좋아져요(지금은 기사 사진을 2배 가까이 확대).', '3번 카드 위 사진은 Rockstar Games 공식 GTA 6 스크린샷(Vice City 22)이에요. 저작권은 Rockstar Games에 있어요.', '4번 카드 "중국산 HW4"는 최근 출고분 기준이에요. 예전 상하이산은 HW3예요. HW와 상관없이 중국산은 FSD가 막혀 있어요(MBC·보도).', '모델 크기(운전 AI 약 30억·그림 AI 약 10억 파라미터)와 초당 36프레임은 머스크 설명을 정리한 보도(Teslarati, 한국경제) 기준이에요. 테슬라 공식 문서는 없어요.', 'FSD 없이 리얼리티 뷰만 쓸 수 있는지는 발표가 없어요. 카드엔 "FSD v15에 들어 있다"로만 적었어요.', '12월 와이드 릴리스는 머스크 발언이고 날짜는 미정이에요.', "'2023년 이후 일부 모델 Y'는 한국경제 보도 기준이에요(HW4 탑재 시점).", "공단 보완 의견 전달일은 대부분 11월 20일, 일부 22일로 보도됐어요. 20일로 적었어요.", '국내 미국산 HW4 모델 3·Y가 있는지는 확인하지 못해 표에서 뺐어요.'],
+      sources: [['Rockstar Games · GTA VI 공식 사이트 (3번 카드 스크린샷)', 'https://www.rockstargames.com/VI'], ['한국경제 · 3년 전 나온 차인데 최신 AI가 쌩쌩…테슬라의 비결은? (2026.11.30, 표지 사진 게재)', 'https://www.hankyung.com/article/202611307878i'], ['파이낸스투데이 · 테슬라, AI 기반 자율주행 신기술 공개 (2026.11.24)', 'https://www.fntoday.co.kr/news/articleView.html?idxno=399886'], ['Electrek · Tesla launches FSD v15 (2026.11.21)', 'https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/'], ['Teslarati · FSD v15 first-hand look at Reality View', 'https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/'], ['Teslarati · Reality View 지연 문제와 머스크 답변', 'https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/'], ['Tesla North · Reality View tap-to-go (2026.11.27)', 'https://teslanorth.com/2026/11/27/tesla-fsd-v15-reality-view-tap-to-go/'], ['Tesla Oracle · v15 wide release with Holiday Update', 'https://www.teslaoracle.com/2026/11/21/tesla-fsd-v15-to-go-wide-release-with-the-2026-holiday-update-and-mind-bending-reality-renders-in-december-says-musk/'], ['Not a Tesla App · FSD v15 rolls out to Model Ys', 'https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras'], ['MBC · 리얼리티뷰 후기, 한국 여전히 그림의 떡', 'https://imnews.imbc.com/news/2026/world/article/6867864_36925.html'], ['김한용의모카 · 리얼리티 뷰 원리', 'https://www.mocar.kr/news/articleView.html?idxno=1697'], ['ZDNet Korea · 테슬라 FSD 특례 심사 제동 (2026.11.21)', 'https://zdnet.co.kr/view/?no=20261121002210'], ['EBN · 국토부, 테슬라 FSD 서류 보완 요구', 'https://www.ebn.co.kr/news/articleView.html?idxno=1732530'], ['블로터 · 테슬라코리아, FSD 특례 서류 15일 내 보완 수용', 'https://www.bloter.net/news/articleView.html?idxno=679283'], ['네이트(뉴스) · 국내 모델3·Y에 FSD v14 Lite 배포 (2026.7.10)', 'https://news.nate.com/view/20260710n11709'], ['토픽트리 · 중국산 테슬라 FSD 이용 불가 이유', 'https://topictree.co.kr/automobiles/news/tesla-china-made-model-3-y-korea-fsd-unavailable/']],
     },
   ];
 

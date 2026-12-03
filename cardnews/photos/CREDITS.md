@@ -24,6 +24,8 @@
 | 레고 고질라 | 레고 아이디어 고질라 (21375) | 레고그룹 제공 · [ZDNet Korea 게재](https://zdnet.co.kr/view/?no=20261104112720) | 브랜드 홍보 사진 (크롭·확대) |
 | AI 안경 | 젠틀몬스터 인텔리전트 아이웨어 | 젠틀몬스터 제공 · [톱스타뉴스 게재](https://www.topstarnews.net/news/articleView.html?idxno=16275329) | 브랜드 홍보 이미지 |
 | 테슬라 리얼리티 뷰 | 리얼리티 뷰가 켜진 테슬라 화면 (표지) | 테슬라 공식 영상 화면 · [한국경제 게재](https://www.hankyung.com/article/202611307878i) | 브랜드 영상 화면 (확대·크롭) |
+| 테슬라 3번 카드 (위) | GTA 6 바이스시티 공식 스크린샷 (Vice City 22) | Rockstar Games · [rockstargames.com/VI](https://www.rockstargames.com/VI) | 게임 공식 스크린샷 (크롭) |
+| 테슬라 3번 카드 (아래) | 리얼리티 뷰 화면 부분 확대 | 테슬라 공식 영상 화면 · [한국경제 게재](https://www.hankyung.com/article/202611307878i) | 브랜드 영상 화면 (크롭·확대) |
 | 근본이즘 5번 카드 | 와플과 커피 (비교 예시) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 (필터 연출) |
 
 ## 사용 전에 알아둘 것
