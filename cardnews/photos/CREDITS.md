@@ -17,6 +17,8 @@
 | 여행 입국비 | 여권과 서류 (**자료 사진**) | Alex Robert (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg) | CC0 (크롭·배경 확장) |
 | 새해 습관 | 노트와 커피 (**자료 사진**) | Hope House Press (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Planning_over_coffee_(Unsplash).jpg) | CC0 (크롭) |
 | 2026 결산 | 불꽃놀이 (**자료 사진**) | Vernon Raineil Cenzon (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Firework_Bouquet_(Unsplash).jpg) | CC0 (크롭) |
+| 레고 고질라 | 레고 아이디어 고질라 (21375) | 레고그룹 제공 · [ZDNet Korea 게재](https://zdnet.co.kr/view/?no=20261104112720) | 브랜드 홍보 사진 (크롭·확대) |
+| AI 안경 | 젠틀몬스터 인텔리전트 아이웨어 | 젠틀몬스터 제공 · [톱스타뉴스 게재](https://www.topstarnews.net/news/articleView.html?idxno=16275329) | 브랜드 홍보 이미지 |
 | 근본이즘 5번 카드 | 와플과 커피 (비교 예시) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 (필터 연출) |
 
 ## 사용 전에 알아둘 것

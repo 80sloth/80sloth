@@ -97,7 +97,7 @@
       const D = el.querySelector('.cd-d'), T = el.querySelector('.cd-t');
       const dd = tday - TODAY;
       D.textContent = dd > 0 ? `D-${dd}` : dd === 0 ? 'D-DAY' : '오픈됨';
-      const base = `${md(tday)} ${new Date(at + 9 * 3600e3).toISOString().slice(11, 16)}`;
+      const base = el.dataset.notime ? md(tday) : `${md(tday)} ${new Date(at + 9 * 3600e3).toISOString().slice(11, 16)}`;
       T.textContent = base;
       if (EXPORT) return;
       const tick = () => {
@@ -269,6 +269,55 @@
         });
       });
       goal.addEventListener('input', () => store.set(gk, goal.value));
+      upd();
+    },
+    /* my Wrapped record card */
+    wrapcard(el) {
+      const f = (c) => el.querySelector(c), ex = f('.ex');
+      const upd = (user) => {
+        const min = Math.max(+f('.w-m').value || 0, 0);
+        f('.k-a').textContent = f('.w-a').value.trim() || '1위 가수';
+        f('.k-s').textContent = f('.w-s').value.trim() || '1위 곡';
+        f('.k-m').textContent = num(min);
+        f('.k-d').textContent = `하루 평균 ${num(min / 365)}분`;
+        f('.k-t').textContent = `오디오 트윈 · ${f('.w-t').value.trim() || '어딘가'}`;
+        if (user && ex) ex.hidden = true;
+      };
+      el.querySelectorAll('input').forEach((i) => i.addEventListener('input', () => upd(true)));
+      upd(false);
+    },
+    /* my height vs a 70cm build */
+    lego(el) {
+      const inp = el.querySelector('input');
+      const upd = () => {
+        const h = +inp.value;
+        inp.style.setProperty('--v', ((h - inp.min) / (inp.max - inp.min)) * 100 + '%');
+        el.querySelector('.h-in').textContent = h;
+        el.querySelector('.h-me').style.height = Math.min(h / 200, 1) * 100 + '%';
+        el.querySelector('.h-me-l').textContent = h;
+        el.querySelector('.h-pct').textContent = Math.round((70 / h) * 100);
+      };
+      inp.addEventListener('input', upd);
+      upd();
+    },
+    /* price per 100 mL, two items */
+    unit(el) {
+      const boxes = [...el.querySelectorAll('.up>div')];
+      const upd = () => {
+        const v = boxes.map((b) => {
+          const p = +b.querySelector('.u-p').value || 0, ml = (+b.querySelector('.u-v').value || 0) + (+b.querySelector('.u-g').value || 0);
+          const per = ml ? (p / ml) * 100 : 0;
+          b.querySelector('.u-r').textContent = num(per);
+          b.querySelector('.u-t').textContent = `총 ${num(ml)}mL 기준`;
+          return per;
+        });
+        boxes.forEach((b, i) => b.classList.toggle('win', v[i] > 0 && v[i] <= Math.min(...v.filter((x) => x > 0)) && v[0] !== v[1]));
+        const [a, b] = v, m = el.querySelector('.up-m');
+        if (!a || !b) m.textContent = '가격과 용량을 넣어보세요';
+        else if (a === b) m.textContent = '100mL당 가격이 같아요';
+        else m.textContent = `${a < b ? 'A' : 'B'}가 100mL당 ${num(Math.abs(a - b))}원 싸요 (${Math.round((1 - Math.min(a, b) / Math.max(a, b)) * 100)}%)`;
+      };
+      el.querySelectorAll('input').forEach((i) => i.addEventListener('input', upd));
       upd();
     },
     wipe(el) {

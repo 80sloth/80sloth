@@ -1049,6 +1049,280 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       checks: ['모든 숫자는 이 시리즈의 각 편에서 확인한 수치예요(각 편 출처 참고).', '하이록스 서울 1만 9천 명은 주최 측 발표예요.', 'GTA 6 37.9억 달러는 회사 추정치예요.', '이 편은 다른 편을 먼저 올린 뒤 연말(12월 말)에 올리는 게 좋아요.'],
       sources: [['한국경제 · 개운 소비 (2026.12.1)', 'https://www.hankyung.com/article/2026120125761'], ['스포츠경향 · 근본이즘 (2026.2.12)', 'https://sports.khan.co.kr/article/202602121512003/'], ['Take-Two · GTA VI 첫날 판매 (2026.11.20)', 'https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records'], ['골든타임즈 · 하이록스 서울', 'https://www.gdtimes.kr/1243073'], ['뉴닉 · AI가 부른 노래, 멜론 톱100 첫 1위', 'https://newneek.co/@newneek/article/48675'], ['세계일보 · 앱 예약하니 2만3900원', 'https://www.segye.com/newsView/20261123502816'], ['인사이트 · 이디야 붕어빵 액막이 키링', 'https://www.insight.co.kr/news/534258'], ['더나은미래 · 연말정산 (2026.11)', 'https://futurechosun.com/archives/167251'], ['위키트리 · 2027 최저임금 (2026.11.17)', 'https://www.wikitree.co.kr/articles/1175291'], ['위키트리 · 2027 달력 (2026.7.5)', 'https://www.wikitree.co.kr/articles/1143707']],
     },
+
+    /* ============ 스포티파이 랩드 2026 ============ */
+    {
+      id: 'wrap', label: '랩드 2026', tag: 'WRAPPED',
+      pal: { ink: '#120F1A', paper: '#F7F1FA', accent: '#FF4FD8', on: '#F7F1FA' },
+      title: '지구 반대편에 나랑 음악 취향이 같은 사람이 있다?',
+      blurb: '스포티파이 랩드 2026의 새 기능 오디오 트윈, 올해 새로 생긴 것, 확인하는 법, 친구와 비교할 내 기록 카드. 7장.',
+      cards: [
+        { t: 'cover', chip: '스포티파이 랩드 2026', h: '지구 반대편에<br>나랑 <span class="hl">취향 같은</span><br>사람이 있다?', sub: '올해 랩드의 새 기능, 오디오 트윈' },
+        { t: 'dark', src: 'SOURCE · 위키트리 (2026.12.3, CNET·9to5Mac 인용), Engadget, Tom\'s Guide', html: `${K('AUDIO TWIN', '오디오 트윈')}${H('오디오 트윈,<br><span class="hl">누구</span>랑 이어질까')}
+          <div class="rows">
+            <div class="row"><div class="k">누구와</div><div class="v">다른 나라의 익명 이용자<small>음악 취향이 비슷한 사람과 짝지어줘요</small></div></div>
+            <div class="row"><div class="k">보이는 것</div><div class="v">이름은 비공개, 사는 지역 정도<small>상대에게 연락하는 기능은 없어요</small></div></div>
+            <div class="row"><div class="k">선물</div><div class="v">상대의 인기곡 중 한 곡<small>내가 좋아할 만한 곡을 골라 보여줘요</small></div></div>
+            <div class="row"><div class="k">조건</div><div class="v">만 18세 이상<small>겹치는 아티스트가 2명 이상이어야 해요</small></div></div>
+          </div>
+          <p class="note push">12월 2일(현지) 공개됐어요. 일부 이용자에게는 아직 안 보인다는 보도도 있어요.</p>` },
+        { t: 'paper', src: 'SOURCE · 위키트리 (2026.12.3, The Verge·TechCrunch·Engadget 인용)', html: `${K('NEW', '올해 새로 생긴 것')}${H('올해 랩드에<br><span class="hl">새로</span> 생긴 것')}
+          <div class="feat">
+            <div class="on"><b>오디오 트윈</b><p>취향이 닮은 다른 나라 익명 이용자와 짝짓기</p></div>
+            <div><b>사운드 스테이터스</b><p>듣는 방식을 '싱글'·'삼각관계' 같은 6가지 상태로</p></div>
+            <div><b>리스닝 플레이스</b><p>내 음악을 심야 지하철 승강장 같은 장소와 연결</p></div>
+            <div><b>타임머신</b><p>가입 이후 연도별 취향 변화를 짧게 되짚기</p></div>
+            <div><b>리스닝 리시트</b><p>상위 곡·아티스트의 월별 내역, 최대 20위까지</p></div>
+            <div><b>트레이딩 카드</b><p>상위 아티스트별 카드와 팬 순위</p></div>
+          </div>
+          <p class="note push">리스닝 에이지는 내 나이를 먼저 맞혀보는 방식으로 바뀌었고, 랩드 파티는 친구 9명까지 24시간 안에만 들어오면 돼요.</p>` },
+        { t: 'dark', src: 'SOURCE · 위키트리 (2026.12.3), Music Business Worldwide (2025.12)', html: `${K('HOW TO', '확인하는 법')}${H('내 랩드<br><span class="hl">어디서</span> 보나')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>앱을 최신 버전으로</b><p>iOS·안드로이드 모두 최신 버전이 필요해요.</p></div></li>
+            <li><span class="n">2</span><div><b>홈 탭에서 랩드 열기</b><p>스포티파이 모바일 앱 <strong>홈 탭</strong>에서 볼 수 있어요.</p></div></li>
+            <li><span class="n">3</span><div><b>무료 이용자도 가능</b><p>30초 넘게 들은 곡이 <strong>30곡 이상</strong>, 아티스트가 5명 이상이면 돼요.</p></div></li>
+          </ol>
+          <div class="qt sm"><span>작년 기록 · 스포티파이 발표</span><b>첫 24시간에 2억 명이 봤어요</b><p>2025년 랩드, 첫날 공유는 5억 회 넘게</p></div>` },
+        { t: 'paper', hint: '내 기록을 넣고 화면을 캡처해 친구와 비교해보세요', src: 'TEMPLATE · 예시 값이에요. 웹 버전에서 내 기록으로 바꿀 수 있어요', html: `${K('MY CARD', '내 기록 카드')}${H('친구랑 비교할<br><span class="hl">내 기록</span> 카드')}
+          <div data-mod="wrapcard">
+            <div class="wcard">
+              <label class="fld">올해 1위 가수<input class="w-a" type="text" maxlength="16" value="좋아하는 가수"></label>
+              <label class="fld">올해 1위 곡<input class="w-s" type="text" maxlength="18" value="가장 많이 들은 곡"></label>
+              <label class="fld">들은 시간 (분)<input class="w-m" type="number" inputmode="numeric" min="0" step="10" value="18250"></label>
+              <label class="fld">오디오 트윈 지역<input class="w-t" type="text" maxlength="16" value="지구 반대편 어딘가"></label>
+            </div>
+            <div class="wtk"><span class="ex">예시</span><span class="h">MY 2026 · LISTENING RECORD</span><span class="a k-a">좋아하는 가수</span><span class="m"><span class="an k-m">18,250</span><small>분 들었어요</small></span><span class="s k-s">가장 많이 들은 곡</span><span class="t"><span class="k-t">오디오 트윈 · 지구 반대편 어딘가</span> · <span class="k-d">하루 평균 50분</span></span></div>
+          </div>
+          <p class="note push">스포티파이 공식 디자인이 아니라 비교용으로 만든 카드예요.</p>` },
+        { t: 'dark', src: 'SOURCE · 위키트리 (2026.12.3, Engadget 인용) · 전 세계 기준', html: `${K('GLOBAL', '올해 전 세계 1위')}${H('올해 세계에서<br><span class="hl">제일</span> 많이 들은 것')}
+          <div class="rows">
+            <div class="row"><div class="k">아티스트</div><div class="v">배드 버니, 5년 연속 1위<small>2~5위 드레이크 · 테일러 스위프트 · 위켄드 · BTS</small></div></div>
+            <div class="row"><div class="k">곡</div><div class="v">Djo 'End of Beginning'</div></div>
+            <div class="row"><div class="k">앨범</div><div class="v">배드 버니 'DeBÍ TiRAR MáS FOToS'</div></div>
+          </div>
+          <div class="ask">${ICON.chat}<div><b>올해 네가 제일 많이 들은 가수 누구야?</b><span>댓글로 1위 가수를 남겨주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('랩드 2026,<br>이것만 기억하세요', ['새 기능 오디오 트윈, 다른 나라 취향 쌍둥이와 익명 매칭', '앱 홈 탭에서 확인, 무료 이용자도 30곡·아티스트 5명 이상이면 가능', '세계 1위는 배드 버니, 5위에 BTS'], '친구 랩드 나오면 같이 비교하기', '음악 취향 맞는 친구에게 보내주세요', '출처: 위키트리(2026.12.3), Engadget, Tom\'s Guide, Music Business Worldwide. 기능은 지역·계정에 따라 다르게 보일 수 있어요.') },
+      ],
+      caption: `지구 반대편에 나랑 음악 취향이 같은 사람이 있다? 🎧
+
+스포티파이 랩드 2026이 공개됐어요(현지 12월 2일).
+올해 새 기능 '오디오 트윈'은 다른 나라에서 나와 취향이 비슷한 이용자를 익명으로 연결하고, 그 사람의 인기곡 하나를 추천해줘요.
+
+✔️ 오디오 트윈: 만 18세 이상, 겹치는 아티스트 2명 이상
+✔️ 올해 새로 생긴 기능 6가지
+✔️ 확인하는 법: 앱 최신 버전 → 홈 탭 (무료도 가능)
+✔️ 올해 세계 1위는 배드 버니, BTS는 5위
+
+💬 올해 제일 많이 들은 가수는 누구예요?
+
+출처: 위키트리(2026.12.3), Engadget, Tom's Guide, Music Business Worldwide
+
+#스포티파이 #스포티파이랩드 #SpotifyWrapped #오디오트윈 #연말결산`,
+      checks: ['"작년 랩드 3억 명 이상"이라는 수치는 확인하지 못했어요. 확인된 건 "2025년 랩드 첫 24시간 2억 명, 공유 5억 회"(스포티파이 발표, Music Business Worldwide 보도)라 카드엔 그걸 적었어요.', '오디오 트윈에서 상대의 어떤 정보가 보이는지는 매체마다 달라요(지역만 / 지역·나이·별자리 등). 카드엔 "이름은 비공개, 지역 정도"로만 적었어요.', '오디오 트윈이 한국 계정에서도 똑같이 보이는지는 확인하지 못했어요. 올리기 전 앱에서 직접 확인해 주세요.', '5번 카드는 스포티파이 공식 디자인을 흉내 내지 않은 자체 템플릿이에요.'],
+      sources: [['위키트리 · 스포티파이 랩트 2026, 오디오 트윈 (2026.12.3)', 'https://www.wikitree.co.kr/articles/1179876'], ['Engadget · Spotify Wrapped 2026 will reveal an Audio Twin', 'https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/'], ['Tom\'s Guide · Spotify Wrapped 2026 features explained', 'https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-features-explained'], ['9to5Google · Spotify Wrapped 2026 rolls out (2026.12.2)', 'https://9to5google.com/2026/12/02/spotify-wrapped-2026/'], ['Music Business Worldwide · Wrapped 2025 hit 200M engaged users in 24 hours', 'https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase']],
+    },
+
+    /* ============ 레고 고질라 ============ */
+    {
+      id: 'lego', label: '레고 고질라', tag: 'LEGO IDEAS',
+      pal: { ink: '#0E1A14', paper: '#EEF4F2', accent: '#3EE6FF', on: '#EEF4F2' },
+      title: '집에 들였더니 키가 70cm인 레고',
+      blurb: '레고 아이디어 역대 최대 5,363개 브릭 고질라. 크기 비교, 움직이는 부위, 팬 아이디어가 제품이 되기까지. 7장.',
+      cards: [
+        { t: 'cover', chip: '레고 아이디어', h: '집에 들였더니<br>키가 <span class="hl">70cm</span>인 레고', sub: '브릭 5,363개, 레고 아이디어 역대 최대' },
+        { t: 'dark', hint: '막대를 밀어 내 키를 넣어보세요', src: 'SOURCE · 레고그룹 (싱글리스트 2026.11) · 미니피겨는 약 4cm', html: `${K('SIZE', '크기 비교')}${H('70cm면<br><span class="hl">어느 정도</span>일까')}
+          <div data-mod="lego">
+            <div class="hc"><div><span class="an">4<small>cm</small></span><i style="height:2%"></i></div><div class="hot"><span class="an">70<small>cm</small></span><i style="height:35%"></i></div><div><span class="an"><b class="h-me-l">170</b><small>cm</small></span><i class="h-me" style="height:85%"></i></div></div>
+            <div class="hc-x"><div>미니피겨</div><div>고질라</div><div>내 키</div></div>
+            <div class="in-row"><span>내 키</span><span class="an"><b class="h-in">170</b><small>cm</small></span></div>
+            <input class="slider" type="range" min="100" max="200" step="1" value="170" aria-label="내 키 (cm)">
+            <p class="note" style="margin-top:18px">고질라는 내 키의 <b><b class="h-pct">41</b>%</b>. 옆에 미니피겨를 세우면 발목 높이예요.</p>
+          </div>` },
+        { t: 'paper', src: 'SOURCE · 레고그룹, Forbes, Stonewars (2026.11) · 1개당은 미국가 기준 계산', html: `${K('NUMBERS', '숫자로 보면')}${H('숫자로 보는<br><span class="hl">레고 고질라</span>')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">5,363</span><span class="u">개</span><p>브릭 수<br>레고 아이디어 역대 최대</p></div>
+            <div class="stat"><span class="an">$449.99</span><p>미국 공식가<br>영국 £349.99 · 유럽 €399.99</p></div>
+            <div class="stat"><span class="an">8.4</span><span class="u">센트</span><p>브릭 1개당<br>$449.99 ÷ 5,363</p></div>
+            <div class="stat"><span class="an">18</span><span class="u">+</span><p>권장 연령<br>조립·전시용 어른 세트</p></div>
+          </div>
+          <p class="note push">국내 판매가는 레고스토어에서 확인하세요. 국내 보도는 약 60만 원(환산)으로 소개했어요. 모델 번호는 21375예요.</p>` },
+        { t: 'dark', src: 'SOURCE · 레고그룹 (싱글리스트 2026.11), ZDNet Korea (2026.11.4)', html: `${K('MOVES', '움직이는 부위')}${H('세워두기만<br>하는 게 <span class="hl">아니다</span>')}
+          <ol class="nl">
+            <li><span class="n">1</span><div><b>관절이 움직여요</b><p>어깨·팔꿈치·손목·손가락을 움직여 <strong>전시 자세</strong>를 바꿀 수 있어요.</p></div></li>
+            <li><span class="n">2</span><div><b>방사열선 장면</b><p>혀를 열선 효과 브릭으로 바꾸면 <strong>하늘로 열선을 뿜는</strong> 모습이 돼요.</p></div></li>
+            <li><span class="n">3</span><div><b>비늘·등지느러미·꼬리</b><p>몸의 비늘과 톱니 모양 등지느러미, 긴 꼬리까지 브릭으로 만들었어요.</p></div></li>
+          </ol>
+          <p class="note push">디자인은 영화 '몬스터버스' 시리즈의 고질라가 바탕이에요. 일본 도호 원작 디자인이 아니라 아쉽다는 외신 평도 있었어요.</p>` },
+        { t: 'paper', hint: '연도를 눌러 무슨 일이 있었는지 보세요', src: 'SOURCE · Forbes (2026.11.3), ZDNet Korea (2026.11.4)', html: `${K('STORY', '팬이 만든 레고')}${H('팬 한 명의<br>아이디어가 <span class="hl">제품</span>으로')}
+          <div class="tl tight" data-mod="rv">
+            <div class="rv open" role="button" tabindex="0" aria-expanded="true"><div class="d">2023<small>구상</small></div><div class="bd"><div class="rv-h">팬 디자이너가 첫 구상</div><div class="rv-b"><div><p>매튜 에스포지토가 레고 아이디어 플랫폼에 올렸어요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">2년+<small>지지</small></div><div class="bd"><div class="rv-h">지지자 1만 명 달성</div><div class="rv-b"><div><p>제품 검토를 받으려면 1만 명의 지지가 필요해요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">2025<small>승인</small></div><div class="bd"><div class="rv-h">레고 최종 승인</div><div class="rv-b"><div><p>레고 디자이너들이 제품으로 다듬었어요.</p></div></div></div></div>
+            <div class="rv" role="button" tabindex="0" aria-expanded="false"><div class="d">11.27<small>출시</small></div><div class="bd"><div class="rv-h">공식 레고스토어 출시</div><div class="rv-b"><div><p>국내도 온·오프라인 공식 레고스토어에서 판매해요.</p></div></div></div></div>
+          </div>
+          <div class="qt sm push"><span>디자이너 매튜 에스포지토</span><b>"머리 부분이 가장 어려웠어요"</b></div>` },
+        { t: 'dark', hint: '확인한 항목을 눌러 지워보세요. 이 기기에 저장돼요', src: 'CHECKLIST · 에디터 정리', html: `${K('BEFORE BUY', '들이기 전에', '눌러서 체크')}${H('들이기 전<br><span class="hl">5가지</span> 체크')}
+          <div class="cks two big" data-mod="check">
+            ${['높이 70cm+ 자리<small>열선 브릭을 끼우면 더 높아져요</small>', '앞뒤 공간<small>긴 꼬리까지 들어가는지</small>', '햇빛 피하기<small>브릭 색이 바래지 않게</small>', '먼지 대책<small>케이스나 정기 청소</small>', '국내 가격·재고<small>레고스토어에서 확인</small>', '조립할 시간<small>5,363개, 주말 여러 번</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
+          </div>
+          <div class="ask">${ICON.chat}<div><b>이거 사면 우리 집 어디에 둘까?</b><span>둘 자리를 댓글로 알려주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('레고 고질라,<br>이것만 기억하세요', ['브릭 5,363개, 높이 약 70cm, 레고 아이디어 역대 최대', '미국 449.99달러, 국내 가격은 레고스토어 확인', '관절을 움직이고 열선 브릭으로 자세를 바꿀 수 있다'], '선물·전시 고민할 때 꺼내보기', '레고 좋아하는 친구에게 보내주세요', '출처: 레고그룹(싱글리스트), ZDNet Korea, Forbes, Stonewars (2026.11). 국내 정가는 공식 스토어 기준으로 확인하세요.') },
+      ],
+      caption: `집에 들였더니 키가 70cm인 레고 🦖
+
+11월 27일 나온 레고 아이디어 고질라(21375)는 브릭 5,363개, 열선 브릭을 끼우면 높이가 약 70cm예요.
+팬이 만든 아이디어가 지지자 1만 명을 넘겨 제품이 됐어요.
+
+✔️ 70cm면 어느 정도? 내 키와 비교
+✔️ 브릭 5,363개, 미국 공식가 449.99달러 (1개당 약 8.4센트)
+✔️ 어깨·팔꿈치·손목·손가락이 움직이는 전시 자세
+✔️ 들이기 전 체크리스트
+
+💬 이거 사면 우리 집 어디에 둘 수 있을까요?
+
+* 국내 판매가는 레고스토어에서 확인하세요.
+출처: 레고그룹(싱글리스트), ZDNet Korea, Forbes, Stonewars
+
+#레고 #레고고질라 #고질라 #레고아이디어 #키덜트`,
+      checks: ['국내 원화 정가는 확인하지 못했어요. 카드엔 미국가(449.99달러)와 "국내 보도 약 60만 원(환산)"만 적었어요.', '높이는 레고 발표 기준 약 70cm예요(열선 브릭 장착 기준이라는 보도가 많아요). ZDNet은 "60cm를 넘는다"로 적었어요.', '들이기 전 체크리스트(햇빛·먼지·조립 시간)는 에디터 정리예요.', '표지는 레고그룹 공식 홍보 사진이에요(원본 해상도가 낮아 확대했어요).'],
+      sources: [['싱글리스트 · 레고그룹, 브릭 5363개 레고 아이디어 고질라 출시', 'https://www.slist.kr/news/articleView.html?idxno=780410'], ['ZDNet Korea · 레고로 부활한 고질라 (2026.11.4)', 'https://zdnet.co.kr/view/?no=20261104112720'], ['Forbes · Lego Godzilla Is The Biggest Ideas Set Ever (2026.11.3)', 'https://www.forbes.com/sites/mattgardner1/2026/11/03/lego-godzilla-is-the-biggest-ideas-set-yet-and-its-a-monster/'], ['Stonewars · LEGO Ideas Godzilla (21375) Revealed', 'https://stonewars.com/news/lego-21375-godzilla-revealed/']],
+    },
+
+    /* ============ 올영세일 ============ */
+    {
+      id: 'olive', label: '올영세일', tag: 'OLIVE YOUNG SALE',
+      pal: { ink: '#13261A', paper: '#F2F7EC', accent: '#9BE15D', on: '#F2F7EC' },
+      title: '올영세일, 이번 토요일까지',
+      blurb: '올해 마지막 올영세일(11.29~12.5)과 2026 올리브영 어워즈 158개, 기획세트 비교용 100mL당 가격 계산기. 7장.',
+      cards: [
+        { t: 'cover', chip: '올해 마지막 올영세일', h: '올영세일,<br><span class="hl">이번 토요일</span>까지', sub: '어워즈 158개 수상템, 기획세트는 100mL당으로 비교하기' },
+        { t: 'dark', hint: '세일 마감까지 남은 시간이 실시간으로 줄어요', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('SALE', '세일 일정')}${H('올해 마지막 세일,<br><span class="hl">12월 5일</span>까지')}
+          <div class="cd" data-mod="cd" data-at="2026-12-05T23:59:00+09:00"><span class="an cd-d">D-2</span><p>올영세일 마감<span class="cd-t">12.5 (토) 23:59</span></p></div>
+          <div class="rows">
+            <div class="row"><div class="k">기간</div><div class="v">11.29 ~ 12.5, 7일<small>어워즈 한정 기획세트·특가 상품</small></div></div>
+            <div class="row"><div class="k">12.4</div><div class="v">온라인몰 '오늘의 특가'<small>하루만 여는 온라인 특가</small></div></div>
+            <div class="row"><div class="k">특가</div><div class="v">반값 특가 · 99특가<small>보습·색조 '윈터 글로우', 웰니스 상품 포함</small></div></div>
+          </div>
+          <p class="note push">세일이 끝난 뒤에도 수상 상품 연계 행사는 12월 말까지 이어져요.</p>` },
+        { t: 'paper', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('AWARDS', '2026 올리브영 어워즈')}${H('구매 1억 9천만 건으로<br><span class="hl">158개</span>를 골랐다')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">1.9</span><span class="u">억 건</span><p>분석한 구매 데이터<br>2025.7.1 ~ 2026.6.30</p></div>
+            <div class="stat"><span class="an">38</span><span class="u">개</span><p>시상 부문</p></div>
+            <div class="stat"><span class="an">158</span><span class="u">개</span><p>수상 상품</p></div>
+            <div class="stat"><span class="an">25</span><span class="u">곳</span><p>수상템 팝업 매장<br>올리브영N 성수 포함</p></div>
+          </div>
+          <div class="qt sm"><span>올해 새로 생긴 부문</span><b>베러 웰니스 · 서바이벌 뷰티 · 어드밴스드 더마</b><p>글로벌 부문은 외국인 구매 데이터로 따로 시상해요.</p></div>` },
+        { t: 'dark', src: 'SOURCE · 디지털데일리(2026.11.28), 위키트리(2026.11~12) · 브랜드 발표 기준, 광고 아님', html: `${K('EXAMPLES', '보도된 세일 예시')}${H('수상템,<br>이렇게 <span class="hl">나왔다</span>')}
+          <div class="rows">
+            <div class="row"><div class="k">쿠션 1위</div><div class="v">정샘물 에센셜 스킨 누더 쿠션<small>쿠션 부문 1위</small></div></div>
+            <div class="row"><div class="k">패드</div><div class="v">스킨푸드 당근패드<small>패드 부문 6년 연속 수상 · 세일 한정 기획</small></div></div>
+            <div class="row"><div class="k">51% 할인</div><div class="v">닥터지 블랙 스네일 글로우 퍼밍 크림 기획<small>12.4 온라인 '오늘의 특가'엔 52%</small></div></div>
+            <div class="row"><div class="k">+4포</div><div class="v">오니스트 트리플콜라겐 오렌지<small>14포에 4포를 더한 한정 기획</small></div></div>
+          </div>
+          <p class="note push">브랜드 발표를 정리한 거예요. 매장·온라인·회원 등급에 따라 실제 결제가는 달라요.</p>` },
+        { t: 'paper', hint: '두 상품의 가격과 용량을 넣어 비교해보세요', src: 'CALCULATOR · 예시 값이에요. 실제 상품 가격이 아니에요', html: `${K('CALCULATOR', '100mL당 가격', '예시')}${H('기획세트는<br><span class="hl">100mL당</span>으로 비교')}
+          <div data-mod="unit">
+            <div class="up">
+              <div><h3>A · 본품만<em>더 싸요</em></h3><label>가격 (원)<input class="u-p" type="number" inputmode="numeric" value="32000"></label><label>용량 (mL)<input class="u-v" type="number" inputmode="numeric" value="50"></label><label>증정 (mL)<input class="u-g" type="number" inputmode="numeric" value="0"></label><div class="r"><span class="an u-r">64,000</span><small>원 / 100mL · <span class="u-t">총 50mL 기준</span></small></div></div>
+              <div><h3>B · 기획세트<em>더 싸요</em></h3><label>가격 (원)<input class="u-p" type="number" inputmode="numeric" value="36000"></label><label>용량 (mL)<input class="u-v" type="number" inputmode="numeric" value="50"></label><label>증정 (mL)<input class="u-g" type="number" inputmode="numeric" value="25"></label><div class="r"><span class="an u-r">48,000</span><small>원 / 100mL · <span class="u-t">총 75mL 기준</span></small></div></div>
+            </div>
+            <p class="up-m">B가 100mL당 16,000원 싸요 (25%)</p>
+          </div>
+          <p class="note push">할인율보다 <b>100mL당 가격</b>이 정확해요. 증정 미니어처 용량까지 더해서 계산하세요.</p>` },
+        { t: 'dark', hint: '해둔 일을 눌러 지워보세요. 이 기기에 저장돼요', src: 'CHECKLIST · 에디터 정리', html: `${K('CHECKLIST', '결제 전에', '눌러서 체크')}${H('결제 전<br><span class="hl">6가지</span> 체크')}
+          <div class="cks two big" data-mod="check">
+            ${['장바구니 미리<small>마감 날 몰리기 전에</small>', '12.4 온라인 특가<small>하루만 열려요</small>', '100mL당 가격<small>할인율보다 정확해요</small>', '증정 용량 포함<small>미니어처까지 더하기</small>', '쓰던 제품 재고<small>쟁여둔 게 있는지</small>', '팝업 매장 일정<small>매장마다 달라요</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
+          </div>
+          <div class="ask">${ICON.chat}<div><b>이번 세일 장바구니 1순위는?</b><span>댓글로 카테고리만 알려주세요.</span></div></div>` },
+        { t: 'accent', html: SUM('올영세일,<br>이것만 기억하세요', ['올해 마지막 올영세일은 12월 5일(토)까지, 12.4엔 온라인 특가', '어워즈는 구매 데이터 1억 9천만 건으로 38개 부문 158개 선정', '기획세트는 할인율 말고 100mL당 가격으로 비교'], '결제하기 전에 꺼내보기', '같이 장바구니 고민하는 친구에게 보내주세요', '출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리, 2026.11.28~29), 위키트리. 브랜드에서 받은 것 없이 보도 내용으로 정리했어요.') },
+      ],
+      caption: `올영세일, 이번 토요일까지 🛍️
+
+올해 마지막 올영세일이 11월 29일부터 12월 5일(토)까지 열려요.
+'2026 올리브영 어워즈'는 구매 데이터 1억 9천만 건으로 38개 부문 158개 상품을 골랐어요.
+
+✔️ 세일 일정: 12.5까지, 12.4엔 온라인몰 '오늘의 특가'
+✔️ 올해 새로 생긴 부문 3개
+✔️ 보도된 수상템 세일 예시
+✔️ 기획세트는 100mL당 가격으로 비교하는 계산기
+
+📌 결제하기 전에 다시 보려면 저장해두세요.
+
+* 브랜드에서 받은 것 없이 보도 내용으로 정리했어요. 실제 결제가는 매장·온라인·회원 등급마다 달라요.
+출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리), 위키트리
+
+#올영세일 #올리브영 #올리브영어워즈 #뷰티세일 #연말세일`,
+      checks: ['상품별 실제 판매가는 올리브영 사이트에 접속할 수 없어 확인하지 못했어요. 그래서 5개 상품 가격 비교 대신, 직접 넣어보는 100mL당 계산기(예시 값)로 만들었어요.', '4번 카드 할인율(닥터지 51%·52%)과 기획 구성은 브랜드 발표 보도 기준이에요.', '2번 카드 D-day는 렌더링 날짜(12월 3일) 기준이에요. 올리는 날 다시 뽑아야 해요.', '특정 브랜드가 여럿 나오지만 협찬이 아니라고 카드·캡션에 적었어요.'],
+      sources: [['파이낸셜뉴스(뉴스1) · 1.9억 건 구매 데이터로 2026 어워즈 158개 선정 (2026.11.29)', 'https://www.fnnews.com/news/202611290601095375'], ['디지털데일리 · 올리브영, 구매 데이터 1억9000만건 분석 (2026.11.28)', 'https://www.ddaily.co.kr/page/view/2026112813140053675'], ['CJ올리브영 뉴스룸 · 2026 올리브영 어워즈 공개, 12월 올영세일', 'https://corp.oliveyoung.com/ko/newsroom/press/386'], ['위키트리 · 스킨푸드 당근패드 6년 연속 수상', 'https://www.wikitree.co.kr/articles/1178890'], ['위키트리 · 정샘물 쿠션 6년 연속 수상', 'https://www.wikitree.co.kr/articles/1179646']],
+    },
+
+    /* ============ 젠틀몬스터 AI 안경 ============ */
+    {
+      id: 'glass', label: 'AI 안경', tag: 'AI EYEWEAR',
+      pal: { ink: '#14161A', paper: '#F1F1EE', accent: '#B9F5FF', on: '#F1F1EE' },
+      title: '65만 원 젠틀몬스터에 AI가 들어갔다',
+      blurb: '삼성·구글과 만든 젠틀몬스터 인텔리전트 아이웨어. 기능, 가격·출시일, 내 폰 호환, 사기 전 체크. 7장.',
+      cards: [
+        { t: 'cover', chip: 'AI 안경 · 12.10 출시', h: '65만 원 젠틀몬스터에<br><span class="hl">AI</span>가 들어갔다', sub: '삼성·구글과 만든 \'인텔리전트 아이웨어\'' },
+        { t: 'dark', src: 'SOURCE · 삼성전자·젠틀몬스터 발표 (인사이트·디지털데일리 2026.11.13)', html: `${K('SPEC', '숫자로 보면')}${H('숫자로 보는<br><span class="hl">AI 안경</span>')}
+          <div class="stats s4">
+            <div class="stat hot"><span class="an">65~70</span><span class="u">만 원</span><p>국내 가격<br>모델별, 부가세 포함</p></div>
+            <div class="stat"><span class="an">41</span><span class="u">g</span><p>무게 (약)<br>도수 렌즈 넣기 전</p></div>
+            <div class="stat"><span class="an">9</span><span class="u">시간</span><p>최대 사용 시간<br>충전 케이스로 72시간</p></div>
+            <div class="stat"><span class="an">12</span><span class="u">MP</span><p>왼쪽 프레임 카메라<br>3K 영상 촬영</p></div>
+          </div>
+          <div class="cd" data-mod="cd" data-notime="1" data-at="2026-12-10T00:00:00+09:00" style="margin-top:34px"><span class="an cd-d" style="font-size:150px">D-7</span><p>12월 10일 한국·미국 동시 출시<span class="cd-t">12.10 (목)</span></p></div>` },
+        { t: 'paper', src: 'SOURCE · 삼성전자 발표 (인사이트 2026.11.13), 디지털데일리 (2026.12.1)', html: `${K('FEATURES', '할 수 있는 것')}${H('화면은 없고<br><span class="hl">목소리</span>로 쓴다')}
+          <div class="feat">
+            <div class="on"><b>실시간 번역</b><p>다리를 두 손가락으로 터치하면 시작</p></div>
+            <div><b>보이는 걸 물어보기</b><p>눈앞 건물·사물을 제미나이에게 질문</p></div>
+            <div><b>길 안내</b><p>지도 앱과 연결해 음성으로 안내</p></div>
+            <div><b>사진·영상</b><p>1200만 화소, 3K 영상 촬영</p></div>
+            <div><b>회의 메모</b><p>화이트보드를 찍어 요약, 삼성 노트에 저장</p></div>
+            <div><b>음악·통화</b><p>귀를 막지 않는 스피커 2개, 마이크 4개</p></div>
+          </div>
+          <p class="note push">눈앞에 화면이 뜨는 AR 안경이 아니에요. 소리와 카메라로 쓰는 오디오형이에요.</p>` },
+        { t: 'dark', src: 'SOURCE · 젠틀몬스터 발표 (디지털데일리 2026.11.13, 12.1), 위키트리 (2026.11)', html: `${K('LINEUP', '국내 라인업')}${H('국내는<br>젠틀몬스터 <span class="hl">16종</span>만')}
+          <div class="rows">
+            <div class="row"><div class="k">구성</div><div class="v">안경 2종 + 선글라스 4종 프레임<small>색·렌즈 조합으로 16종</small></div></div>
+            <div class="row"><div class="k">색</div><div class="v">블랙 · 그레이 · 핑크 · 다크 레드 · 옐로우<small>렌즈는 투명 · 블랙 · 브라운</small></div></div>
+            <div class="row"><div class="k">미국</div><div class="v">워비파커 포함 30종<small>젠틀몬스터는 449~489달러부터</small></div></div>
+            <div class="row"><div class="k">반응</div><div class="v">1차 사전예약 몇 시간 만에 품절<small>11.27 2차 사전예약</small></div></div>
+          </div>
+          <div class="ask">${ICON.chat}<div><b>65만 원 AI 안경, 살 의향 있어요?</b><span>댓글로 이유와 함께 남겨주세요.</span></div></div>` },
+        { t: 'paper', hint: '내 폰 종류를 눌러보세요', src: 'SOURCE · 위키트리 (2026.11, TechTimes·CNET 인용) · 구매 전 공식 확인', html: `${K('COMPATIBILITY', '내 폰 호환')}${H('내 폰이랑<br><span class="hl">될까</span>?')}
+          <div class="pks phone" data-mod="pick">
+            <div class="pk" role="button" tabindex="0"><span class="t">갤럭시</span><span class="p">S · S FE · Z</span><ul><li>One UI 9.0 이상, 빅스비는 갤럭시만</li></ul></div>
+            <div class="pk" role="button" tabindex="0"><span class="t">아이폰</span><span class="p">13 Pro 이후</span><ul><li>일부 기능은 출시 땐 안드로이드만</li></ul></div>
+            <div class="pk" role="button" tabindex="0"><span class="t">픽셀</span><span class="p">7 이후</span><ul><li>안드로이드 17 업데이트 필요</li></ul></div>
+            <div class="pk" role="button" tabindex="0"><span class="t">그 밖의 안드로이드</span><span class="p">일부만</span><ul><li>모델별 지원 여부 확인 필요</li></ul></div>
+          </div>
+          <p class="note push">갤럭시와 연동해 일부 연산을 폰과 나눠 처리하는 구조예요(스플릿 컴퓨팅).</p>` },
+        { t: 'dark', hint: '확인한 항목을 눌러 지워보세요. 이 기기에 저장돼요', src: 'SOURCE · 삼성전자 발표 (인사이트 2026.11.13), 디지털데일리 (2026.12.1)', html: `${K('BEFORE BUY', '사기 전에', '눌러서 체크')}${H('사기 전<br><span class="hl">6가지</span> 체크')}
+          <div class="cks two big" data-mod="check">
+            ${['내 폰 호환<small>모델·OS 버전 확인</small>', '도수 렌즈<small>일부 제품만 옵션</small>', '배터리 9시간<small>하루 종일 쓰기엔 빠듯할 수도</small>', '만 18세 이상<small>활성화 때 연령 확인</small>', '촬영 표시등<small>찍을 땐 바깥 LED가 켜져요</small>', '구매 매장<small>공식 스토어에서 확인</small>'].map((t) => `<div class="ck" role="button" tabindex="0"><i></i><span>${t}</span></div>`).join('')}
+          </div>
+          <p class="note push">LED를 가리면 카메라가 꺼지고, 안경을 벗으면 카메라도 자동으로 꺼져요.</p>` },
+        { t: 'accent', html: SUM('AI 안경,<br>이것만 기억하세요', ['12월 10일 출시, 국내는 젠틀몬스터 16종 65만~70만 원', '화면 없이 제미나이와 음성으로, 번역·길 안내·촬영', '사기 전 내 폰 호환·도수 렌즈·배터리 9시간 확인'], '매장 가기 전에 꺼내보기', '안경 바꿀 때 된 친구에게 보내주세요', '출처: 삼성전자·젠틀몬스터 발표(인사이트·디지털데일리, 2026.11.13·12.1), 위키트리. 사양은 출시 때 바뀔 수 있어요.') },
+      ],
+      caption: `65만 원 젠틀몬스터에 AI가 들어갔다 🕶️
+
+삼성전자·구글과 젠틀몬스터가 함께 만든 AI 안경 '인텔리전트 아이웨어'가 12월 10일 한국·미국에 동시 출시돼요.
+국내 가격은 모델별 65만~70만 원(부가세 포함)이에요.
+
+✔️ 무게 약 41g, 최대 9시간 (충전 케이스로 72시간)
+✔️ 화면 없이 제미나이와 대화: 실시간 번역, 길 안내, 촬영
+✔️ 국내는 젠틀몬스터 16종만
+✔️ 내 폰이랑 될까? 호환 정리와 사기 전 체크리스트
+
+💬 65만 원 AI 안경, 살 의향 있어요?
+
+출처: 삼성전자·젠틀몬스터 발표(인사이트·디지털데일리), 위키트리
+
+#젠틀몬스터 #AI안경 #스마트안경 #삼성전자 #제미나이`,
+      checks: ['국내 구매처가 보도마다 달라요(젠틀몬스터 전국 매장 / 퍼블릭 프리뷰 5개 매장). 카드엔 "공식 스토어에서 확인"으로 적었어요.', '호환 기종(아이폰 13 Pro 이후, 갤럭시 One UI 9.0 이상, 픽셀 7 이후)은 외신을 인용한 위키트리 기사 기준이에요. 출시 때 공식 안내를 확인하세요.', '2번 카드 D-7은 12월 3일 기준이에요. 올리는 날 다시 뽑아야 해요.', '표지는 젠틀몬스터 공식 이미지예요(톱스타뉴스 게재).'],
+      sources: [['인사이트 · 삼성전자 AI안경, 10일 국내 출시 (2026.11.13)', 'https://www.insight.co.kr/news/581854'], ['디지털데일리 · 젠틀몬스터 스마트 아이웨어 12월 한미 동시 출시 (2026.11.13)', 'https://www.ddaily.co.kr/page/view/2026111308533364674'], ['디지털데일리 · 인텔리전트 아이웨어 국내 5개 매장 체험 예약 (2026.12.1)', 'https://www.ddaily.co.kr/page/view/2026120117311623918'], ['위키트리 · 구글 AI 안경은 화면 없는 오디오형', 'https://www.wikitree.co.kr/articles/1174636'], ['톱스타뉴스 · 젠틀몬스터 AI 안경 12월 10일 출시 (표지 사진 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16275329']],
+    },
   ];
 
   /* cover photos: official brand/label images (market, AI song, cake) and CC0 / CC BY photos (hiking, waffle, boong). See photos/CREDITS.md */
@@ -1065,6 +1339,8 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     recap: { src: 'photos/recap/cover.jpg', pos: '50% 50%', credit: 'Vernon Raineil Cenzon (Unsplash) / Wikimedia Commons, CC0', page: C + 'A_Firework_Bouquet_(Unsplash).jpg', what: '불꽃놀이 (자료 사진)' },
     wage: { src: 'photos/wage/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 200, t: '10,700원', s: '2027 최저시급 (+3.7%)' }, { x: 700, y: 560, t: '3,923원', s: '서울 김밥 평균 (2026.9)' }], credit: '최광모 / Wikimedia Commons, CC BY-SA 4.0, 크롭·텍스트 추가', page: C + '2015%EB%85%84_3%EC%9B%94_8%EC%9D%BC_%EB%8B%B9%EA%B7%BC%EC%9D%B4_%EB%A7%8E%EC%9D%B4_%EB%93%A4%EC%96%B4%EA%B0%84_%EA%B9%80%EB%B0%A5.jpg', what: '김밥 (자료 사진)' },
     travel: { src: 'photos/travel/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 210, t: '¥1,000 → ¥3,000', s: '일본 출국세 (2026.7~)' }, { x: 660, y: 520, t: '$21 → $40', s: '미국 ESTA (2025.9~)' }], credit: 'Alex Robert (Unsplash) / Wikimedia Commons, CC0', page: C + 'Passport_documents_desk_(Unsplash).jpg', what: '여권과 서류 (자료 사진)' },
+    lego: { src: 'photos/lego/cover.jpg', pos: '50% 0%', labels: [], credit: '레고그룹 제공 (ZDNet Korea 게재), 크롭', page: 'https://zdnet.co.kr/view/?no=20261104112720', what: '레고 아이디어 고질라 (21375)' },
+    glass: { src: 'photos/glass/cover.jpg', pos: '50% 50%', labels: [{ x: 64, y: 200, t: '12.10 출시', s: '한국·미국 동시' }, { x: 64, y: 320, t: '약 41g', s: '프레임 무게' }], credit: '젠틀몬스터 제공 (톱스타뉴스 게재)', page: 'https://www.topstarnews.net/news/articleView.html?idxno=16275329', what: '젠틀몬스터 인텔리전트 아이웨어' },
     gta: { src: 'photos/gta/cover.jpg', pos: '50% 0%', credit: 'Rockstar Games 공식 커버 아트 (rockstargames.com)', page: 'https://www.rockstargames.com/VI', what: 'GTA VI 스탠더드 에디션 커버' },
     luck: { src: 'photos/luck/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 560, t: '×29', s: '29CM 액막이 상품 판매량' }, { x: 730, y: 250, t: '46 : 1', s: '이디야 키링 사전 경쟁률' }], credit: '이디야커피 제공 (인사이트), 크롭', page: 'https://www.insight.co.kr/news/534258', what: '이디야커피 붕어빵 액막이 키링' },
     retro: { src: 'photos/retro/cover.jpg', pos: '50% 0%', credit: 'Brett Jordan / Wikimedia Commons, CC BY 2.0, 배경 확장·텍스트 추가', page: C + 'IPhone_6s_Plus_unboxing.jpg', what: '아이폰 6S 플러스' },
