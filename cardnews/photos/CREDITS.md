@@ -23,15 +23,14 @@
 | 올영세일 4번 카드 | 어워즈 수상 제품 6종 | 비플레인·어노브·토리든·동국제약(센텔리안24)·플라이밀·오니스트 제공 (서울신문·인사이트·스포츠경향·파이낸셜뉴스·파이낸스투데이·싱글리스트 게재) | 브랜드 홍보 이미지 (정사각형 크롭) |
 | 레고 고질라 | 레고 아이디어 고질라 (21375) | 레고그룹 제공 · [ZDNet Korea 게재](https://zdnet.co.kr/view/?no=20261104112720) | 브랜드 홍보 사진 (크롭·확대) |
 | AI 안경 | 젠틀몬스터 인텔리전트 아이웨어 | 젠틀몬스터 제공 · [톱스타뉴스 게재](https://www.topstarnews.net/news/articleView.html?idxno=16275329) | 브랜드 홍보 이미지 |
-| 테슬라 FSD | 테슬라 모델 Y 주니퍼 뒷모습 (표지) | Damian B Oh / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_First_Edition_Juniper_Quicksilver_(11).jpg) | CC BY-SA 4.0 (배경 확장·텍스트 추가) |
-| 테슬라 FSD 다른 표지 | 테슬라 모델 Y 주니퍼 옆모습 (표지_A) | Damian B Oh / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_First_Edition_Juniper_Quicksilver_(10).jpg) | CC BY-SA 4.0 (배경 확장, 오른쪽 끝 행인 지움) |
+| 테슬라 리얼리티 뷰 | 리얼리티 뷰가 켜진 테슬라 화면 (표지) | 테슬라 공식 영상 화면 · [한국경제 게재](https://www.hankyung.com/article/202611307878i) | 브랜드 영상 화면 (확대·크롭) |
 | 근본이즘 5번 카드 | 와플과 커피 (비교 예시) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 (필터 연출) |
 
 ## 사용 전에 알아둘 것
 
 - **CC0 / CC BY 사진(등산·모찌시트·붕어빵·연말정산·근본이즘·연차·여행·습관·결산):** 표기한 출처만으로 쓸 수 있어요.
 - **CC BY-SA 사진(시급 환산 김밥):** 출처와 라이선스를 적으면 쓸 수 있고, 손본 표지 이미지도 같은 CC BY-SA 4.0으로 공개되는 걸로 봐요.
-- **브랜드 공식 이미지·앨범 아트(잠실·AI 노래·케이크·GTA 6·개운 소비):** 저작권은 롯데백화점, 배스킨라빈스(비알코리아), 앨범 권리자, Rockstar Games, 이디야커피에 있어요. 출처 표기는 사용 허락이 아니에요.
+- **브랜드 공식 이미지·앨범 아트(잠실·AI 노래·케이크·GTA 6·개운 소비·테슬라):** 저작권은 롯데백화점, 배스킨라빈스(비알코리아), 앨범 권리자, Rockstar Games, 이디야커피, 테슬라에 있어요. 출처 표기는 사용 허락이 아니에요.
   - 언론·정보 계정에서 보도 목적으로 흔히 쓰이지만, 권리자가 삭제를 요청하면 내려야 해요.
   - 걱정되면 각 브랜드 홍보팀에 사용 허락을 받는 게 가장 안전해요.
 - **모찌시트:** 와플대학 공식 사진은 공식 인스타그램에만 있어서 아직 자료 사진이에요. 와플대학 게시물이나 직접 찍은 사진을 주시면 바꿀게요.

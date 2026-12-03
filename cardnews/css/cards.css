@@ -793,3 +793,16 @@
 .rows.where .row{padding:15px 0;grid-template-columns:130px 1fr}
 .rows.where .row .v{font-size:30px}
 .rows.where .row .v small{font-size:22px}
+.cmp.sm{margin-top:30px}
+.cmp.sm>div{min-height:0;padding:24px 26px 26px}
+.cmp.sm h3{font-size:24px;color:var(--mut);font-weight:700}
+.cmp.sm .big{font-size:46px}
+.cmp.sm p{font-size:24px;margin-top:10px}
+.card.dark .cmp .on{background:var(--accent);color:var(--ink)}
+.card.dark .cmp .on h3,.card.dark .cmp .on p{color:color-mix(in srgb,var(--ink) 72%,transparent)}
+.cond{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.cond>div{background:var(--soft);border-radius:26px;padding:26px 28px}
+.cond .n{font:600 21px/1 "Plex Mono","Pretendard",monospace;color:var(--mut);letter-spacing:.04em}
+.cond b{display:block;font-family:"Anton","Pretendard";font-size:62px;font-weight:400;line-height:1.1;margin-top:14px;color:var(--accent)}
+.cond p{font-size:25px;color:var(--mut);line-height:1.45;margin-top:8px;letter-spacing:-.02em}
+.vn .an{font-size:84px}
