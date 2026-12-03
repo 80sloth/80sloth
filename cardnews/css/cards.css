@@ -24,6 +24,7 @@
 [data-t=lego]{--ink:#0E1A14;--paper:#EEF4F2;--accent:#3EE6FF;--on:#EEF4F2;--md:#8FA59D;--mp:#4E625A}
 [data-t=olive]{--ink:#13261A;--paper:#F2F7EC;--accent:#9BE15D;--on:#F2F7EC;--md:#97AB98;--mp:#506451}
 [data-t=glass]{--ink:#14161A;--paper:#F1F1EE;--accent:#B9F5FF;--on:#F1F1EE;--md:#9A9EA5;--mp:#5A5F66}
+[data-t=tesla]{--ink:#0F1012;--paper:#F1F0EB;--accent:#D7F64A;--on:#F1F0EB;--md:#9C9DA0;--mp:#5A5B5F}
 
 .card{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:60px 72px 54px;font-family:"Pretendard",system-ui,sans-serif;font-size:34px;line-height:1.45;font-weight:500;word-break:keep-all;-webkit-font-smoothing:antialiased;text-align:left;box-sizing:border-box;--bg:var(--ink);--fg:var(--on);--mut:var(--md);--hb:var(--accent);--hc:var(--ink);--line:color-mix(in srgb,var(--fg) 22%,transparent);--soft:color-mix(in srgb,var(--fg) 8%,transparent);background:var(--bg);color:var(--fg)}
 .card *,.card *::before,.card *::after{box-sizing:border-box;margin:0;padding:0}
@@ -752,3 +753,43 @@
 .cover[data-t=tax] .cv-chip{font-size:34px;padding:11px 24px;margin-bottom:30px}
 .cover[data-t=tax] .cv-h{font-size:116px;line-height:1.12}
 .cover[data-t=tax] .cv-sub{font-size:40px;margin-top:30px}
+
+/* 테슬라 FSD */
+.rvfig{margin-top:26px;border-radius:26px;background:color-mix(in srgb,var(--ink) 6%,transparent);overflow:hidden}
+.rvfig svg{display:block;width:100%;height:auto}
+.rows.tight{margin-top:22px}
+.rows.tight .row{padding:16px 0;grid-template-columns:120px 1fr}
+.rows.tight .row .v{font-size:31px}
+.rows.tight .row .v small{font-size:23px}
+.org{display:flex;flex-direction:column;gap:18px;margin-top:30px}
+.og{display:grid;grid-template-columns:112px 1fr 124px;gap:22px;align-items:center;background:var(--soft);border-radius:26px;padding:26px 28px}
+.og .an{font-size:70px;color:var(--accent);line-height:1}
+.og small{display:block;font-size:22px;color:var(--mut);font-weight:700}
+.og b{display:block;font-size:36px;font-weight:850;letter-spacing:-.04em;line-height:1.25;margin-top:2px}
+.og p{font-size:25px;color:var(--mut);line-height:1.45;margin-top:6px;letter-spacing:-.02em}
+.og em{font-style:normal;text-align:center;font-weight:900;font-size:29px;line-height:1.18;border-radius:20px;padding:18px 0}
+.og em.ok{background:var(--accent);color:var(--ink)}
+.og em.no{border:3px solid var(--line);color:var(--mut)}
+.fsd{margin-top:30px;display:flex;flex-direction:column}
+.fh,.fr{display:grid;grid-template-columns:1fr 130px 250px;gap:18px;align-items:center}
+.fh{font:600 21px/1 "Plex Mono","Pretendard",monospace;color:var(--mut);padding-bottom:14px;letter-spacing:.03em}
+.fr{padding:18px 0;border-top:2px solid var(--line)}
+.fr:last-child{border-bottom:2px solid var(--line)}
+.fr b{font-size:36px;font-weight:850;letter-spacing:-.04em;line-height:1.15}
+.fr b small{display:block;font-size:22px;color:var(--mut);font-weight:700;margin-top:4px}
+.fr .hw{font-family:"Anton","Pretendard";font-size:34px}
+.fr em{font-style:normal;font-weight:900;font-size:30px;border-radius:16px;padding:12px 18px;line-height:1.15}
+.fr em small{display:block;font-size:20px;font-weight:700;opacity:.75;margin-top:2px}
+.fr.ok em{background:var(--ink);color:var(--accent)}
+.fr.lite em{background:color-mix(in srgb,var(--ink) 12%,transparent);color:var(--ink)}
+.fr.no em{border:3px solid var(--line);color:var(--mut)}
+.tl .d.ko{font-family:"Pretendard";font-weight:900;font-size:32px;letter-spacing:-.04em}
+.vin{display:flex;flex-direction:column;gap:16px;margin-top:30px}
+.vn{display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center;background:var(--ink);color:var(--paper);border-radius:26px;padding:22px 30px}
+.vn .an{font-size:96px;line-height:1;color:var(--accent);text-align:center}
+.vn b{font-size:38px;font-weight:850;letter-spacing:-.04em}
+.vn b small{display:block;font-size:24px;font-weight:600;color:color-mix(in srgb,var(--paper) 70%,transparent);margin-top:4px}
+.rows.where{margin-top:24px}
+.rows.where .row{padding:15px 0;grid-template-columns:130px 1fr}
+.rows.where .row .v{font-size:30px}
+.rows.where .row .v small{font-size:22px}

@@ -23,6 +23,8 @@
 | 올영세일 4번 카드 | 어워즈 수상 제품 6종 | 비플레인·어노브·토리든·동국제약(센텔리안24)·플라이밀·오니스트 제공 (서울신문·인사이트·스포츠경향·파이낸셜뉴스·파이낸스투데이·싱글리스트 게재) | 브랜드 홍보 이미지 (정사각형 크롭) |
 | 레고 고질라 | 레고 아이디어 고질라 (21375) | 레고그룹 제공 · [ZDNet Korea 게재](https://zdnet.co.kr/view/?no=20261104112720) | 브랜드 홍보 사진 (크롭·확대) |
 | AI 안경 | 젠틀몬스터 인텔리전트 아이웨어 | 젠틀몬스터 제공 · [톱스타뉴스 게재](https://www.topstarnews.net/news/articleView.html?idxno=16275329) | 브랜드 홍보 이미지 |
+| 테슬라 FSD | 테슬라 모델 Y 주니퍼 뒷모습 (표지) | Damian B Oh / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_First_Edition_Juniper_Quicksilver_(11).jpg) | CC BY-SA 4.0 (배경 확장·텍스트 추가) |
+| 테슬라 FSD 다른 표지 | 테슬라 모델 Y 주니퍼 옆모습 (표지_A) | Damian B Oh / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_First_Edition_Juniper_Quicksilver_(10).jpg) | CC BY-SA 4.0 (배경 확장, 오른쪽 끝 행인 지움) |
 | 근본이즘 5번 카드 | 와플과 커피 (비교 예시) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 (필터 연출) |
 
 ## 사용 전에 알아둘 것
