@@ -9,7 +9,7 @@
 | 케이크 예약 | 배스킨라빈스 팡팡! 홀리데이 | [배스킨라빈스 공식 홈페이지 케이크 메뉴](https://www.baskinrobbins.co.kr/menu/list.php?category=B) | 브랜드 공식 제품 사진 |
 | 붕어빵 | 시장 붕어빵 | Chae Ji-young / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%EC%8B%9C%EC%9E%A5_2.jpg) | CC BY 4.0 (크롭·텍스트 추가) |
 | 연말정산 | 계산기와 노트가 놓인 책상 (**자료 사진**) | [Wikimedia Commons (Unsplash)](https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg) | CC0 (크롭) |
-| 연말정산 표지 짤 | MBC 〈무한도전〉 '끝까지 간다' 특집 장면 (2015) | MBC 방송 화면 · [세계일보 게재](https://www.segye.com/newsView/20150207000889) | **방송 저작물** (MBC). 신고 시 게시물이 내려갈 수 있어요 |
+| 연말정산 표지 짤 | MBC 〈무한도전〉 하하 '저는 늦지 않았다고 생각합니다' / 박명수 '늦었다고 생각할 때가 진짜 너무 늦었다' 장면 | MBC 방송 화면 (보내주신 캡처에서 누끼) | **방송 저작물** (MBC). 신고 시 게시물이 내려갈 수 있어요 |
 | GTA 6 | GTA VI 스탠더드 에디션 커버 아트 | Rockstar Games · [rockstargames.com/VI](https://www.rockstargames.com/VI) | 게임사 공식 이미지 (윗부분 크롭, 아래 배경색 확장) |
 | 개운 소비 | 이디야커피 붕어빵 액막이 키링 | 이디야커피 제공 · [인사이트](https://www.insight.co.kr/news/534258) | 브랜드 홍보 이미지 (광고 문구 아래 크롭) |
 | 근본이즘 | 아이폰 6S 플러스 | Brett Jordan / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IPhone_6s_Plus_unboxing.jpg) | CC BY 2.0 (배경 확장·텍스트 추가) |

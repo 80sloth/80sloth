@@ -40,6 +40,8 @@ for (const p of posts) {
   fs.rmSync(dst, { recursive: true, force: true });
   fs.mkdirSync(dst, { recursive: true });
   p.files.forEach((f, i) => fs.copyFileSync(path.join(ROOT, p.dir, f), path.join(dst, `${String(i + 1).padStart(2, '0')}.png`)));
+  // 다른 버전 표지(out/<id>/표지_*.png)가 있으면 같이 넣어요
+  fs.readdirSync(path.join(ROOT, p.dir)).filter((f) => /^표지_.+\.png$/.test(f)).forEach((f) => fs.copyFileSync(path.join(ROOT, p.dir, f), path.join(dst, f)));
   fs.writeFileSync(path.join(dst, 'caption.txt'), p.caption.trim() + '\n');
   fs.writeFileSync(path.join(dst, 'alt.txt'), p.alt.map((a, i) => `${String(i + 1).padStart(2, '0')}.png  ${a}`).join('\n') + '\n');
   const tags = (p.caption.match(/#[^\s#]+/g) || []).length;
