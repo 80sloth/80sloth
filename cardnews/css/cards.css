@@ -744,3 +744,7 @@
 .cover .meme-cut{position:absolute;z-index:3;filter:drop-shadow(0 16px 26px rgba(0,0,0,.5))}
 .cover .meme-cut.haha{width:780px;left:150px;top:150px}
 .cover .meme-cut.myungsoo{width:860px;left:110px;top:200px}
+
+.cover .meme-cut.nat{transform:none;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+.cover .meme-cut.haha.nat{width:600px;left:-10px;top:250px}
+.cover .meme-cut.myungsoo.nat{width:700px;left:-20px;top:300px}

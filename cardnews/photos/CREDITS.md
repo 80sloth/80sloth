@@ -8,7 +8,7 @@
 | 모찌시트 | 블루베리·크림 와플 (**자료 사진**, 와플대학 제품 아님) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 |
 | 케이크 예약 | 배스킨라빈스 팡팡! 홀리데이 | [배스킨라빈스 공식 홈페이지 케이크 메뉴](https://www.baskinrobbins.co.kr/menu/list.php?category=B) | 브랜드 공식 제품 사진 |
 | 붕어빵 | 시장 붕어빵 | Chae Ji-young / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%EC%8B%9C%EC%9E%A5_2.jpg) | CC BY 4.0 (크롭·텍스트 추가) |
-| 연말정산 | 계산기와 노트가 놓인 책상 (**자료 사진**) | [Wikimedia Commons (Unsplash)](https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg) | CC0 (크롭) |
+| 연말정산 | 노트북으로 일하는 사람 (**자료 사진**, 배경) | Bench Accounting (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_at_a_laptop_in_an_office_(Unsplash).jpg) | CC0 (크롭) |
 | 연말정산 표지 짤 | MBC 〈무한도전〉 하하 '저는 늦지 않았다고 생각합니다' / 박명수 '늦었다고 생각할 때가 진짜 너무 늦었다' 장면 | MBC 방송 화면 (보내주신 캡처에서 누끼) | **방송 저작물** (MBC). 신고 시 게시물이 내려갈 수 있어요 |
 | GTA 6 | GTA VI 스탠더드 에디션 커버 아트 | Rockstar Games · [rockstargames.com/VI](https://www.rockstargames.com/VI) | 게임사 공식 이미지 (윗부분 크롭, 아래 배경색 확장) |
 | 개운 소비 | 이디야커피 붕어빵 액막이 키링 | 이디야커피 제공 · [인사이트](https://www.insight.co.kr/news/534258) | 브랜드 홍보 이미지 (광고 문구 아래 크롭) |
