@@ -16,6 +16,7 @@ const hyroxCaption = fs.readFileSync(path.join(ROOT, 'hyrox-cardnews/caption.md'
 const strip = (h) => h.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 // 이미지별 대체 텍스트(인스타 '고급 설정 → 접근성 → 대체 텍스트 쓰기'): 검색에 걸리는 키워드를 문장으로 넣어요
 const altOf = (x) => x.cards.map((c, i) => {
+  if (c.img) return c.alt || `${x.label} ${i + 1}번 카드`;
   if (c.t === 'cover') return `${x.label} 카드뉴스 표지. ${strip(c.h)}. ${strip(c.sub)}`;
   const h = (c.html.match(/<h2 class="h1">([\s\S]*?)<\/h2>/) || [])[1];
   const k = (c.html.match(/<span class="kt">([\s\S]*?)<\/span>/) || [])[1];
