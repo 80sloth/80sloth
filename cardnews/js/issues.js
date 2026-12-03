@@ -511,8 +511,8 @@ AI로 작곡·가창을 구현한 곡의 첫 1위로 보도됐죠.
 출처: 더나은미래(2026.11)
 
 #연말정산 #13월의월급 #연말정산꿀팁 #절세 #IRP`,
-      checks: ['수치는 더나은미래(2026.11) 기사 기준이에요. 매체마다 표현이 조금씩 달라요. 고향사랑기부 44%, 자녀세액공제 만 9세 기준은 국세청 안내로 한 번 더 확인하세요.', '결혼세액공제는 기사 기준 "2026년 12월 31일 혼인신고분까지"예요. 연장 여부는 확인하지 못했어요.', '4번 카드 계산기는 세액공제율만 곱한 값이에요. 실제 환급액은 낸 세금(결정세액)을 넘을 수 없어요.', '2번 카드 D-day는 12월 2일 기준이에요. 다른 날 올리면 다시 뽑으세요.'],
-      sources: [['더나은미래 · 돌아온 연말정산의 계절, 13월의 보너스 받는 방법', 'https://futurechosun.com/archives/167251'], ['국세청 홈택스 · 연말정산 미리보기', 'https://www.hometax.go.kr']],
+      checks: ['수치는 더나은미래(2026.11) 기사 기준이에요. 매체마다 표현이 조금씩 달라요. 고향사랑기부 44%, 자녀세액공제 만 9세 기준은 국세청 안내로 한 번 더 확인하세요.', '결혼세액공제는 기사 기준 "2026년 12월 31일 혼인신고분까지"예요. 연장 여부는 확인하지 못했어요.', '4번 카드 계산기는 세액공제율만 곱한 값이에요. 실제 환급액은 낸 세금(결정세액)을 넘을 수 없어요.', '2번 카드 D-day는 렌더링한 날 기준이에요. 다른 날 올리면 다시 뽑으세요.', '표지의 무한도전 짤은 MBC 방송 화면이에요(2015년 \'끝까지 간다\' 특집, 세계일보 게재본). 저작권은 MBC에 있어서 신고가 들어오면 게시물이 내려갈 수 있어요.'],
+      sources: [['더나은미래 · 돌아온 연말정산의 계절, 13월의 보너스 받는 방법', 'https://futurechosun.com/archives/167251'], ['국세청 홈택스 · 연말정산 미리보기', 'https://www.hometax.go.kr'], ['표지 짤 · MBC 무한도전 \'끝까지 간다\' (세계일보, 2015.2.7)', 'https://www.segye.com/newsView/20150207000889']],
     },
 
     /* ============ GTA 6 ============ */
@@ -1322,7 +1322,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     aisong: { src: 'photos/aisong/cover.jpg', pos: '56% 14%', zoom: 1.34, labels: [{ x: 96, y: 250, t: '11.13 멜론 TOP100 1위', s: 'AI 활용곡 첫 1위 (보도)' }, { x: 96, y: 520, t: '보컬 · SUNO', s: '생성형 음악 AI' }], credit: '머무르 〈꿈꾸던 어른이 되었나요?〉 앨범 커버 · 멜론', page: 'https://www.melon.com/album/detail.htm?albumId=13744621', what: '앨범 커버' },
     waffle: { src: 'photos/waffle/cover.jpg', pos: '46% 50%', credit: '자료 사진 · Joseph Gonzalez (Unsplash) / Wikimedia Commons, CC0', page: C + 'Fruit_waffles_and_coffee_(Unsplash).jpg', what: '블루베리·크림 와플 (와플대학 제품 아님)' },
     cake: { src: 'photos/cake/cover.png', cutout: true, labels: [{ x: 96, y: 200, t: '31,000 → 23,900원', s: '해피오더 사전예약가' }, { x: 700, y: 200, t: '팡팡! 홀리데이', s: '배스킨라빈스' }], credit: '배스킨라빈스 공식 홈페이지 제품 사진', page: 'https://www.baskinrobbins.co.kr/menu/list.php?category=B', what: '배스킨라빈스 팡팡! 홀리데이' },
-    tax: { src: 'photos/tax/cover.jpg', pos: '50% 50%', labels: [{ x: 96, y: 230, t: '최대 148.5만 원', s: '연금저축·IRP 세액공제' }, { x: 660, y: 330, t: '12.31 마감', s: '올해 지출 인정 마지막 날' }], credit: 'Wikimedia Commons (Unsplash), CC0', page: C + 'Desktop_with_laptop_and_calculator_(Unsplash).jpg', what: '계산기와 노트가 놓인 책상 (자료 사진)' },
+    tax: { src: 'photos/tax/cover.jpg', pos: '50% 50%', labels: [], overlay: '<img class="meme" src="photos/tax/mudo_cut.png" alt="무한도전 끝까지 간다 특집 장면"><div class="bubble">12월 31일 지나면<br>끝이라고..?</div>', credit: 'Wikimedia Commons (Unsplash), CC0 · 짤: MBC 〈무한도전〉 \'끝까지 간다\' 방송 화면 (세계일보 게재)', page: C + 'Desktop_with_laptop_and_calculator_(Unsplash).jpg', what: '계산기와 노트가 놓인 책상 (자료 사진) + MBC 무한도전 방송 화면' },
     leave: { src: 'photos/leave/cover.jpg', pos: '50% 50%', labels: [{ x: 640, y: 200, t: '119일', s: '2027 직장인 쉬는 날' }, { x: 64, y: 560, t: '연휴 10번', s: '3일 이상' }], credit: 'Brooke Lark (Unsplash) / Wikimedia Commons, CC0', page: C + 'Calendar_Year_(Unsplash).jpg', what: '1월 달력 (자료 사진)' },
     habit: { src: 'photos/habit/cover.jpg', pos: '50% 50%', labels: [{ x: 640, y: 210, t: '평균 66일', s: 'UCL 실험 (2009)' }, { x: 64, y: 330, t: '18~254일', s: '사람마다 달라요' }], credit: 'Hope House Press (Unsplash) / Wikimedia Commons, CC0', page: C + 'Planning_over_coffee_(Unsplash).jpg', what: '노트와 커피 (자료 사진)' },
     recap: { src: 'photos/recap/cover.jpg', pos: '50% 50%', credit: 'Vernon Raineil Cenzon (Unsplash) / Wikimedia Commons, CC0', page: C + 'A_Firework_Bouquet_(Unsplash).jpg', what: '불꽃놀이 (자료 사진)' },
