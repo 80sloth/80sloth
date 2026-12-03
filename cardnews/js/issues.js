@@ -1339,7 +1339,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       id: 'tesla', label: '테슬라 리얼리티 뷰', tag: 'TESLA UPDATE',
       pal: { ink: '#0F1012', paper: '#F1F0EB', accent: '#D7F64A', on: '#F1F0EB' },
       title: '테슬라 화면이 왜 드론샷처럼 보이지?',
-      blurb: 'FSD v15의 리얼리티 뷰: 위에 카메라 없이 AI가 그린 화면의 원리, GTA 6 실제 화면과 비교, 한국에선 같은 HW4여도 미국산만 FSD가 되는 이유, 내 차 확인. 5장.',
+      blurb: 'FSD v15의 리얼리티 뷰: 위에 카메라 없이 AI가 그린 화면의 원리, GTA 6 실제 화면과 비교, 한국에선 같은 HW4여도 미국산만 FSD가 되는 이유, 앞으로 지켜볼 일정. 5장.',
       cards: [
         { t: 'cover', chip: 'FSD v15 · 리얼리티 뷰', h: '테슬라 화면이<br>왜 <span class="hl">드론샷</span>처럼 보이지?', sub: '찍은 영상이 아니라 AI가 그린 화면이에요' },
         { t: 'paper', src: 'SOURCE · 머스크 X 설명 (파이낸스투데이 2026.11.24·한국경제 11.30), Teslarati, Electrek · 모델 크기는 보도 기준', html: `${K('HOW', '원리')}${H('차 위에 카메라도 없는데<br><span class="hl">어떻게</span> 위에서 보일까?')}
@@ -1363,16 +1363,14 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
           <p class="eq"><b>컴퓨터는 똑같이 HW4(AI4)</b>, 다른 건 만든 나라뿐이에요</p>
           <div class="qt sm"><span>왜 중국산은 안 돼?</span><b>FSD가 국내 기준에 안 맞아서</b><p>미국산은 한미 FTA로 미국 안전기준을 인정받아요. 중국산은 따로 특례가 필요해 10.22 신청 → 11.20 보완 요청을 받았어요(반려 아님).</p></div>
           <p class="note push">리얼리티 뷰(v15)는 미국산도 국내 일정이 없어요. 미국산 모델 3·Y(HW3)는 v14 Lite까지만 받아요.</p>` },
-        { t: 'accent', src: 'SOURCE · 테슬라 차대번호 제조사 코드 (WMI), 테슬라 차량 화면 메뉴', html: `${K('CHECK', '내 차 확인')}${H('내 차는 될까?<br><span class="hl">두 가지</span>만 보세요')}
-          <div class="vin">
-            <div class="vn"><span class="an">AI4</span><b>컴퓨터가 AI4(HW4)<small>리얼리티 뷰를 받을 조건이에요</small></b></div>
-            <div class="vn"><span class="an">L</span><b>차대번호가 L로 시작<small>중국산이라 한국 FSD는 아직 안 돼요 · 5·7은 미국산</small></b></div>
+        { t: 'accent', src: 'SOURCE · 국토교통부 설명 (ZDNet·EBN), 블로터, 머스크 X (Tesla North 11.27·Tesla Oracle 11.21) · 2026.12.3 기준', html: `${K('NEXT', '앞으로 볼 것')}${H('이제 지켜볼<br><span class="hl">네 가지</span>')}
+          <div class="tl tight">
+            <div class="rv open"><div class="d ko">12월 초<small>한국</small></div><div class="bd"><div class="rv-h">중국산 FSD 특례 보완 서류</div><div class="rv-b"><div><p>15일 안에 내기로 했어요. 이후 자동차안전연구원이 정밀 검토해요.</p></div></div></div></div>
+            <div class="rv open"><div class="d ko">곧<small>미국</small></div><div class="bd"><div class="rv-h">화면 속 빈자리를 누르면 그 자리로</div><div class="rv-b"><div><p>머스크가 11.27에 "1~2주 안"이라고 예고했어요.</p></div></div></div></div>
+            <div class="rv open"><div class="d ko">12월<small>미국</small></div><div class="bd"><div class="rv-h">v15 와이드 릴리스</div><div class="rv-b"><div><p>홀리데이 업데이트와 함께 확대 예정이에요(머스크).</p></div></div></div></div>
+            <div class="rv open"><div class="d ko">미정<small>한국</small></div><div class="bd"><div class="rv-h">리얼리티 뷰 국내 배포</div><div class="rv-b"><div><p>테슬라코리아 발표는 아직 없어요.</p></div></div></div></div>
           </div>
-          <div class="rows where">
-            <div class="row"><div class="k">컴퓨터</div><div class="v">컨트롤 → 소프트웨어 → 추가 차량 정보</div></div>
-            <div class="row"><div class="k">차대번호</div><div class="v">자동차등록증, 테슬라 앱 → 사양 및 보증</div></div>
-          </div>
-          <div class="save push">${ICON.mark}<div><b>업데이트 소식 오면 꺼내보기</b><span>테슬라 타는 친구에게 보내주세요</span></div></div>` },
+          <div class="save push">${ICON.mark}<div><b>국내 소식 나오면 꺼내보기</b><span>테슬라 타는 친구에게 보내주세요</span></div></div>` },
       ],
       caption: `테슬라 화면이 왜 드론샷처럼 보이지? 🚗
 
@@ -1383,7 +1381,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
 ✔️ GTA 6 실제 화면과 나란히 비교 (머스크도 "GTA 같다")
 ✔️ 받는 차: FSD v15를 쓰는 HW4 차, 미국부터 → 12월 확대 예정
 ✔️ 한국: 같은 HW4여도 FSD는 미국산 모델 S·X·사이버트럭만 가능, 중국산 모델 3·Y는 불가
-✔️ 내 차 확인: 컴퓨터 AI4인지 + 차대번호 첫 글자(L이면 중국산)
+✔️ 앞으로: 12월 초 중국산 특례 보완 서류, 곧 '화면 눌러 이동', 12월 v15 미국 확대
 
 📌 국내 업데이트 소식 나오면 다시 보려고 저장해두세요.
 
@@ -1391,7 +1389,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
 출처: 머스크 X 설명(파이낸스투데이·한국경제), Electrek, Teslarati, 국토교통부 설명(ZDNet·EBN), Rockstar Games
 
 #테슬라 #리얼리티뷰 #FSD #GTA6 #모델Y`,
-      checks: ['표지와 3번 카드 아래 사진은 테슬라 공식 영상 화면으로 보이는 이미지예요(한국경제 기사 게재). 저작권은 테슬라에 있어요. 직접 쓰신 원본 영상 캡처가 있으면 그걸로 바꾸면 3번 카드 화질이 더 좋아져요(지금은 기사 사진을 2배 가까이 확대).', '3번 카드 위 사진은 Rockstar Games 공식 GTA 6 스크린샷(Vice City 22)이에요. 저작권은 Rockstar Games에 있어요.', '4번 카드 "중국산 HW4"는 최근 출고분 기준이에요. 예전 상하이산은 HW3예요. HW와 상관없이 중국산은 FSD가 막혀 있어요(MBC·보도).', '모델 크기(운전 AI 약 30억·그림 AI 약 10억 파라미터)와 초당 36프레임은 머스크 설명을 정리한 보도(Teslarati, 한국경제) 기준이에요. 테슬라 공식 문서는 없어요.', 'FSD 없이 리얼리티 뷰만 쓸 수 있는지는 발표가 없어요. 카드엔 "FSD v15에 들어 있다"로만 적었어요.', '12월 와이드 릴리스는 머스크 발언이고 날짜는 미정이에요.', "'2023년 이후 일부 모델 Y'는 한국경제 보도 기준이에요(HW4 탑재 시점).", "공단 보완 의견 전달일은 대부분 11월 20일, 일부 22일로 보도됐어요. 20일로 적었어요.", '국내 미국산 HW4 모델 3·Y가 있는지는 확인하지 못해 표에서 뺐어요.'],
+      checks: ['표지와 3번 카드 아래 사진은 테슬라 공식 영상 화면으로 보이는 이미지예요(한국경제 기사 게재). 저작권은 테슬라에 있어요. 직접 쓰신 원본 영상 캡처가 있으면 그걸로 바꾸면 3번 카드 화질이 더 좋아져요(지금은 기사 사진을 2배 가까이 확대).', '3번 카드 위 사진은 Rockstar Games 공식 GTA 6 스크린샷(Vice City 22)이에요. 저작권은 Rockstar Games에 있어요.', '4번 카드 "중국산 HW4"는 최근 출고분 기준이에요. 예전 상하이산은 HW3예요. HW와 상관없이 중국산은 FSD가 막혀 있어요(MBC·보도).', '모델 크기(운전 AI 약 30억·그림 AI 약 10억 파라미터)와 초당 36프레임은 머스크 설명을 정리한 보도(Teslarati, 한국경제) 기준이에요. 테슬라 공식 문서는 없어요.', 'FSD 없이 리얼리티 뷰만 쓸 수 있는지는 발표가 없어요. 카드엔 "FSD v15에 들어 있다"로만 적었어요.', '12월 와이드 릴리스는 머스크 발언이고 날짜는 미정이에요.', "5번 카드 '곧'(화면 속 빈자리 누르면 이동)은 머스크 예고뿐이고 12.3 기준 배포 확인이 안 됐어요. '12월 초' 보완 서류는 15일 기한을 11.20부터 센 추정이에요.", "'2023년 이후 일부 모델 Y'는 한국경제 보도 기준이에요(HW4 탑재 시점).", "공단 보완 의견 전달일은 대부분 11월 20일, 일부 22일로 보도됐어요. 20일로 적었어요.", '국내 미국산 HW4 모델 3·Y가 있는지는 확인하지 못해 표에서 뺐어요.'],
       sources: [['Rockstar Games · GTA VI 공식 사이트 (3번 카드 스크린샷)', 'https://www.rockstargames.com/VI'], ['한국경제 · 3년 전 나온 차인데 최신 AI가 쌩쌩…테슬라의 비결은? (2026.11.30, 표지 사진 게재)', 'https://www.hankyung.com/article/202611307878i'], ['파이낸스투데이 · 테슬라, AI 기반 자율주행 신기술 공개 (2026.11.24)', 'https://www.fntoday.co.kr/news/articleView.html?idxno=399886'], ['Electrek · Tesla launches FSD v15 (2026.11.21)', 'https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/'], ['Teslarati · FSD v15 first-hand look at Reality View', 'https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/'], ['Teslarati · Reality View 지연 문제와 머스크 답변', 'https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/'], ['Tesla North · Reality View tap-to-go (2026.11.27)', 'https://teslanorth.com/2026/11/27/tesla-fsd-v15-reality-view-tap-to-go/'], ['Tesla Oracle · v15 wide release with Holiday Update', 'https://www.teslaoracle.com/2026/11/21/tesla-fsd-v15-to-go-wide-release-with-the-2026-holiday-update-and-mind-bending-reality-renders-in-december-says-musk/'], ['Not a Tesla App · FSD v15 rolls out to Model Ys', 'https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras'], ['MBC · 리얼리티뷰 후기, 한국 여전히 그림의 떡', 'https://imnews.imbc.com/news/2026/world/article/6867864_36925.html'], ['김한용의모카 · 리얼리티 뷰 원리', 'https://www.mocar.kr/news/articleView.html?idxno=1697'], ['ZDNet Korea · 테슬라 FSD 특례 심사 제동 (2026.11.21)', 'https://zdnet.co.kr/view/?no=20261121002210'], ['EBN · 국토부, 테슬라 FSD 서류 보완 요구', 'https://www.ebn.co.kr/news/articleView.html?idxno=1732530'], ['블로터 · 테슬라코리아, FSD 특례 서류 15일 내 보완 수용', 'https://www.bloter.net/news/articleView.html?idxno=679283'], ['네이트(뉴스) · 국내 모델3·Y에 FSD v14 Lite 배포 (2026.7.10)', 'https://news.nate.com/view/20260710n11709'], ['토픽트리 · 중국산 테슬라 FSD 이용 불가 이유', 'https://topictree.co.kr/automobiles/news/tesla-china-made-model-3-y-korea-fsd-unavailable/']],
     },
   ];

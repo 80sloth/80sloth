@@ -832,3 +832,6 @@
 .eq{margin-top:16px;font-size:28px;letter-spacing:-.03em;text-align:center}
 .eq b{background:var(--ink);color:var(--accent);padding:2px 10px;border-radius:8px;font-weight:850}
 .duo figure:first-child figcaption{top:16px;bottom:auto}
+.card.accent .tl .bd{border-left-color:color-mix(in srgb,var(--ink) 25%,transparent)}
+.card.accent .tl .rv:last-child .bd::before{background:var(--ink);border-color:var(--ink)}
+.card.accent .tl + .save.push{margin-top:auto}
