@@ -1193,7 +1193,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       id: 'olive', label: '올영세일', tag: 'OLIVE YOUNG SALE',
       pal: { ink: '#13261A', paper: '#F2F7EC', accent: '#9BE15D', on: '#F2F7EC' },
       title: '올영세일, 이번 토요일까지',
-      blurb: '올해 마지막 올영세일(11.29~12.5), 구매 데이터로 고른 2026 올리브영 어워즈 158개, 수상템 팝업과 남은 날짜. 5장.',
+      blurb: '올해 마지막 올영세일(11.29~12.5), 구매 데이터로 고른 2026 올리브영 어워즈 158개, 부문별 수상템과 남은 날짜. 5장.',
       cards: [
         { t: 'cover', chip: '올해 마지막 올영세일', h: '올영세일,<br><span class="hl">이번 토요일</span>까지', sub: '구매 데이터로 고른 어워즈 158개와 남은 날짜' },
         { t: 'dark', hint: '세일 마감까지 남은 시간이 실시간으로 줄어요', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('SALE', '세일 일정')}${H('올해 마지막 세일,<br><span class="hl">12월 5일</span>까지')}
@@ -1204,7 +1204,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
             <div class="row"><div class="k">특가</div><div class="v">반값 특가 · 99특가<small>보습·색조 '윈터 글로우', 웰니스 상품 포함</small></div></div>
           </div>
           <p class="note push">세일이 끝난 뒤에도 수상 상품 연계 행사는 12월 말까지 이어져요.</p>` },
-        { t: 'paper', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('AWARDS', '2026 올리브영 어워즈')}${H('구매 1억 9천만 건으로<br><span class="hl">158개</span>를 골랐다')}
+        { t: 'dark', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('AWARDS', '2026 올리브영 어워즈')}${H('구매 1억 9천만 건으로<br><span class="hl">158개</span>를 골랐다')}
           <div class="stats s4">
             <div class="stat hot"><span class="an">1.9</span><span class="u">억 건</span><p>분석한 구매 데이터<br>2025.7.1 ~ 2026.6.30</p></div>
             <div class="stat"><span class="an">38</span><span class="u">개</span><p>시상 부문</p></div>
@@ -1212,14 +1212,9 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
             <div class="stat"><span class="an">12</span><span class="u">회째</span><p>올해로 12번째 어워즈</p></div>
           </div>
           <div class="qt sm"><span>올해 새로 생긴 부문</span><b>베러 웰니스 · 서바이벌 뷰티 · 어드밴스드 더마</b><p>글로벌 부문은 외국인 구매 데이터로 따로 시상해요.</p></div>` },
-        { t: 'dark', src: 'SOURCE · CJ올리브영 발표 (뉴스1·디지털데일리 2026.11.28~29)', html: `${K('POP-UP', '직접 보러 가기')}${H('수상템,<br><span class="hl">직접</span> 써보려면')}
-          <div class="rows">
-            <div class="row"><div class="k">전국</div><div class="v">거점 매장 25곳 팝업<small>서울·경기·부산·제주 등</small></div></div>
-            <div class="row"><div class="k">성수</div><div class="v">트렌드팟 12.1 ~ 12.27<small>올리브영N 성수 팝업 공간, 카테고리별 수상 상품</small></div></div>
-            <div class="row"><div class="k">성수 1층</div><div class="v">트렌드파운틴 12.6 ~ 12.28<small>어워즈 연계 행사</small></div></div>
-            <div class="row"><div class="k">체험</div><div class="v">럭키드로우 · 스쿱 이벤트<small>팝업에서 하는 체험형 프로그램</small></div></div>
-          </div>
-          <p class="note push">매장마다 운영 기간과 프로그램이 달라요.</p>` },
+        { t: 'paper', src: 'PHOTO · 각 브랜드 제공 (서울신문·인사이트·스포츠경향·파이낸셜뉴스·파이낸스투데이·싱글리스트)', html: `${K('AWARDS', '어워즈 수상템')}${H('<span class="hl">어워즈 수상템</span> 모아보기')}
+          <div class="aw"><div class="aw-t"><div class="aw-i"><img src="photos/olive/aw/bplain.jpg" alt="비플레인 녹두 약산성 클렌징폼"><span class="aw-b">클렌징 1위</span></div><div class="aw-x"><b>비플레인</b><span>녹두 약산성 클렌징폼</span><em>6년 연속 수상</em></div></div><div class="aw-t"><div class="aw-i"><img src="photos/olive/aw/unove.jpg" alt="어노브 딥 데미지 리페어 헤어마스크"><span class="aw-b">헤어케어 1위</span></div><div class="aw-x"><b>어노브</b><span>딥 데미지 리페어 헤어마스크</span><em>5년 연속 1위</em></div></div><div class="aw-t"><div class="aw-i"><img src="photos/olive/aw/torriden.jpg" alt="토리든 다이브인 저분자 히알루론산 세럼"><span class="aw-b">에센스·세럼 1위</span></div><div class="aw-x"><b>토리든</b><span>다이브인 저분자 히알루론산 세럼</span><em>2년 연속 1위</em></div></div><div class="aw-t"><div class="aw-i"><img src="photos/olive/aw/melaset.jpg" alt="센텔리안24 멜라셋 기미 토닝 크림"><span class="aw-b">어드밴스드 더마</span></div><div class="aw-x"><b>센텔리안24</b><span>멜라셋 기미 토닝 크림</span><em>트렌드 부문</em></div></div><div class="aw-t"><div class="aw-i"><img src="photos/olive/aw/flymeal.jpg" alt="플라이밀 마녀스프 토마토 비프"><span class="aw-b">베러 웰니스</span></div><div class="aw-x"><b>플라이밀</b><span>마녀스프 토마토 비프</span><em>올해 새로 생긴 부문</em></div></div><div class="aw-t"><div class="aw-i"><img src="photos/olive/aw/onest.jpg" alt="오니스트 트리플콜라겐 오렌지"><span class="aw-b">MD's PICK</span></div><div class="aw-x"><b>오니스트</b><span>트리플콜라겐 오렌지</span><em>건강식품 부문</em></div></div></div>
+          <p class="note push">수상 내역은 각 브랜드 발표 기준이에요. 전국 25개 매장 팝업에서 직접 써볼 수 있어요.</p>` },
         { t: 'accent', src: 'SOURCE · CJ올리브영 발표 (2026.11.28~29), CJ뉴스룸', html: `${K('DATES', '남은 날짜')}${H('올영세일,<br><span class="hl">남은 날짜</span>')}
           <div class="cal lg" data-mod="cal">
             <div class="cl" data-d="2026-12-04"><span class="an">12.4</span><b>온라인몰 오늘의 특가<small>금요일, 하루만</small></b><span class="dd"></span></div>
@@ -1236,16 +1231,18 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
 
 ✔️ 12.4(금) 온라인몰 '오늘의 특가', 12.5(토) 마지막 날
 ✔️ 올해 새로 생긴 부문: 베러 웰니스 · 서바이벌 뷰티 · 어드밴스드 더마
+✔️ 수상템: 클렌징 1위 비플레인, 헤어케어 1위 어노브, 에센스·세럼 1위 토리든 외
 ✔️ 수상템 팝업: 전국 25개 매장, 성수 트렌드팟 12.27까지
 ✔️ 다음 올영세일은 3월 (1년에 네 번)
 
 📌 남은 날짜 확인할 때 다시 보려면 저장해두세요.
 
-출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리), CJ뉴스룸
+* 브랜드에서 받은 것 없이 올리브영·브랜드 발표 보도로 정리했어요.
+출처: CJ올리브영 발표(뉴스1·파이낸셜뉴스·디지털데일리), CJ뉴스룸, 각 브랜드 발표
 
 #올영세일 #올리브영 #올리브영어워즈 #뷰티세일 #연말세일`,
-      checks: ['2번 카드 D-2와 5번 카드 D-day는 12월 3일 기준이에요. 올리는 날 다시 뽑아야 해요.', '"12월 말"(수상 상품 연계 행사)은 정확한 마감일이 발표되지 않아 12월 31일로 계산했어요.', '"1년에 네 번(3·6·9·12월)"은 CJ뉴스룸·보도 기준이에요. 2027년 3월 정확한 날짜는 아직 발표 전이에요.', '팝업 운영 기간은 매장마다 달라요. 카드엔 발표된 성수 일정만 적었어요.'],
-      sources: [['파이낸셜뉴스(뉴스1) · 1.9억 건 구매 데이터로 2026 어워즈 158개 선정 (2026.11.29)', 'https://www.fnnews.com/news/202611290601095375'], ['디지털데일리 · 올리브영, 구매 데이터 1억9000만건 분석 (2026.11.28)', 'https://www.ddaily.co.kr/page/view/2026112813140053675'], ['CJ올리브영 뉴스룸 · 2026 올리브영 어워즈 공개, 12월 올영세일', 'https://corp.oliveyoung.com/ko/newsroom/press/386'], ['CJ뉴스룸 · 올해 첫 올영세일 (연 4회 정기 세일)', 'https://cjnews.cj.net/?p=74161']],
+      checks: ['2번 카드 D-2와 5번 카드 D-day는 12월 3일 기준이에요. 올리는 날 다시 뽑아야 해요.', '"12월 말"(수상 상품 연계 행사)은 정확한 마감일이 발표되지 않아 12월 31일로 계산했어요.', '"1년에 네 번(3·6·9·12월)"은 CJ뉴스룸·보도 기준이에요. 2027년 3월 정확한 날짜는 아직 발표 전이에요.', '팝업 운영 기간은 매장마다 달라요. 카드엔 발표된 성수 일정만 적었어요.', '4번 카드 수상 순위(1위·연속 수상)는 각 브랜드 보도자료 기준이에요. 올리브영 공식 수상 목록 페이지는 이 환경에서 열리지 않아 직접 대조하지 못했어요.', '4번 카드 제품 사진은 브랜드 제공 홍보 이미지예요. 협찬이 아니라고 캡션에 적었어요.', '정샘물 쿠션(쿠션 1위)·스킨푸드 당근패드(패드 6년 연속)도 수상했지만 제품 사진을 받을 수 없어 넣지 않았어요.'],
+      sources: [['파이낸셜뉴스(뉴스1) · 1.9억 건 구매 데이터로 2026 어워즈 158개 선정 (2026.11.29)', 'https://www.fnnews.com/news/202611290601095375'], ['디지털데일리 · 올리브영, 구매 데이터 1억9000만건 분석 (2026.11.28)', 'https://www.ddaily.co.kr/page/view/2026112813140053675'], ['CJ올리브영 뉴스룸 · 2026 올리브영 어워즈 공개, 12월 올영세일', 'https://corp.oliveyoung.com/ko/newsroom/press/386'], ['CJ뉴스룸 · 올해 첫 올영세일 (연 4회 정기 세일)', 'https://cjnews.cj.net/?p=74161'], ['서울신문 · 비플레인 클렌징 부문 1위', 'https://www.seoul.co.kr/news/economy/2026/11/27/20261127500281'], ['인사이트 · 어노브 헤어케어 3관왕', 'https://www.insight.co.kr/news/583851'], ['스포츠경향 · 토리든 4개 부문 석권', 'https://sports.khan.co.kr/article/202611302209003/'], ['파이낸셜뉴스 · 동국제약 트렌드·글로벌 부문 선정', 'https://www.fnnews.com/news/202612010832424054'], ['파이낸스투데이 · 플라이밀 2개 부문 수상', 'https://www.fntoday.co.kr/news/articleView.html?idxno=400303'], ['싱글리스트 · 오니스트 트리플콜라겐 오렌지 수상', 'https://www.slist.kr/news/articleView.html?idxno=785498']],
     },
 
     /* ============ 젠틀몬스터 AI 안경 ============ */
