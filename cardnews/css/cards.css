@@ -26,6 +26,7 @@
 [data-t=glass]{--ink:#14161A;--paper:#F1F1EE;--accent:#B9F5FF;--on:#F1F1EE;--md:#9A9EA5;--mp:#5A5F66}
 [data-t=tesla]{--ink:#0F1012;--paper:#F1F0EB;--accent:#D7F64A;--on:#F1F0EB;--md:#9C9DA0;--mp:#5A5B5F}
 [data-t=dunesday]{--ink:#0B0C0A;--paper:#F2EEE6;--accent:#F0B43C;--on:#F2EEE6;--md:#A3A096;--mp:#5C5A52}
+.cover[data-t=dunesday] .cv-h .d{color:var(--accent)}
 
 .card{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:60px 72px 54px;font-family:"Pretendard",system-ui,sans-serif;font-size:34px;line-height:1.45;font-weight:500;word-break:keep-all;-webkit-font-smoothing:antialiased;text-align:left;box-sizing:border-box;--bg:var(--ink);--fg:var(--on);--mut:var(--md);--hb:var(--accent);--hc:var(--ink);--line:color-mix(in srgb,var(--fg) 22%,transparent);--soft:color-mix(in srgb,var(--fg) 8%,transparent);background:var(--bg);color:var(--fg)}
 .card *,.card *::before,.card *::after{box-sizing:border-box;margin:0;padding:0}

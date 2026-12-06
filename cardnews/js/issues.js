@@ -1396,14 +1396,14 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     {
       id: 'dunesday', label: '둠 vs 듄', tag: 'BOX OFFICE',
       pal: { ink: '#0B0C0A', paper: '#F2EEE6', accent: '#F0B43C', on: '#F2EEE6' },
-      title: '둠 vs 듄, 같은 날 붙는다',
+      title: '12월 16일, 둠 vs 듄 같은 날 붙는다',
       blurb: '어벤져스: 둠스데이와 듄: 파트3가 12월 16일 한국에서 같은 날 전 세계 최초 개봉. 표지만 먼저 제작.',
       cards: [
-        { t: 'cover', chip: '어벤져스: 둠스데이 vs 듄: 파트3', h: '둠 vs 듄,<br><span class="hl">같은 날</span> 붙는다', sub: '12월 16일, 한국에서 전 세계 최초 개봉' },
+        { t: 'cover', chip: '어벤져스: 둠스데이 vs 듄: 파트3', h: '<span class="d">12월 16일</span><br><span class="hl">같은 날</span> 붙는다', sub: '둠 vs 듄, 한국에서 전 세계 최초 개봉' },
       ],
       caption: '',
-      checks: ['표지는 닥터 둠(디즈니코리아 공식 포스터)과 폴(워너브러더스코리아 공식 예고편 화면)을 반반 합성한 이미지예요. 저작권은 각 배급사에 있어요.', '폴 얼굴은 예고편 화면(1200px)을 약 2.4배 키운 거라 원본보다 부드러워요. 더 큰 공식 스틸이 나오면 바꾸는 게 좋아요.', '한국 12월 16일 동시 개봉·전 세계 최초 개봉은 배급사 발표(톱스타뉴스·머니투데이 보도) 기준이에요. 북미는 12월 18일이에요.'],
-      sources: [['톱스타뉴스 · 듄3·어벤져스 둠스데이 같은 날 개봉 (디즈니코리아 포스터 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16266823'], ['톱스타뉴스 · 듄: 파트3 2차 예고편 (워너브러더스코리아 예고편 화면 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16129458'], ['머니투데이 · 어벤져스: 둠스데이 vs 듄: 파트3, 12월 16일 정면대결', 'https://www.mt.co.kr/entertainment/2026/10/29/2026102911187287538'], ['톱스타뉴스 · 12월 16일 국내 동시 개봉', 'https://www.topstarnews.net/news/articleView.html?idxno=16263088']],
+      checks: ['표지는 닥터 둠(디즈니코리아 공식 포스터)과 폴(보내주신 「듄: 파트3」 정면 스틸)을 얼굴 중심선에서 반반 합성한 이미지예요. 저작권은 각 배급사에 있어요.', '폴 정면 스틸의 원래 출처(배급사 보도자료·기사 링크)를 알려주시면 크레딧에 정확히 적을게요. 지금은 「듄: 파트3」 스틸로만 표기했어요.', '폴 스틸이 487px라 약 2.2배 키웠어요. 더 큰 원본이 있으면 바꾸는 게 좋아요.', '한국 12월 16일 동시 개봉·전 세계 최초 개봉은 배급사 발표(톱스타뉴스·머니투데이 보도) 기준이에요. 북미는 12월 18일이에요.'],
+      sources: [['톱스타뉴스 · 듄3·어벤져스 둠스데이 같은 날 개봉 (디즈니코리아 포스터 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16266823'], ['머니투데이 · 어벤져스: 둠스데이 vs 듄: 파트3, 12월 16일 정면대결', 'https://www.mt.co.kr/entertainment/2026/10/29/2026102911187287538'], ['톱스타뉴스 · 12월 16일 국내 동시 개봉', 'https://www.topstarnews.net/news/articleView.html?idxno=16263088']],
     },
   ];
 
@@ -1429,7 +1429,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     luck: { src: 'photos/luck/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 560, t: '×29', s: '29CM 액막이 상품 판매량' }, { x: 730, y: 250, t: '46 : 1', s: '이디야 키링 사전 경쟁률' }], credit: '이디야커피 제공 (인사이트), 크롭', page: 'https://www.insight.co.kr/news/534258', what: '이디야커피 붕어빵 액막이 키링' },
     retro: { src: 'photos/retro/cover.jpg', pos: '50% 0%', credit: 'Brett Jordan / Wikimedia Commons, CC BY 2.0, 배경 확장·텍스트 추가', page: C + 'IPhone_6s_Plus_unboxing.jpg', what: '아이폰 6S 플러스' },
     tesla: { src: 'photos/tesla/cover.jpg', pos: '50% 0%', credit: '테슬라 공식 영상 화면 (한국경제 게재)', page: 'https://www.hankyung.com/article/202611307878i', what: '테슬라 리얼리티 뷰 화면' },
-    dunesday: { src: 'photos/dunesday/cover.jpg', pos: '50% 0%', credit: '디즈니코리아 「어벤져스: 둠스데이」 포스터 · 워너브러더스코리아 「듄: 파트3」 예고편 (톱스타뉴스 게재), 반반 합성', page: 'https://www.topstarnews.net/news/articleView.html?idxno=16266823', what: '닥터 둠과 폴 아트레이데스 반반 합성' },
+    dunesday: { src: 'photos/dunesday/cover.jpg', pos: '50% 0%', credit: '「듄: 파트3」 스틸 (레전더리·워너브러더스) · 「어벤져스: 둠스데이」 포스터 (디즈니코리아, 톱스타뉴스 게재), 반반 합성', page: 'https://www.topstarnews.net/news/articleView.html?idxno=16266823', what: '닥터 둠과 폴 아트레이데스 반반 합성' },
     boong: { src: 'photos/boong/cover.jpg', pos: '34% 50%', credit: 'Chae Ji-young / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가', page: C + '%EC%8B%9C%EC%9E%A5_2.jpg', what: '시장 붕어빵' },
   };
   issues.forEach((x) => {

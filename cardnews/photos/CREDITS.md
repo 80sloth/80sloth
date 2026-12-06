@@ -26,7 +26,7 @@
 | 테슬라 리얼리티 뷰 | 리얼리티 뷰가 켜진 테슬라 화면 (표지) | 테슬라 공식 영상 화면 · [한국경제 게재](https://www.hankyung.com/article/202611307878i) | 브랜드 영상 화면 (확대·크롭) |
 | 테슬라 3번 카드 (위) | GTA 6 바이스시티 공식 스크린샷 (Vice City 22) | Rockstar Games · [rockstargames.com/VI](https://www.rockstargames.com/VI) | 게임 공식 스크린샷 (크롭) |
 | 테슬라 3번 카드 (아래) | 리얼리티 뷰 화면 부분 확대 | 테슬라 공식 영상 화면 · [한국경제 게재](https://www.hankyung.com/article/202611307878i) | 브랜드 영상 화면 (크롭·확대) |
-| 둠 vs 듄 (표지 왼쪽) | 폴 아트레이데스(티모시 샬라메) 얼굴 | 워너브러더스코리아 「듄: 파트3」 2차 예고편 화면 · [톱스타뉴스 게재](https://www.topstarnews.net/news/articleView.html?idxno=16129458) | 영화 예고편 화면 (회전·확대·색보정·반반 합성) |
+| 둠 vs 듄 (표지 왼쪽) | 폴 아트레이데스(티모시 샬라메) 정면 얼굴 | 「듄: 파트3」 스틸 (레전더리·워너브러더스) · 사용자 제공, 원 출처 확인 필요 | 영화 스틸 (확대·색보정·반반 합성) |
 | 둠 vs 듄 (표지 오른쪽) | 닥터 둠 마스크 | 월트디즈니컴퍼니코리아 「어벤져스: 둠스데이」 공식 포스터 · [톱스타뉴스 게재](https://www.topstarnews.net/news/articleView.html?idxno=16266823) | 영화 공식 포스터 (크롭·확대·색보정·반반 합성) |
 | 근본이즘 5번 카드 | 와플과 커피 (비교 예시) | Joseph Gonzalez (Unsplash) / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fruit_waffles_and_coffee_(Unsplash).jpg) | CC0 (필터 연출) |
 
