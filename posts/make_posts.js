@@ -27,7 +27,7 @@ const HYROX_ALT = ['하이록스 카드뉴스 표지. 러닝 다음 유행, 하�
 const posts = [
   { slug: '01_hyrox', alt: HYROX_ALT, title: '러닝 다음 유행, 하이록스가 뭐길래', dir: 'hyrox-cardnews/out', files: Array.from({ length: 10 }, (_, i) => `hyrox_${String(i + 1).padStart(2, '0')}.png`), caption: hyroxCaption,
     checks: ['참가자 수는 출처마다 달라요(지난 시즌 130만~150만 명). 카드에 "주최 측 발표 기준"으로 적어뒀어요.', '일반인 완주 시간은 추정치예요.', '표지는 하이록스 인천 2026 결승선 보도 사진에서 민호·김동현만 잘라낸 거예요. 제공처 표기가 없어 권리자는 확인되지 않았어요.'] },
-  ...['hiking', 'market', 'aisong', 'waffle', 'cake', 'boong', 'tax', 'gta', 'luck', 'retro', 'leave', 'wage', 'travel', 'habit', 'recap', 'wrap', 'lego', 'olive', 'glass', 'tesla'].map((id, k) => {
+  ...['hiking', 'market', 'aisong', 'waffle', 'cake', 'boong', 'tax', 'gta', 'luck', 'retro', 'leave', 'wage', 'travel', 'habit', 'recap', 'wrap', 'lego', 'olive', 'glass', 'tesla', 'dunesday'].map((id, k) => {
     const x = issues.find((i) => i.id === id);
     const dir = `cardnews/out/${id}`;
     return { slug: `${String(k + 2).padStart(2, '0')}_${id}`, title: x.title, dir, files: fs.readdirSync(path.join(ROOT, dir)).filter((f) => /^\d+\.png$/.test(f)).sort(), caption: x.caption, checks: x.checks, alt: altOf(x) };

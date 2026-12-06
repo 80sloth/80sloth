@@ -31,7 +31,7 @@
       const labels = ((ph && ph.labels) || c.labels || []).map((l) => `<span class="dchip" style="left:${l.x}px;top:${l.y}px">${l.t}${l.s ? `<small>${l.s}</small>` : ''}</span>`).join('');
       return `<section class="card cover${(c.lt && !ph) || (ph && ph.cutout) ? ' lt' : ''}${ph ? ' photo' : ''}${ph && ph.cutout ? ' cutout' : ''}" data-t="${iss.id}"><div class="scene">${scene}</div><div class="scrim"></div>${labels}${ph && ph.overlay ? ph.overlay : ''}
         <div class="inner">${top}<div class="cv-body"><span class="cv-chip">${c.chip}</span><h2 class="cv-h">${c.h}</h2><p class="cv-sub">${c.sub}</p></div>
-        <footer class="foot"><span class="src">${ph ? 'PHOTO · ' + ph.credit : 'ILLUSTRATION · TREND BRIEF'}</span>${right}</footer></div></section>`;
+        <footer class="foot"><span class="src">${ph ? (ph.nocredit ? '' : 'PHOTO · ' + ph.credit) : 'ILLUSTRATION · TREND BRIEF'}</span>${right}</footer></div></section>`;
     }
     return `<section class="card ${c.t}" data-t="${iss.id}">${top}<div class="main">${c.html}</div><footer class="foot"><span class="src">${c.src || ''}</span>${right}</footer></section>`;
   }

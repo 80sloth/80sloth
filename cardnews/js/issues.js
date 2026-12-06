@@ -1392,18 +1392,66 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       checks: ['표지와 3번 카드 아래 사진은 테슬라 공식 영상 화면으로 보이는 이미지예요(한국경제 기사 게재). 저작권은 테슬라에 있어요. 직접 쓰신 원본 영상 캡처가 있으면 그걸로 바꾸면 3번 카드 화질이 더 좋아져요(지금은 기사 사진을 2배 가까이 확대).', '3번 카드 위 사진은 Rockstar Games 공식 GTA 6 스크린샷(Vice City 22)이에요. 저작권은 Rockstar Games에 있어요.', '4번 카드 "중국산 HW4"는 최근 출고분 기준이에요. 예전 상하이산은 HW3예요. HW와 상관없이 중국산은 FSD가 막혀 있어요(MBC·보도).', '모델 크기(운전 AI 약 30억·그림 AI 약 10억 파라미터)와 초당 36프레임은 머스크 설명을 정리한 보도(Teslarati, 한국경제) 기준이에요. 테슬라 공식 문서는 없어요.', 'FSD 없이 리얼리티 뷰만 쓸 수 있는지는 발표가 없어요. 카드엔 "FSD v15에 들어 있다"로만 적었어요.', '12월 와이드 릴리스는 머스크 발언이고 날짜는 미정이에요.', "5번 카드 '곧'(화면 속 빈자리 누르면 이동)은 머스크 예고뿐이고 12.3 기준 배포 확인이 안 됐어요. '12월 초' 보완 서류는 15일 기한을 11.20부터 센 추정이에요.", "'2023년 이후 일부 모델 Y'는 한국경제 보도 기준이에요(HW4 탑재 시점).", "공단 보완 의견 전달일은 대부분 11월 20일, 일부 22일로 보도됐어요. 20일로 적었어요.", '국내 미국산 HW4 모델 3·Y가 있는지는 확인하지 못해 표에서 뺐어요.'],
       sources: [['Rockstar Games · GTA VI 공식 사이트 (3번 카드 스크린샷)', 'https://www.rockstargames.com/VI'], ['한국경제 · 3년 전 나온 차인데 최신 AI가 쌩쌩…테슬라의 비결은? (2026.11.30, 표지 사진 게재)', 'https://www.hankyung.com/article/202611307878i'], ['파이낸스투데이 · 테슬라, AI 기반 자율주행 신기술 공개 (2026.11.24)', 'https://www.fntoday.co.kr/news/articleView.html?idxno=399886'], ['Electrek · Tesla launches FSD v15 (2026.11.21)', 'https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/'], ['Teslarati · FSD v15 first-hand look at Reality View', 'https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/'], ['Teslarati · Reality View 지연 문제와 머스크 답변', 'https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/'], ['Tesla North · Reality View tap-to-go (2026.11.27)', 'https://teslanorth.com/2026/11/27/tesla-fsd-v15-reality-view-tap-to-go/'], ['Tesla Oracle · v15 wide release with Holiday Update', 'https://www.teslaoracle.com/2026/11/21/tesla-fsd-v15-to-go-wide-release-with-the-2026-holiday-update-and-mind-bending-reality-renders-in-december-says-musk/'], ['Not a Tesla App · FSD v15 rolls out to Model Ys', 'https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras'], ['MBC · 리얼리티뷰 후기, 한국 여전히 그림의 떡', 'https://imnews.imbc.com/news/2026/world/article/6867864_36925.html'], ['김한용의모카 · 리얼리티 뷰 원리', 'https://www.mocar.kr/news/articleView.html?idxno=1697'], ['ZDNet Korea · 테슬라 FSD 특례 심사 제동 (2026.11.21)', 'https://zdnet.co.kr/view/?no=20261121002210'], ['EBN · 국토부, 테슬라 FSD 서류 보완 요구', 'https://www.ebn.co.kr/news/articleView.html?idxno=1732530'], ['블로터 · 테슬라코리아, FSD 특례 서류 15일 내 보완 수용', 'https://www.bloter.net/news/articleView.html?idxno=679283'], ['네이트(뉴스) · 국내 모델3·Y에 FSD v14 Lite 배포 (2026.7.10)', 'https://news.nate.com/view/20260710n11709'], ['토픽트리 · 중국산 테슬라 FSD 이용 불가 이유', 'https://topictree.co.kr/automobiles/news/tesla-china-made-model-3-y-korea-fsd-unavailable/']],
     },
-    /* ============ 어벤져스: 둠스데이 vs 듄: 파트3 (12.16 동시 개봉) — 표지만 ============ */
+    /* ============ 듄: 파트3 vs 어벤져스: 둠스데이 (12.16 한국 동시 개봉) ============ */
     {
-      id: 'dunesday', label: '둠 vs 듄', tag: 'BOX OFFICE',
+      id: 'dunesday', label: '듄 vs 둠', tag: 'BOX OFFICE',
       pal: { ink: '#0B0C0A', paper: '#F2EEE6', accent: '#F0B43C', on: '#F2EEE6' },
-      title: '12월 16일, 둠 vs 듄 같은 날 붙는다',
-      blurb: '어벤져스: 둠스데이와 듄: 파트3가 12월 16일 한국에서 같은 날 전 세계 최초 개봉. 표지만 먼저 제작.',
+      title: '12월 16일, 듄 vs 둠 같은 날 붙는다',
+      blurb: '듄: 파트3와 어벤져스: 둠스데이가 12월 16일 한국에서 같은 날 전 세계 최초 개봉. 두 영화 차이, 어벤져스가 IMAX에서 못 보는 이유와 상영관 고르는 법, 예매 현황과 예습 리스트. 4장.',
       cards: [
-        { t: 'cover', chip: '어벤져스: 둠스데이 vs 듄: 파트3', h: '<span class="d">12월 16일</span><br><span class="hl">같은 날</span> 붙는다', sub: '둠 vs 듄, 한국에서 전 세계 최초 개봉' },
+        { t: 'cover', chip: '듄: 파트3 vs 어벤져스: 둠스데이', h: '<span class="d">12월 16일</span><br><span class="hl">같은 날</span> 붙는다', sub: '듄 vs 둠, 한국에서 전 세계 최초 개봉' },
+        { t: 'dark', src: 'SOURCE · 워너브러더스코리아·월트디즈니컴퍼니코리아 발표 (톱스타뉴스 2026.11.3·11.25·12.4 보도)', html: `${K('WHAT', '뭐가 다를까')}${H('같은 날 개봉,<br><span class="hl">완전히 다른</span> 두 영화')}
+          <div class="dd2">
+            <div class="du"><span class="tg">듄: 파트3</span><b class="one">3부작<br>마지막 편</b><dl>
+              <dt>이야기</dt><dd>파트2 19년 뒤, 황제가 된 폴과 그에게 맞서는 챠니</dd>
+              <dt>얼굴</dt><dd>티모시 샬라메·젠데이아<br>+ 로버트 패틴슨 합류</dd>
+              <dt>볼 포인트</dt><dd>연인이자 전우였던 폴과 챠니의 대립</dd></dl></div>
+            <div class="av"><span class="tg">어벤져스: 둠스데이</span><b class="one">엔드게임 후<br>7년 만</b><dl>
+              <dt>이야기</dt><dd>여러 세계의 히어로가 닥터 둠에 맞서는 전쟁</dd>
+              <dt>얼굴</dt><dd>아이언맨 배우 로버트 다우니 주니어가 악역 닥터 둠으로</dd>
+              <dt>볼 포인트</dt><dd>크리스 에반스·헴스워스에 엑스맨 원년 배우까지 한 화면에</dd></dl></div>
+          </div>
+          <p class="note push">두 주연 로버트 다우니 주니어와 티모시 샬라메가 이 동시 개봉을 직접 'Dunesday(듄스데이)'라고 불렀어요.</p>` },
+        { t: 'paper', src: 'SOURCE · 톱스타뉴스 (2026.11.24·12.1·12.3), 할리우드 리포터 · 상영 포맷은 배급사 발표 기준', html: `${K('IMAX', '어디서 볼까')}${H('어벤져스는<br><span class="hl">IMAX</span>에서 못 본다')}
+          <div class="ddx">
+            <div class="on"><span class="tg">듄: 파트3</span><b class="v">IMAX 상영</b><p>IMAX · 4DX · 돌비 시네마</p></div>
+            <div class="no"><span class="tg">어벤져스: 둠스데이</span><b class="v">IMAX 없음</b><p>4DX · ScreenX · 돌비 시네마 · <span class="nw">인피니티 비전</span></p></div>
+          </div>
+          <div class="qt sm"><span>왜 못 잡았어?</span><b>듄이 IMAX관을 먼저 잡았어요</b><p>듄이 12월 개봉을 먼저 정했고, 어벤져스는 5월에서 12월로 미루다 자리를 못 구했어요. 북미에서도 듄이 IMAX를 3주 독점해요.</p></div>
+          <div class="ddpick">
+            <div><b>사막의 스케일</b><span>듄 → IMAX<small>FILMED FOR IMAX</small></span></div>
+            <div><b>떼로 싸우는 장면</b><span>어벤져스 → ScreenX<small>양옆 벽까지 화면</small></span></div>
+            <div><b>몸으로 체감</b><span>어벤져스 → 4DX<small>움직이는 의자</small></span></div>
+          </div>` },
+        { t: 'accent', src: 'SOURCE · KOBIS 예매 (이코노믹리뷰 2026.12.6 0시 기준), 톱스타뉴스 (2026.11.26·12.4)', html: `${K('CHECK', '보기 전에')}${H('예매 전<br><span class="hl">이것만</span> 챙기세요')}
+          <div class="ddbar"><span class="t">예매 관객 · 12.6 0시 KOBIS</span>
+            <div class="r av"><b>어벤져스</b><div class="tr"><i style="width:55.8%"></i></div><em>55.8%</em></div>
+            <div class="r du"><b>듄</b><div class="tr"><i style="width:23.6%"></i></div><em>23.6%</em></div>
+            <p>46.1만 명 vs 19.5만 명 · 예매 관객 <b>10명 중 8명</b>이 둘 중 하나</p></div>
+          <div class="ddprep"><span class="h">예습하면 좋은 작품</span>
+            <div><span class="tg">듄</span><p>「듄」·「듄: 파트2」<small>파트2 특별판 CGV IMAX 12.15까지 · 파트3 미리보기 포함</small></p></div>
+            <div><span class="tg">어벤져스</span><p>「어벤져스: 엔드게임」·「판타스틱4: 새로운 출발」·「썬더볼츠*」·「로키」 시즌2</p></div>
+          </div>
+          <div class="save push">${ICON.mark}<div><b>예매하기 전에 저장</b><span>같이 볼 친구에게 보내주세요</span></div></div>` },
       ],
-      caption: '',
-      checks: ['표지는 닥터 둠(디즈니코리아 공식 포스터)과 폴(보내주신 「듄: 파트3」 정면 스틸)을 얼굴 중심선에서 반반 합성한 이미지예요. 저작권은 각 배급사에 있어요.', '폴 정면 스틸의 원래 출처(배급사 보도자료·기사 링크)를 알려주시면 크레딧에 정확히 적을게요. 지금은 「듄: 파트3」 스틸로만 표기했어요.', '폴 스틸이 487px라 약 2.2배 키웠어요. 더 큰 원본이 있으면 바꾸는 게 좋아요.', '한국 12월 16일 동시 개봉·전 세계 최초 개봉은 배급사 발표(톱스타뉴스·머니투데이 보도) 기준이에요. 북미는 12월 18일이에요.'],
-      sources: [['톱스타뉴스 · 듄3·어벤져스 둠스데이 같은 날 개봉 (디즈니코리아 포스터 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16266823'], ['머니투데이 · 어벤져스: 둠스데이 vs 듄: 파트3, 12월 16일 정면대결', 'https://www.mt.co.kr/entertainment/2026/10/29/2026102911187287538'], ['톱스타뉴스 · 12월 16일 국내 동시 개봉', 'https://www.topstarnews.net/news/articleView.html?idxno=16263088']],
+      caption: `12월 16일, 듄 vs 둠 같은 날 붙는다 🎬
+
+듄: 파트3와 어벤져스: 둠스데이가 한국에서 같은 날, 전 세계 최초로 개봉해요. 북미(18일)보다 이틀 빨라요.
+
+✔ 듄: 파트3: 3부작 마지막 편, 황제가 된 폴과 그에게 맞서는 챠니
+✔ 어벤져스: 둠스데이: 엔드게임 후 7년 만, 로버트 다우니 주니어가 닥터 둠으로
+✔ IMAX는 듄만 상영해요. 어벤져스는 4DX·ScreenX·돌비 시네마·인피니티 비전(디즈니 인증관, 롯데시네마 광음시네마)으로
+✔ 예매 관객 10명 중 8명이 둘 중 하나 (12.6 0시 KOBIS)
+
+뭘 먼저 볼지 정했다면 예매 전에 저장해두세요.
+
+* 예매 수치는 12월 6일 0시 기준이라 계속 바뀌어요.
+📸 표지: 「듄: 파트3」 스틸(레전더리·워너브러더스), 「어벤져스: 둠스데이」 포스터(디즈니코리아) 반반 합성
+출처: 톱스타뉴스, KOBIS(이코노믹리뷰), 할리우드 리포터
+
+#듄파트3 #어벤져스둠스데이 #듄스데이 #IMAX #12월개봉영화`,
+      checks: ['표지는 닥터 둠(디즈니코리아 공식 포스터)과 폴(보내주신 「듄: 파트3」 정면 스틸)을 얼굴 중심선에서 반반 합성한 이미지예요. 저작권은 각 배급사에 있어요. 요청대로 카드 하단 사진 출처는 빼고 캡션에만 적었어요.', '폴 정면 스틸의 원래 출처(배급사 보도자료·기사 링크)를 알려주시면 캡션 크레딧을 정확히 고칠게요.', '예매 수치는 이코노믹리뷰가 전한 12.6 0시 KOBIS 기준이에요(둠스데이 46만1336명·55.8%, 듄 19만4803명·23.6%). 올리기 직전에 KOBIS에서 다시 확인하세요.', "듄 IMAX 3주 독점은 북미 기준(할리우드 리포터 등)이에요. 국내는 '어벤져스가 IMAX 상영을 하지 않는다'까지만 확인됐어요.", '듄: 파트3 상영 시간은 국내 보도(150분)와 IMAX 미국 사이트(2시간 20분)가 달라서 카드에 넣지 않았어요. 어벤져스 상영 시간·등급도 아직 확인이 안 돼요.', '예습 리스트(어벤져스)는 톱스타뉴스 정리(12.4) 기준이에요.'],
+      sources: [['톱스타뉴스 · 듄3·어벤져스 둠스데이 같은 날 개봉 (2026.11.3, 디즈니코리아 포스터 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16266823'], ['톱스타뉴스 · 듄: 파트3 예매 오픈 1위 (2026.11.25)', 'https://www.topstarnews.net/news/articleView.html?idxno=16285235'], ['톱스타뉴스 · 듄3 내한 불발, 아이맥스 선점 (2026.12.1)', 'https://www.topstarnews.net/news/articleView.html?idxno=16290635'], ['톱스타뉴스 · 어벤져스 둠스데이 예매율 2위 출발, 특별관 전략 (2026.12.3)', 'https://www.topstarnews.net/news/articleView.html?idxno=16292609'], ['톱스타뉴스 · 어벤져스 둠스데이 예매 24만, 객단가는 듄 (2026.12.4)', 'https://topstarnews.net/news/articleView.html?idxno=16292866'], ['톱스타뉴스 · 둠스데이 예매 30만, 보기 전 알아둘 작품 (2026.12.4)', 'https://www.topstarnews.net/news/articleView.html?idxno=16293139'], ['톱스타뉴스 · 듄: 파트2 특별판 IMAX 재개봉 (2026.11.26)', 'https://www.topstarnews.net/news/articleView.html?idxno=16287362'], ['톱스타뉴스 · 듄: 파트3 예매 오픈, 상영 포맷 (2026.11.24)', 'https://www.topstarnews.net/news/articleView.html?idxno=16284972'], ['이코노믹리뷰 · 둠스데이 예매 46만명·점유율 55.8% (2026.12.6)', 'https://www.econovill.com/news/articleView.html?idxno=759728'], ['The Hollywood Reporter · Avengers: Doomsday tracking vs Dune: Part Three', 'https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-tracking-dune-part-three-1236763223/'], ['머니투데이 · 12월 16일 한국 극장가 정면대결', 'https://www.mt.co.kr/entertainment/2026/10/29/2026102911187287538']],
     },
   ];
 
@@ -1429,7 +1477,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     luck: { src: 'photos/luck/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 560, t: '×29', s: '29CM 액막이 상품 판매량' }, { x: 730, y: 250, t: '46 : 1', s: '이디야 키링 사전 경쟁률' }], credit: '이디야커피 제공 (인사이트), 크롭', page: 'https://www.insight.co.kr/news/534258', what: '이디야커피 붕어빵 액막이 키링' },
     retro: { src: 'photos/retro/cover.jpg', pos: '50% 0%', credit: 'Brett Jordan / Wikimedia Commons, CC BY 2.0, 배경 확장·텍스트 추가', page: C + 'IPhone_6s_Plus_unboxing.jpg', what: '아이폰 6S 플러스' },
     tesla: { src: 'photos/tesla/cover.jpg', pos: '50% 0%', credit: '테슬라 공식 영상 화면 (한국경제 게재)', page: 'https://www.hankyung.com/article/202611307878i', what: '테슬라 리얼리티 뷰 화면' },
-    dunesday: { src: 'photos/dunesday/cover.jpg', pos: '50% 0%', credit: '「듄: 파트3」 스틸 (레전더리·워너브러더스) · 「어벤져스: 둠스데이」 포스터 (디즈니코리아, 톱스타뉴스 게재), 반반 합성', page: 'https://www.topstarnews.net/news/articleView.html?idxno=16266823', what: '닥터 둠과 폴 아트레이데스 반반 합성' },
+    dunesday: { src: 'photos/dunesday/cover.jpg', pos: '50% 0%', nocredit: true, credit: '「듄: 파트3」 스틸 (레전더리·워너브러더스) · 「어벤져스: 둠스데이」 포스터 (디즈니코리아, 톱스타뉴스 게재), 반반 합성', page: 'https://www.topstarnews.net/news/articleView.html?idxno=16266823', what: '닥터 둠과 폴 아트레이데스 반반 합성' },
     boong: { src: 'photos/boong/cover.jpg', pos: '34% 50%', credit: 'Chae Ji-young / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가', page: C + '%EC%8B%9C%EC%9E%A5_2.jpg', what: '시장 붕어빵' },
   };
   issues.forEach((x) => {
