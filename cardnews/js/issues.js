@@ -1403,11 +1403,11 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
         { t: 'dark', src: 'SOURCE · 배급사 발표 (톱스타뉴스) · PHOTO · 워너브러더스코리아 예고편 · 디즈니코리아', html: `${K('WHAT', '뭐가 다를까')}${H('같은 날 개봉,<br><span class="hl">완전히 다른</span> 두 영화')}
           <div class="dd2">
             <div class="du"><img class="sc" src="photos/dunesday/scene_dune.jpg" alt="듄: 파트3 예고편 속 폴 아트레이데스"><span class="tg">듄: 파트3</span><b class="one">3부작 마지막 편</b><dl>
-              <dt>이야기</dt><dd>사막의 구원자였던 폴이 이젠 우주의 황제. 그 앞을 막아선 건 적이 아니라 챠니예요</dd>
-              <dt>볼 포인트</dt><dd>영웅 서사의 끝이 해피엔딩일까? 이번엔 폴이 '악역'일지도 몰라요</dd></dl></div>
+              <dt>이야기</dt><dd>사막의 구원자는 황제가 됐다.<br>그리고 연인의 칼끝이 그를 겨눈다.</dd>
+              <dt>볼 포인트</dt><dd>19년 뒤의 아라키스.<br>메시아의 끝은 구원일까, 몰락일까.</dd></dl></div>
             <div class="av"><img class="sc" src="photos/dunesday/scene_doom.jpg" alt="어벤져스: 둠스데이 속 닥터 둠"><span class="tg">어벤져스: 둠스데이</span><b class="one">엔드게임 후 7년 만</b><dl>
-              <dt>이야기</dt><dd>아이언맨 배우가 돌아왔다. 단, 가면을 쓴 악당 닥터 둠으로</dd>
-              <dt>볼 포인트</dt><dd>여러 우주의 히어로가 한 팀이 돼요. 둠과 토니 스타크의 관계는 극장에서 공개</dd></dl></div>
+              <dt>이야기</dt><dd>아이언맨이 떠난 지 7년.<br>그 얼굴이 가면을 쓰고 돌아왔다. 이번엔 적으로.</dd>
+              <dt>볼 포인트</dt><dd>흩어진 우주의 영웅들이 다시 모인다.<br>상대는 단 한 명, 닥터 둠.</dd></dl></div>
           </div>
           </div>` },
         { t: 'paper', src: 'SOURCE · 톱스타뉴스 (2026.11.24·12.1·12.3), 할리우드 리포터 · 상영 포맷은 배급사 발표 기준', html: `${K('IMAX', '어디서 볼까')}${H('어벤져스는<br><span class="hl">IMAX</span>에서 못 본다')}
