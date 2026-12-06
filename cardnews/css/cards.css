@@ -894,3 +894,4 @@
 .dd2 .one{font-size:38px;margin:14px 0 0}
 .dd2 dd{font-size:28px;line-height:1.42}
 .dd2 .sc{height:270px}
+.card[data-t=dunesday] .foot .src{visibility:hidden}
