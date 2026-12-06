@@ -1400,16 +1400,15 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       blurb: '듄: 파트3와 어벤져스: 둠스데이가 12월 16일 한국에서 같은 날 전 세계 최초 개봉. 두 영화 차이, 어벤져스가 IMAX에서 못 보는 이유와 상영관 고르는 법, 예매 현황과 예습 리스트. 4장.',
       cards: [
         { t: 'cover', chip: '듄: 파트3 vs 어벤져스: 둠스데이', h: '<span class="d">12월 16일</span><br><span class="hl">같은 날</span> 붙는다', sub: '듄 vs 둠, 한국에서 전 세계 최초 개봉' },
-        { t: 'dark', src: 'SOURCE · 워너브러더스코리아·월트디즈니컴퍼니코리아 발표 (톱스타뉴스) · PHOTO · 워너브러더스코리아·디즈니코리아', html: `${K('WHAT', '뭐가 다를까')}${H('같은 날 개봉,<br><span class="hl">완전히 다른</span> 두 영화')}
+        { t: 'dark', src: 'SOURCE · 배급사 발표 (톱스타뉴스) · PHOTO · 워너브러더스코리아 예고편 · 디즈니코리아', html: `${K('WHAT', '뭐가 다를까')}${H('같은 날 개봉,<br><span class="hl">완전히 다른</span> 두 영화')}
           <div class="dd2">
-            <div class="du"><img class="sc" src="photos/dunesday/scene_dune.jpg" alt="듄: 파트3 예고편 속 폴과 챠니"><span class="tg">듄: 파트3</span><b class="one">3부작 마지막 편</b><dl>
-              <dt>이야기</dt><dd>파트2 19년 뒤, 황제가 된 폴과 그에게 맞서는 챠니</dd>
-              <dt>배우</dt><dd>티모시 샬라메·젠데이아<br>+ 로버트 패틴슨 합류</dd>
-              <dt>볼 포인트</dt><dd>연인이자 전우였던 폴과 챠니의 대립</dd></dl></div>
+            <div class="du"><img class="sc" src="photos/dunesday/scene_dune.jpg" alt="듄: 파트3 예고편 속 폴 아트레이데스"><span class="tg">듄: 파트3</span><b class="one">3부작 마지막 편</b><dl>
+              <dt>이야기</dt><dd>사막의 구원자였던 폴이 이젠 우주의 황제. 그 앞을 막아선 건 적이 아니라 챠니예요</dd>
+              <dt>볼 포인트</dt><dd>영웅 서사의 끝이 해피엔딩일까? 이번엔 폴이 '악역'일지도 몰라요</dd></dl></div>
             <div class="av"><img class="sc" src="photos/dunesday/scene_doom.jpg" alt="어벤져스: 둠스데이 속 닥터 둠"><span class="tg">어벤져스: 둠스데이</span><b class="one">엔드게임 후 7년 만</b><dl>
-              <dt>이야기</dt><dd>여러 세계의 히어로가 닥터 둠에 맞서는 전쟁</dd>
-              <dt>배우</dt><dd>아이언맨 배우 로버트 다우니 주니어가 악역 닥터 둠으로</dd>
-              <dt>볼 포인트</dt><dd>크리스 에반스·헴스워스에 엑스맨 원년 배우까지 한 화면에</dd></dl></div>
+              <dt>이야기</dt><dd>아이언맨 배우가 돌아왔다. 단, 가면을 쓴 악당 닥터 둠으로</dd>
+              <dt>볼 포인트</dt><dd>여러 우주의 히어로가 한 팀이 돼요. 둠과 토니 스타크의 관계는 극장에서 공개</dd></dl></div>
+          </div>
           </div>` },
         { t: 'paper', src: 'SOURCE · 톱스타뉴스 (2026.11.24·12.1·12.3), 할리우드 리포터 · 상영 포맷은 배급사 발표 기준', html: `${K('IMAX', '어디서 볼까')}${H('어벤져스는<br><span class="hl">IMAX</span>에서 못 본다')}
           <div class="ddx">
