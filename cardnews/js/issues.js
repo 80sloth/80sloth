@@ -1392,6 +1392,19 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       checks: ['표지와 3번 카드 아래 사진은 테슬라 공식 영상 화면으로 보이는 이미지예요(한국경제 기사 게재). 저작권은 테슬라에 있어요. 직접 쓰신 원본 영상 캡처가 있으면 그걸로 바꾸면 3번 카드 화질이 더 좋아져요(지금은 기사 사진을 2배 가까이 확대).', '3번 카드 위 사진은 Rockstar Games 공식 GTA 6 스크린샷(Vice City 22)이에요. 저작권은 Rockstar Games에 있어요.', '4번 카드 "중국산 HW4"는 최근 출고분 기준이에요. 예전 상하이산은 HW3예요. HW와 상관없이 중국산은 FSD가 막혀 있어요(MBC·보도).', '모델 크기(운전 AI 약 30억·그림 AI 약 10억 파라미터)와 초당 36프레임은 머스크 설명을 정리한 보도(Teslarati, 한국경제) 기준이에요. 테슬라 공식 문서는 없어요.', 'FSD 없이 리얼리티 뷰만 쓸 수 있는지는 발표가 없어요. 카드엔 "FSD v15에 들어 있다"로만 적었어요.', '12월 와이드 릴리스는 머스크 발언이고 날짜는 미정이에요.', "5번 카드 '곧'(화면 속 빈자리 누르면 이동)은 머스크 예고뿐이고 12.3 기준 배포 확인이 안 됐어요. '12월 초' 보완 서류는 15일 기한을 11.20부터 센 추정이에요.", "'2023년 이후 일부 모델 Y'는 한국경제 보도 기준이에요(HW4 탑재 시점).", "공단 보완 의견 전달일은 대부분 11월 20일, 일부 22일로 보도됐어요. 20일로 적었어요.", '국내 미국산 HW4 모델 3·Y가 있는지는 확인하지 못해 표에서 뺐어요.'],
       sources: [['Rockstar Games · GTA VI 공식 사이트 (3번 카드 스크린샷)', 'https://www.rockstargames.com/VI'], ['한국경제 · 3년 전 나온 차인데 최신 AI가 쌩쌩…테슬라의 비결은? (2026.11.30, 표지 사진 게재)', 'https://www.hankyung.com/article/202611307878i'], ['파이낸스투데이 · 테슬라, AI 기반 자율주행 신기술 공개 (2026.11.24)', 'https://www.fntoday.co.kr/news/articleView.html?idxno=399886'], ['Electrek · Tesla launches FSD v15 (2026.11.21)', 'https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/'], ['Teslarati · FSD v15 first-hand look at Reality View', 'https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/'], ['Teslarati · Reality View 지연 문제와 머스크 답변', 'https://www.teslarati.com/tesla-fsd-v15s-reality-drive-one-complaint-musk-solution/'], ['Tesla North · Reality View tap-to-go (2026.11.27)', 'https://teslanorth.com/2026/11/27/tesla-fsd-v15-reality-view-tap-to-go/'], ['Tesla Oracle · v15 wide release with Holiday Update', 'https://www.teslaoracle.com/2026/11/21/tesla-fsd-v15-to-go-wide-release-with-the-2026-holiday-update-and-mind-bending-reality-renders-in-december-says-musk/'], ['Not a Tesla App · FSD v15 rolls out to Model Ys', 'https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras'], ['MBC · 리얼리티뷰 후기, 한국 여전히 그림의 떡', 'https://imnews.imbc.com/news/2026/world/article/6867864_36925.html'], ['김한용의모카 · 리얼리티 뷰 원리', 'https://www.mocar.kr/news/articleView.html?idxno=1697'], ['ZDNet Korea · 테슬라 FSD 특례 심사 제동 (2026.11.21)', 'https://zdnet.co.kr/view/?no=20261121002210'], ['EBN · 국토부, 테슬라 FSD 서류 보완 요구', 'https://www.ebn.co.kr/news/articleView.html?idxno=1732530'], ['블로터 · 테슬라코리아, FSD 특례 서류 15일 내 보완 수용', 'https://www.bloter.net/news/articleView.html?idxno=679283'], ['네이트(뉴스) · 국내 모델3·Y에 FSD v14 Lite 배포 (2026.7.10)', 'https://news.nate.com/view/20260710n11709'], ['토픽트리 · 중국산 테슬라 FSD 이용 불가 이유', 'https://topictree.co.kr/automobiles/news/tesla-china-made-model-3-y-korea-fsd-unavailable/']],
     },
+    /* ============ 어벤져스: 둠스데이 vs 듄: 파트3 (12.16 동시 개봉) — 표지만 ============ */
+    {
+      id: 'dunesday', label: '둠 vs 듄', tag: 'BOX OFFICE',
+      pal: { ink: '#0B0C0A', paper: '#F2EEE6', accent: '#F0B43C', on: '#F2EEE6' },
+      title: '둠 vs 듄, 같은 날 붙는다',
+      blurb: '어벤져스: 둠스데이와 듄: 파트3가 12월 16일 한국에서 같은 날 전 세계 최초 개봉. 표지만 먼저 제작.',
+      cards: [
+        { t: 'cover', chip: '어벤져스: 둠스데이 vs 듄: 파트3', h: '둠 vs 듄,<br><span class="hl">같은 날</span> 붙는다', sub: '12월 16일, 한국에서 전 세계 최초 개봉' },
+      ],
+      caption: '',
+      checks: ['표지는 닥터 둠(디즈니코리아 공식 포스터)과 폴(워너브러더스코리아 공식 예고편 화면)을 반반 합성한 이미지예요. 저작권은 각 배급사에 있어요.', '폴 얼굴은 예고편 화면(1200px)을 약 2.4배 키운 거라 원본보다 부드러워요. 더 큰 공식 스틸이 나오면 바꾸는 게 좋아요.', '한국 12월 16일 동시 개봉·전 세계 최초 개봉은 배급사 발표(톱스타뉴스·머니투데이 보도) 기준이에요. 북미는 12월 18일이에요.'],
+      sources: [['톱스타뉴스 · 듄3·어벤져스 둠스데이 같은 날 개봉 (디즈니코리아 포스터 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16266823'], ['톱스타뉴스 · 듄: 파트3 2차 예고편 (워너브러더스코리아 예고편 화면 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16129458'], ['머니투데이 · 어벤져스: 둠스데이 vs 듄: 파트3, 12월 16일 정면대결', 'https://www.mt.co.kr/entertainment/2026/10/29/2026102911187287538'], ['톱스타뉴스 · 12월 16일 국내 동시 개봉', 'https://www.topstarnews.net/news/articleView.html?idxno=16263088']],
+    },
   ];
 
   /* cover photos: official brand/label images (market, AI song, cake) and CC0 / CC BY photos (hiking, waffle, boong). See photos/CREDITS.md */
@@ -1416,6 +1429,7 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
     luck: { src: 'photos/luck/cover.jpg', pos: '50% 0%', labels: [{ x: 64, y: 560, t: '×29', s: '29CM 액막이 상품 판매량' }, { x: 730, y: 250, t: '46 : 1', s: '이디야 키링 사전 경쟁률' }], credit: '이디야커피 제공 (인사이트), 크롭', page: 'https://www.insight.co.kr/news/534258', what: '이디야커피 붕어빵 액막이 키링' },
     retro: { src: 'photos/retro/cover.jpg', pos: '50% 0%', credit: 'Brett Jordan / Wikimedia Commons, CC BY 2.0, 배경 확장·텍스트 추가', page: C + 'IPhone_6s_Plus_unboxing.jpg', what: '아이폰 6S 플러스' },
     tesla: { src: 'photos/tesla/cover.jpg', pos: '50% 0%', credit: '테슬라 공식 영상 화면 (한국경제 게재)', page: 'https://www.hankyung.com/article/202611307878i', what: '테슬라 리얼리티 뷰 화면' },
+    dunesday: { src: 'photos/dunesday/cover.jpg', pos: '50% 0%', credit: '디즈니코리아 「어벤져스: 둠스데이」 포스터 · 워너브러더스코리아 「듄: 파트3」 예고편 (톱스타뉴스 게재), 반반 합성', page: 'https://www.topstarnews.net/news/articleView.html?idxno=16266823', what: '닥터 둠과 폴 아트레이데스 반반 합성' },
     boong: { src: 'photos/boong/cover.jpg', pos: '34% 50%', credit: 'Chae Ji-young / Wikimedia Commons, CC BY 4.0, 크롭·텍스트 추가', page: C + '%EC%8B%9C%EC%9E%A5_2.jpg', what: '시장 붕어빵' },
   };
   issues.forEach((x) => {
