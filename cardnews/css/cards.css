@@ -910,13 +910,14 @@
 .cover[data-t=popmap] .cv-h{font-size:132px;line-height:1.06;letter-spacing:-.06em}
 .cover[data-t=popmap] .cv-h .hl{padding:0 14px}
 .pm{margin-top:34px;display:flex;flex-direction:column}
-.pm .pmr{display:grid;grid-template-columns:190px 1fr;gap:0 24px;padding:22px 0;border-top:3px solid var(--fg)}
+.pm .pmr{display:grid;grid-template-columns:200px 1fr;gap:0 28px;align-items:start;padding:17px 0;border-top:3px solid var(--fg)}
 .pm .pmr + .pmr{border-top:2px solid var(--line)}
-.pm .d{font-family:"Anton";font-size:52px;line-height:1.05;font-weight:400;letter-spacing:.01em;color:var(--fg)}
-.pm .d small{display:block;font-family:"Pretendard";font-size:24px;font-weight:700;letter-spacing:-.02em;color:var(--mut);margin-top:6px}
-.pm .n{font-size:40px;font-weight:820;letter-spacing:-.04em;line-height:1.2}
+.pm .th{width:200px;height:200px;object-fit:cover;border-radius:8px;display:block}
+.pm .d{display:block;font-family:"Anton";font-size:36px;line-height:1;font-weight:400;letter-spacing:.01em;color:var(--accent);margin-bottom:8px}
+.pm .d small{font-family:"Anton";font-size:36px;color:var(--accent);margin-left:4px}
+.pm .n{font-size:38px;font-weight:820;letter-spacing:-.04em;line-height:1.15}
 .pm .w{font-size:24px;color:var(--mut);margin-top:4px;letter-spacing:-.02em}
-.pm .k{font-size:26px;line-height:1.35;margin-top:8px;letter-spacing:-.03em}
+.pm .k{font-size:25px;line-height:1.35;margin-top:6px;letter-spacing:-.03em}
 .pm .tg{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .pm .tg span{font-size:21px;font-weight:700;padding:5px 14px;border-radius:40px;border:2px solid var(--line);color:var(--mut);letter-spacing:-.02em}
 .pm .tg .ok{background:#2E9E6A;border-color:#2E9E6A;color:#fff}
