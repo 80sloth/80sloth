@@ -36,7 +36,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#E4E9EF;font-fam
 /* spot layer */
 #spot{position:absolute;inset:0;overflow:hidden;background:#0E0E14}
 #spot .sc{position:absolute;inset:0}
-#spot .bg{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:blur(46px) saturate(1.3) brightness(.55);transform:scale(1.15)}
+#spot > .bg{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:blur(46px) saturate(1.3) brightness(.55);transform:scale(1.15)}
 #spot .ph{position:absolute;left:60px;top:290px;width:960px;height:720px;border-radius:34px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 #spot .ph img{width:100%;height:100%;object-fit:cover;display:block}
 #spot .tx{position:absolute;left:72px;right:72px;top:1050px;color:#fff}
@@ -49,6 +49,25 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#E4E9EF;font-fam
 #spot .tg .ok{background:#1FAE66}
 #spot .tg .ry{background:#FF4B2B}
 #spot .tg .nw{background:#FFD25E;color:#3A2A00}
+#spot .bd{display:none;position:absolute;left:54px;right:54px;top:290px;bottom:300px;flex-direction:column;gap:22px}
+#spot .cd{flex:1 1 0;min-height:0;display:flex;background:rgba(16,15,24,.86);border-radius:30px;overflow:hidden;box-shadow:0 22px 54px rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.09);color:#fff}
+#spot .cd .im{flex:none;height:100%;aspect-ratio:4/3;overflow:hidden;background:#000}
+#spot .cd .im img{width:100%;height:100%;object-fit:cover;display:block}
+#spot .cd .t2{flex:1;min-width:0;padding:16px 26px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+#spot .cd .r1{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#spot .cd .r1 .d2{font-family:"Anton";font-size:33px;font-weight:400;line-height:1;background:#FF4B2B;color:#fff;padding:8px 14px 6px;border-radius:10px;letter-spacing:.01em}
+#spot .cd .r1 span{font-size:22px;font-weight:760;padding:6px 14px;border-radius:30px;background:rgba(255,255,255,.16);letter-spacing:-.03em}
+#spot .cd .r1 .ok{background:#1FAE66}#spot .cd .r1 .ry{background:#FF4B2B}#spot .cd .r1 .nw{background:#FFD25E;color:#3A2A00}
+#spot .cd .n2{font-size:49px;font-weight:900;letter-spacing:-.06em;line-height:1.1}
+#spot .cd .w2{font-size:24px;font-weight:600;color:#BDBAC8;letter-spacing:-.03em;display:none}
+#spot .cd .k2{font-size:29px;font-weight:700;color:#FFD9CC;letter-spacing:-.045em;line-height:1.25}
+#spot .bd.v .cd{flex-direction:column}
+#spot .bd.v .cd .im{width:100%;height:auto;flex:1 1 0;min-height:0;aspect-ratio:auto}
+#spot .bd.v .cd .t2{flex:none;padding:24px 32px 28px;gap:10px}
+#spot .bd.v .cd .w2{display:block}
+#spot .bd.v2 .cd .r1 .d2{font-size:40px;padding:10px 18px 8px}#spot .bd.v2 .cd .n2{font-size:58px}#spot .bd.v2 .cd .k2{font-size:32px}#spot .bd.v2 .cd .w2{font-size:28px}#spot .bd.v2 .cd .r1 span{font-size:26px;padding:7px 18px}
+#spot .bd.v1 .cd .r1 .d2{font-size:50px;padding:10px 18px 8px}#spot .bd.v1 .cd .n2{font-size:78px}#spot .bd.v1 .cd .k2{font-size:38px}#spot .bd.v1 .cd .w2{font-size:33px}#spot .bd.v1 .cd .r1 span{font-size:31px;padding:9px 22px}
+#spot .bd.v1 .cd .im{flex:none;height:720px}
 #chip{position:absolute;left:64px;top:170px;display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.96);color:#16161C;border-radius:60px;padding:16px 32px 16px 24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 #chip .n{font-family:"Anton";font-size:42px;color:#FF4B2B;line-height:1}
 #chip b{font-size:48px;font-weight:880;letter-spacing:-.05em;line-height:1.1}
@@ -70,7 +89,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#E4E9EF;font-fam
 </div></div>
 <div id="ov"></div><div id="dof"></div><div id="haze"></div><div id="vig"></div>
 <div id="top"><span class="kick"><i></i>12월 서울 · 연말 팝업 12곳</span><h1>연말 팝업<br><em>지도</em> 한 번에</h1></div>
-<div id="spot"><div class="sc" id="scA"></div><div class="sc" id="scB"></div></div>
+<div id="spot"><div class="bg" id="sbg"></div></div>
 <div id="chip"><span class="n">01</span><b>성수</b><small>1/3</small></div>
 <div id="outro"><div class="k">놓치기 전에 저장</div><h2>날짜만 기억하세요</h2>
   <div class="rw"><b>12.11</b><span>광화문 마켓 · 서울빛초롱 개막</span></div>
@@ -149,13 +168,14 @@ function zoomInterp(p0, p1) {
 const pitchFor = (z) => clamp(6 + 22 * Math.log2(z / 0.62), 0, 56);
 
 /* ---------- timeline ---------- */
-const INTRO = 2.6, FLY = 2.0, DIVE = 0.95, SPOT = 2.05, XF = 0.45, EXIT = 0.7;
+const INTRO = 2.6, FLY = 2.0, DIVE = 0.95, EXIT = 0.7;
+const HOLD = (n) => 1.9 + 0.95 * n;
 const OVER = { x: 30, y: -40, z: 0.64, p: 0, b: 0 }, OVEND = { x: 30, y: 400, z: 0.54, p: 0, b: 0 };
 const segs = []; let t0 = INTRO, prev = { ...OVER, z: OVER.z * 1.05 };
 ZONES.forEach((zn, i) => {
   const [px, py] = GEO.pins[zn.k];
   const s = { i, zn, px, py, from: prev, a: t0 };
-  s.arr = t0 + FLY; s.open = s.arr + DIVE * 0.45; s.full = s.arr + DIVE; s.close = s.full + zn.spots.length * SPOT; s.end = s.close + EXIT;
+  s.arr = t0 + FLY; s.open = s.arr + DIVE * 0.45; s.full = s.arr + DIVE; s.close = s.full + HOLD(zn.spots.length); s.end = s.close + EXIT;
   s.f = zoomInterp([prev.x, prev.y, W / prev.z], [px, py, W / zn.z]);
   segs.push(s); prev = { x: px, y: py, z: zn.z, p: pitchFor(zn.z), b: zn.br }; t0 = s.end;
 });
@@ -182,11 +202,14 @@ function camAt(t) {
   return { x: OVEND.x, y: OVEND.y, z: OVEND.z * (1 + 0.03 * clamp((t - OUT_B) / 4)), p: 0, b: 0, mode: 'end' };
 }
 
-/* ---------- spot layer ---------- */
-const scA = $('#scA'), scB = $('#scB');
-const spotHTML = ([img, dt, nm, wh, kk, tg]) => `<div class="bg" style="background-image:url(../photos/popmap/big/${img}.jpg)"></div><div class="ph"><img src="../photos/popmap/big/${img}.jpg"></div><div class="tx"><span class="dt">${dt}</span><div class="nm">${nm}</div><div class="wh">${wh}</div><div class="kk">${kk}</div><div class="tg">${tg.map(([k, v]) => `<span class="${k}">${v}</span>`).join('')}</div></div>`;
-let cacheA = '', cacheB = '';
-const setSc = (el, spot, which) => { const key = spot[0]; if (which === 'A' ? cacheA !== key : cacheB !== key) { el.innerHTML = spotHTML(spot); if (which === 'A') cacheA = key; else cacheB = key; } };
+/* ---------- zone board: every popup of the zone on one screen ---------- */
+const sbg = $('#sbg'); let board = null;
+const cardHTML = ([img, dt, nm, wh, kk, tg], v) => `<div class="cd"><div class="im"><img src="../photos/popmap/big/${img}.jpg"></div><div class="t2">` +
+  (v ? `<div class="r1"><span class="d2">${dt}</span></div><div class="n2">${v === 2 ? nm.replace('<br>', ' ') : nm}</div><div class="w2">${wh}</div><div class="k2">${kk}</div><div class="r1">${tg.map(([k, x]) => `<span class="${k}">${x}</span>`).join('')}</div>`
+       : `<div class="r1"><span class="d2">${dt}</span>${tg.map(([k, x]) => `<span class="${k}">${x}</span>`).join('')}</div><div class="n2">${nm.replace('<br>', ' ')}</div><div class="k2">${kk}</div>`) + `</div></div>`;
+const BOARDS = {};
+ZONES.forEach((zn) => { const n = zn.spots.length, v = n <= 2 ? n : 0, el = document.createElement('div'); el.className = 'bd' + (v ? ' v v' + v : ''); el.innerHTML = zn.spots.map((sp) => cardHTML(sp, v)).join(''); $('#spot').appendChild(el); BOARDS[zn.k] = el; });
+const setBoard = (zn) => { const el = BOARDS[zn.k]; if (board === el) return; if (board) board.style.display = 'none'; board = el; el.style.display = 'flex'; sbg.style.backgroundImage = `url(../photos/popmap/big/${zn.spots[0][0]}.jpg)`; };
 
 window.render = function (t) {
   const c = camAt(t);
@@ -236,22 +259,19 @@ window.render = function (t) {
     else r = 2300 * (1 - eOut(clamp((t - s.close) / (EXIT * 0.8))));
     sp.style.display = r > 1 ? '' : 'none';
     sp.style.clipPath = `circle(${r.toFixed(1)}px at ${px.toFixed(1)}px ${py.toFixed(1)}px)`;
-    // which spot + crossfade (push-through)
-    const h = clamp(t - s.full, 0, 1e9), j = Math.min(n - 1, Math.floor(h / SPOT)), local = h - j * SPOT;
-    setSc(scA, s.zn.spots[j], 'A');
-    const enter = t < s.full + 0.6 ? clamp((t - s.open) / (s.full - s.open + 0.6)) : 1;
-    const kb = 1 + 0.06 * clamp(local / SPOT);
-    let aS = (1.35 - 0.35 * eOutQ(enter)) * kb, aO = 1, aBl = (1 - eOutQ(enter)) * 14;
-    const nextIn = j < n - 1 ? clamp((local - (SPOT - XF)) / XF) : 0;
-    if (nextIn > 0) { setSc(scB, s.zn.spots[j + 1], 'B'); aS *= 1 + 0.35 * eIn(nextIn); aO = 1 - eIn(nextIn); aBl = 16 * eIn(nextIn); const bS = 0.78 + 0.22 * eOutQ(nextIn); scB.style.display = ''; scB.style.opacity = eOut(nextIn); scB.style.transform = `scale(${bS})`; scB.style.filter = `blur(${((1 - eOutQ(nextIn)) * 10).toFixed(1)}px)`; }
-    else scB.style.display = 'none';
-    scA.style.opacity = aO; scA.style.transform = `scale(${aS.toFixed(4)})`; scA.style.filter = aBl > 0.3 ? `blur(${aBl.toFixed(1)}px)` : 'none';
-    // text rises in after the photo lands
-    const ti2 = eOut(clamp((local - 0.25) / 0.45));
-    const tx2 = scA.querySelector('.tx'); if (tx2) { tx2.style.opacity = ti2; tx2.style.transform = `translateY(${(1 - ti2) * 50}px)`; }
+    setBoard(s.zn);
+    const hold = s.close - s.full, u = clamp((t - s.full) / hold);
+    sbg.style.transform = `scale(${(1.15 + 0.08 * u).toFixed(4)})`;
+    const enter = clamp((t - s.open) / (s.full - s.open + 0.5));
+    board.style.transform = `scale(${(1.12 - 0.12 * eOutQ(enter) + (t > s.close ? 0.1 * eIn(clamp((t - s.close) / EXIT)) : 0)).toFixed(4)})`;
+    [...board.children].forEach((cd, i) => {
+      const a = eOutQ(clamp((t - s.open - 0.12 - i * 0.13) / 0.55));
+      cd.style.opacity = a; cd.style.transform = `translateY(${((1 - a) * 90).toFixed(1)}px) scale(${(0.94 + 0.06 * a).toFixed(4)})`;
+      const im = cd.querySelector('img'); im.style.transform = `scale(${(1.0 + 0.07 * u).toFixed(4)})`;
+    });
     chip.style.opacity = clamp((t - s.open) / 0.4) * (1 - clamp((t - s.close) / 0.3));
     chip.querySelector('.n').textContent = String(s.i + 1).padStart(2, '0'); chip.querySelector('b').textContent = s.zn.name;
-    chip.querySelector('small').textContent = `${Math.min(n, (nextIn > 0.5 ? j + 2 : j + 1))}/${n}`;
+    chip.querySelector('small').textContent = `팝업 ${n}곳`;
   } else { sp.style.display = 'none'; chip.style.opacity = 0; }
   // outro
   const oi = eOut(clamp((t - OUT_B + 0.15) / 0.55)), ol = $('#outro');
