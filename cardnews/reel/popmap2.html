@@ -33,6 +33,22 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#E4E9EF;font-fam
 #top .kick i{width:14px;height:14px;border-radius:50%;background:#FF4B2B}
 #top h1{margin-top:22px;font-size:112px;line-height:1.02;font-weight:900;letter-spacing:-.065em;color:#16161C;-webkit-text-stroke:18px #EEF1F4;paint-order:stroke}
 #top h1 em{font-style:normal;color:#FF4B2B}
+/* hook */
+#hook{position:absolute;inset:0;overflow:hidden;background:#000;transform-origin:540px 900px}
+#hook .f{position:absolute;inset:0;background-size:cover;background-position:center;display:none}
+#hook .sh{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.1) 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.5) 100%)}
+#hook .ht{position:absolute;left:60px;right:60px;top:250px;color:#fff}
+#hook .pill{display:inline-flex;align-items:center;gap:12px;background:#FF4B2B;font-size:36px;font-weight:860;padding:12px 26px;border-radius:50px;letter-spacing:-.03em}
+#hook h2{margin-top:26px;font-size:142px;line-height:1.0;font-weight:900;letter-spacing:-.07em;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+#hook h2 em{font-style:normal;color:#FFD25E}
+#hook p{margin-top:28px;font-size:46px;font-weight:820;letter-spacing:-.05em;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+#hook p b{color:#FFD25E}
+#hook .lab{position:absolute;left:60px;bottom:400px;display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.95);color:#16161C;border-radius:20px;padding:14px 24px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#hook .lab i{font-style:normal;font-family:"Anton";font-size:44px;color:#FF4B2B;line-height:1}
+#hook .lab b{font-size:42px;font-weight:880;letter-spacing:-.05em}
+#prog{position:absolute;left:64px;right:64px;top:128px;display:flex;gap:10px}
+#prog i{flex:1;height:8px;border-radius:8px;background:rgba(20,20,30,.22);overflow:hidden}
+#prog i u{display:block;height:100%;width:0;background:#FF4B2B}
 /* spot layer */
 #spot{position:absolute;inset:0;overflow:hidden;background:#0E0E14}
 #spot .sc{position:absolute;inset:0}
@@ -99,6 +115,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#E4E9EF;font-fam
   <div class="rw"><b>1.31</b><span>끝: 디즈니 · 서울빛초롱</span></div>
   <div class="rw"><b>2.1</b><span>끝: 기묘한 이야기 팝업</span></div>
   <div class="cta">이번 연말, 누구랑 갈래?<small>같이 갈 사람한테 보내서 코스 정하기</small></div></div>
+<div id="prog"><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i></div>
+<div id="hook"><div class="sh"></div><div class="ht"><span class="pill">저장 필수 · 12월 서울</span><h2>연말에 갈 곳<br><em>여기 다 있음</em></h2><p>딱 <b>4일만</b> 여는 팝업까지 <b>12곳</b></p></div><div class="lab"><i>01</i><b></b></div></div>
 <div id="credit">지도: 통계청 행정구역 경계 · 사진: 각 브랜드·언론 제공</div>
 </div>
 <script src="popmap_geo.js"></script>
@@ -181,7 +199,11 @@ ZONES.forEach((zn, i) => {
 });
 const OUT_A = t0, OUT_B = t0 + FLY * 1.05, END = OUT_B + 4.4;
 const outF = zoomInterp([prev.x, prev.y, W / prev.z], [OVEND.x, OVEND.y, W / OVEND.z]);
-window.DURATION = END;
+const HOOK = 2.3, MAP0 = 0.35;
+window.DURATION = END - MAP0 + HOOK;
+const FL = [['market', '롯데타운 크리스마스 마켓'], ['disney', '디즈니 스타라이트 빌리지'], ['chanel', '샤넬 (카리나 방문)'], ['stranger', '넷플릭스 기묘한 이야기'], ['hvil', '더현대 크리스마스 빌리지'], ['hp', '해리포터 특별전'], ['chii', '치이카와 클리닉'], ['gpt', '챗GPT 첫 팝업'], ['ssg', '신세계 크리스마스 영상'], ['lantern', '서울빛초롱축제'], ['gwm', '광화문 마켓']];
+const hookEl = $('#hook'), FLD = FL.map(([k]) => { const d = document.createElement('div'); d.className = 'f'; d.style.backgroundImage = `url(../photos/popmap/big/${k}.jpg)`; hookEl.insertBefore(d, hookEl.firstChild); return d; });
+const FLT = (HOOK - 0.42) / FL.length;
 
 function camAt(t) {
   if (t < INTRO) { const e = ease(clamp(t / INTRO)); return { x: OVER.x, y: OVER.y, z: OVER.z * (1 + 0.05 * e), p: 4 * e, b: -3 * e, mode: 'intro' }; }
@@ -211,7 +233,21 @@ const BOARDS = {};
 ZONES.forEach((zn) => { const n = zn.spots.length, v = n <= 2 ? n : 0, el = document.createElement('div'); el.className = 'bd' + (v ? ' v v' + v : ''); el.innerHTML = zn.spots.map((sp) => cardHTML(sp, v)).join(''); $('#spot').appendChild(el); BOARDS[zn.k] = el; });
 const setBoard = (zn) => { const el = BOARDS[zn.k]; if (board === el) return; if (board) board.style.display = 'none'; board = el; el.style.display = 'flex'; sbg.style.backgroundImage = `url(../photos/popmap/big/${zn.spots[0][0]}.jpg)`; };
 
-window.render = function (t) {
+window.render = function (T) {
+  // ---- hook: hard-cut photo montage with fixed headline ----
+  if (T < HOOK) {
+    const i = Math.min(FL.length - 1, Math.floor(T / FLT)), u = clamp((T - i * FLT) / FLT);
+    FLD.forEach((d, j) => { d.style.display = j === i ? 'block' : 'none'; });
+    FLD[i].style.transform = `scale(${(1.14 - 0.1 * eOut(u)).toFixed(4)})`; FLD[i].style.filter = `brightness(${(1 + 0.35 * (1 - clamp(u * 3))).toFixed(3)})`;
+    hookEl.querySelector('.lab i').textContent = String(i + 1).padStart(2, '0'); hookEl.querySelector('.lab b').textContent = FL[i][1];
+    const pop = clamp(T / 0.18); hookEl.querySelector('.ht').style.transform = `scale(${(1.06 - 0.06 * eOut(pop)).toFixed(4)})`;
+    const out = eIn(clamp((T - (HOOK - 0.42)) / 0.42));
+    hookEl.style.display = ''; hookEl.style.opacity = 1 - out; hookEl.style.transform = `scale(${(1 - 0.75 * out).toFixed(4)})`; hookEl.style.borderRadius = (out * 80) + 'px';
+  } else hookEl.style.display = 'none';
+  const t = Math.max(T, HOOK) - HOOK + MAP0;
+  // progress bar (5 zones)
+  const pg = $('#prog'); pg.style.opacity = T < HOOK ? 0 : clamp((t - MAP0) / 0.4) * (1 - clamp((t - OUT_A) / 0.4));
+  [...pg.children].forEach((b, k) => { const sg = segs[k]; b.firstChild.style.width = (100 * clamp((t - sg.a) / (sg.end - sg.a))).toFixed(1) + '%'; });
   const c = camAt(t);
   // camera: zoom inside svg (crisp), tilt + rotate in CSS 3D
   const tx = OX - c.x * c.z, ty = OY - c.y * c.z;
