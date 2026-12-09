@@ -54,3 +54,8 @@
 | lotl.jpg | 롯데타운 라이트 | 롯데백화점 제공 (파이낸셜뉴스 게재) |
 | gwm.jpg / lantern.jpg | 광화문 마켓·서울빛초롱 (지난해·홍보 사진) | 서울관광재단 제공 (헤럴드경제 게재) |
 지도: 통계청 행정구역 경계 2013 (github.com/southkorea/seoul-maps)
+
+### popmap reel v2 추가
+- disney.jpg — 디즈니 스타라이트 빌리지 공식 포스터 (사진=다날, 싱글리스트 2026.12) https://www.slist.kr/news/articleView.html?idxno=788263
+- gpt.jpg — 챗GPT 팝업 '닷생본부' 로고 (오픈AI 제공, 연합뉴스 경유) https://www.koreancenter.or.kr/news/articleView.html?idxno=1450318
+- kyk.jpg — 신인감독 김연경2 팝업 공식 포스터 (사진=팬엔터테인먼트, 톱스타뉴스) https://www.topstarnews.net/news/articleView.html?idxno=16281270
