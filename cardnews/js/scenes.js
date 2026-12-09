@@ -263,5 +263,44 @@ window.SCENES = (() => {
        <linearGradient id="bg-gold2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B57A36"/><stop offset="1" stop-color="#7E4518"/></linearGradient>`);
   }
 
-  return { hiking, market, aisong, waffle, cake, boong };
+  /* ---------- 연말 팝업 지도: 서울 밤 지도 + 핀 ---------- */
+  function popmap() {
+    const r = rng(23);
+    let snow = '';
+    for (let i = 0; i < 110; i++) snow += `<circle cx="${f(r() * 1080)}" cy="${f(r() * 820)}" r="${f(1.2 + r() * 3.2)}" opacity="${(0.25 + r() * 0.55).toFixed(2)}"/>`;
+    let blocks = '';
+    for (let i = 0; i < 140; i++) {
+      const x = r() * 1080, y = 120 + r() * 700, w = 18 + r() * 46, h = 12 + r() * 34;
+      blocks += `<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" rx="3"/>`;
+    }
+    let roads = '';
+    for (let i = 0; i < 9; i++) roads += `<path d="M${f(r() * 1080)} 100 Q ${f(r() * 1080)} ${f(300 + r() * 300)} ${f(r() * 1080)} 860"/>`;
+    for (let i = 0; i < 7; i++) roads += `<path d="M-20 ${f(140 + r() * 680)} Q 540 ${f(140 + r() * 680)} 1100 ${f(140 + r() * 680)}"/>`;
+    const pin = (x, y, name, n, dx = 30, anchor = 'start') => `<g transform="translate(${x} ${y})">
+      <circle r="58" fill="url(#pm-glow)"/>
+      <path d="M0 0 C-22 -26 -26 -40 -26 -52 a26 26 0 0 1 52 0 c0 12 -4 26 -26 52z" fill="#FF5A3C" stroke="#FFE9D6" stroke-width="4"/>
+      <circle cy="-52" r="10" fill="#FFE9D6"/>
+      <g transform="translate(${dx} -52)" text-anchor="${anchor}">
+        <text y="-4" font-family="Pretendard" font-weight="850" font-size="50" letter-spacing="-2" fill="#FFF6EC">${name}</text>
+        <text y="38" font-family="Plex Mono" font-weight="600" font-size="24" fill="#F6C86A">${n}</text>
+      </g></g>`;
+    return S(`
+      <rect width="1080" height="1350" fill="url(#pm-bg)"/>
+      <g fill="none" stroke="#2A3666" stroke-width="5" opacity=".7">${roads}</g>
+      <g fill="#1A2550" opacity=".9">${blocks}</g>
+      <path d="M-40 640 C 160 700 260 560 470 540 C 660 522 760 610 1120 500" fill="none" stroke="#0A1230" stroke-width="96" stroke-linecap="round"/>
+      <path d="M-40 640 C 160 700 260 560 470 540 C 660 522 760 610 1120 500" fill="none" stroke="#24387A" stroke-width="3" stroke-dasharray="2 14" opacity=".8"/>
+      <ellipse cx="200" cy="632" rx="92" ry="26" fill="#1C2A5C" transform="rotate(-14 200 632)"/>
+      <path d="M318 268 L398 356 L700 404 L912 566 M398 356 L210 612" fill="none" stroke="#F6C86A" stroke-width="4" stroke-dasharray="4 16" stroke-linecap="round" opacity=".75"/>
+      <g fill="#E9EEFF">${snow}</g>
+      ${pin(318, 268, '광화문', '2 SPOTS')}
+      ${pin(398, 356, '명동', '3 SPOTS')}
+      ${pin(700, 404, '성수', '3 SPOTS')}
+      ${pin(912, 566, '잠실', '1 SPOT', -30, 'end')}
+      ${pin(210, 612, '여의도', '2 SPOTS')}
+    `, `<linearGradient id="pm-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121B3D"/><stop offset=".62" stop-color="#0D1530"/><stop offset="1" stop-color="#090E20"/></linearGradient>
+       <radialGradient id="pm-glow"><stop offset="0" stop-color="#FF5A3C" stop-opacity=".55"/><stop offset="1" stop-color="#FF5A3C" stop-opacity="0"/></radialGradient>`);
+  }
+
+  return { hiking, market, aisong, waffle, cake, boong, popmap };
 })();

@@ -1449,6 +1449,68 @@ Take-Two 발표로는 첫날 소매 판매액이 37.9억 달러(약 5조 원). �
       checks: ['표지는 닥터 둠(디즈니코리아 공식 포스터)과 폴(보내주신 「듄: 파트3」 정면 스틸)을 얼굴 중심선에서 반반 합성한 이미지예요. 저작권은 각 배급사에 있어요. 요청대로 카드 하단 사진 출처는 빼고 캡션에만 적었어요.', '폴 정면 스틸의 원래 출처(배급사 보도자료·기사 링크)를 알려주시면 캡션 크레딧을 정확히 고칠게요.', '4번 카드 이벤트는 톱스타뉴스 보도와 극장 공지 이미지 기준이에요. 올리기 전 각 극장 앱에서 마감일을 확인하세요.', '2번 카드 장면 사진은 배급사 공식 이미지(톱스타뉴스 게재)예요.', "듄 IMAX 3주 독점은 북미 기준(할리우드 리포터 등)이에요. 국내는 '어벤져스가 IMAX 상영을 하지 않는다'까지만 확인됐어요.", '듄: 파트3 상영 시간은 국내 보도(150분)와 IMAX 미국 사이트(2시간 20분)가 달라서 카드에 넣지 않았어요. 어벤져스 상영 시간·등급도 아직 확인이 안 돼요.', '예습 리스트(어벤져스)는 톱스타뉴스 정리(12.4) 기준이에요.'],
       sources: [['톱스타뉴스 · 듄3·어벤져스 둠스데이 같은 날 개봉 (2026.11.3, 디즈니코리아 포스터 게재)', 'https://www.topstarnews.net/news/articleView.html?idxno=16266823'], ['톱스타뉴스 · 듄: 파트3 예매 오픈 1위 (2026.11.25)', 'https://www.topstarnews.net/news/articleView.html?idxno=16285235'], ['톱스타뉴스 · 듄3 내한 불발, 아이맥스 선점 (2026.12.1)', 'https://www.topstarnews.net/news/articleView.html?idxno=16290635'], ['톱스타뉴스 · 어벤져스 둠스데이 예매율 2위 출발, 특별관 전략 (2026.12.3)', 'https://www.topstarnews.net/news/articleView.html?idxno=16292609'], ['톱스타뉴스 · 어벤져스 둠스데이 예매 24만, 객단가는 듄 (2026.12.4)', 'https://topstarnews.net/news/articleView.html?idxno=16292866'], ['톱스타뉴스 · 둠스데이 예매 30만, 보기 전 알아둘 작품 (2026.12.4)', 'https://www.topstarnews.net/news/articleView.html?idxno=16293139'], ['톱스타뉴스 · 듄: 파트2 특별판 IMAX 재개봉 (2026.11.26)', 'https://www.topstarnews.net/news/articleView.html?idxno=16287362'], ['톱스타뉴스 · 듄: 파트3 예매 오픈, 상영 포맷 (2026.11.24)', 'https://www.topstarnews.net/news/articleView.html?idxno=16284972'], ['이코노믹리뷰 · 둠스데이 예매 46만명·점유율 55.8% (2026.12.6)', 'https://www.econovill.com/news/articleView.html?idxno=759728'], ['The Hollywood Reporter · Avengers: Doomsday tracking vs Dune: Part Three', 'https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-tracking-dune-part-three-1236763223/'], ['머니투데이 · 12월 16일 한국 극장가 정면대결', 'https://www.mt.co.kr/entertainment/2026/10/29/2026102911187287538']],
     },
+    /* ============ 12월 서울 연말 팝업 지도 ============ */
+    {
+      id: 'popmap', label: '연말 팝업 지도', tag: 'YEAR-END MAP',
+      pal: { ink: '#0D1530', paper: '#F5EFE6', accent: '#FF5A3C', on: '#F5EFE6' },
+      title: '12월 서울 연말 팝업 지도, 11곳 한 장에',
+      blurb: '성수·여의도·잠실·명동·광화문의 연말 팝업과 크리스마스 마켓 11곳. 기간, 장소, 예약 필요 여부, 날짜별 개막·종료 일정. 6장.',
+      cards: [
+        { t: 'cover', chip: '12월 서울 · 11곳 · 예약 정보까지', h: '연말 팝업<br><span class="hl">지도</span> 한 장', sub: '성수 · 여의도 · 잠실 · 명동 · 광화문' },
+        { t: 'paper', html: `${K('성수', '3 SPOTS')}${H('성수는<br><span class="hl">하루 코스</span>로')}
+          <div class="pm">
+            <div class="pmr"><b class="d">12.17<small>~27.6.20</small></b><div><p class="n">해리포터 호그와트 특별전</p><p class="w">더서울라이티움 · 10:00~19:00</p><p class="k">호그와트 특급 열차·대연회장·금지된 숲 재현, 한정판 굿즈</p><div class="tg"><span class="ry">예매</span><span class="">성인 35,000원</span></div></div></div>
+            <div class="pmr"><b class="d">~12.31</b><div><p class="n">샤넬 홀리데이 팝업</p><p class="w">성수이로7가길 9 · 11:00~20:00</p><p class="k">생모리츠 설산 산장 콘셉트, 홀리데이 한정 제품</p><div class="tg"><span class="ok">현장 등록 가능</span><span class="">카카오톡 채널 예약</span></div></div></div>
+            <div class="pmr"><b class="d">~1.24</b><div><p class="n">SKT 화이트 보물트리</p><p class="w">T팩토리 성수 야외 마당 · 11:00~20:00</p><p class="k">국립박물관 유물로 꾸민 트리, 인증하면 한정 오너먼트</p><div class="tg"><span class="ok">바로 입장</span></div></div></div>
+          </div>` },
+        { t: 'dark', html: `${K('여의도', '더현대 서울 5층')}${H('더현대는<br><span class="hl">예약</span>이 먼저')}
+          <div class="pm">
+            <div class="pmr"><b class="d">~12.31</b><div><p class="n">크리스마스 빌리지</p><p class="w">5층 사운즈 포레스트</p><p class="k">매년 오픈 30분 만에 예약 마감되는 그 마을</p><div class="tg"><span class="ry">더현대Hi 앱 예약</span><span class="ok">현장 웨이팅</span></div></div></div>
+            <div class="pmr"><b class="d">~1.10</b><div><p class="n">치이카와 클리닉</p><p class="w">5층 웨이브 서울 · 평일 10:30~20:00</p><p class="k">12.11~1.10 입장분 2차 예약은 12.7에 열렸어요</p><div class="tg"><span class="ry">100% 사전예약</span><span class="">팝콘D플레이</span></div></div></div>
+          </div>
+          <div class="pmn"><b>12.18(금)</b> 더현대 서울 휴점 · <b>1.1</b> 치이카와 휴무</div>` },
+        { t: 'paper', html: `${K('잠실·명동', '4 SPOTS')}${H('밤에 가야<br><span class="hl">예쁜</span> 곳')}
+          <div class="pm">
+            <div class="pmr"><b class="d">~1.3</b><div><p class="n">롯데타운 크리스마스 마켓</p><p class="w">잠실 월드파크 · 11:30~22:00</p><p class="k">19세기 영국 겨울 마을 콘셉트, 잠실의 대표 마켓</p><div class="tg"><span class="ok">무료 · 현장 대기</span><span class="">패스트패스 15,000원</span></div></div></div>
+            <div class="pmr"><b class="d">~1.31</b><div><p class="n">신세계 본점 크리스마스</p><p class="w">외벽 영상 매일 17:00~24:00 · 홀리데이 마켓 ~12.31</p><p class="k">곰이 화면 밖으로 튀어나오는 3분 40초 3D 영상</p><div class="tg"><span class="ok">무료</span></div></div></div>
+            <div class="pmr"><b class="d">12.1~</b><div><p class="n">롯데타운 라이트</p><p class="w">롯데백화점 본점 영플라자 외벽</p><p class="k">가로 77m 초대형 미디어파사드, 신세계 맞은편</p><div class="tg"><span class="ok">무료</span><span class="new">올해 처음</span></div></div></div>
+            </div>
+          </div>` },
+        { t: 'dark', html: `${K('광화문·청계천', '12.11 개막')}${H('이번 주 금요일<br><span class="hl">새로 열려요</span>')}
+          <div class="pm">
+            <div class="pmr"><b class="d">12.11<small>~1.10</small></b><div><p class="n">광화문 마켓</p><p class="w">광화문광장 남측 · 세종로공원</p><p class="k">15m 대형 트리, 스탬프 다 모으면 루돌프 회전목마 무료</p><div class="tg"><span class="ok">무료</span><span class="new">NEW</span></div></div></div>
+            <div class="pmr"><b class="d">12.11<small>~1.31</small></b><div><p class="n">서울빛초롱축제</p><p class="w">청계광장~삼일교</p><p class="k">100m 빛 터널을 걸어서 지나가는 겨울 빛축제</p><div class="tg"><span class="ok">무료</span><span class="new">역대 최장 52일</span></div></div></div>
+          </div>
+          <div class="pmn">마켓 운영 <b>일~목 17:30~22:00</b> · 금·토 22:30까지 · <b>12.31은 자정 넘어 0:30까지</b></div>` },
+        { t: 'accent', html: `${K('CALENDAR', '날짜로 보기')}${H('놓치기 전에<br><span class="hl">이것만</span> 기억')}
+          <div class="pmc">
+            <div><b>12.11</b><p>광화문 마켓 · 서울빛초롱 개막</p></div>
+            <div><b>12.17</b><p>해리포터 특별전 개막</p></div>
+            <div class="x"><b>12.31</b><p>끝: 샤넬 · 더현대 빌리지 · 신세계 마켓</p></div>
+            <div class="x"><b>1.3</b><p>끝: 롯데타운 크리스마스 마켓</p></div>
+            <div class="x"><b>1.10</b><p>끝: 광화문 마켓 · 치이카와 클리닉</p></div>
+          </div>
+          <div class="ddvs push"><div class="q">이번 연말, <i class="du">누구랑</i> 갈래?</div><div class="r">${ICON.send}<div><b>같이 갈 사람한테 보내서 코스 정하기</b><span>저장해두면 갈 때 기간·예약 다시 안 찾아봐도 돼요</span></div></div></div>` },
+      ],
+      caption: `12월 서울 연말 팝업 지도, 11곳 한 장에 🎄
+
+성수·여의도·잠실·명동·광화문, 지역별로 묶었어요. 기간이랑 예약 필요한지까지 같이 적었어요.
+
+📍 성수: 해리포터 호그와트 특별전(12.17 개막), 샤넬 홀리데이 팝업(~12.31), SKT 화이트 보물트리(~1.24)
+📍 여의도 더현대: 크리스마스 빌리지(~12.31), 치이카와 클리닉(~1.10, 100% 사전예약)
+📍 잠실·명동: 롯데타운 크리스마스 마켓(~1.3), 신세계스퀘어 영상(~1.31), 롯데타운 라이트, 신세계 홀리데이 마켓(~12.31)
+📍 광화문·청계천: 광화문 마켓(12.11~1.10), 서울빛초롱축제(12.11~1.31)
+
+이번 연말 누구랑 갈래? 같이 갈 사람한테 보내서 코스 정해보세요.
+저장해두면 갈 때 기간·예약 다시 안 찾아봐도 돼요.
+
+* 운영 시간과 예약은 현장 사정에 따라 바뀔 수 있어요. 가기 전에 각 공식 채널에서 확인하세요.
+출처: 서울관광재단 발표(아주경제·이뉴스투데이), 신세계백화점 뉴스룸, 롯데월드타워·롯데백화점 공지, 한스경제, 넥스트데일리, 이코노미스트, ZDNet Korea
+
+#연말팝업 #크리스마스마켓 #성수팝업 #광화문마켓 #서울데이트`,
+      checks: ['표지는 직접 그린 서울 지도 일러스트예요(사진 없음). 핀 위치는 대략적인 위치예요.', '해리포터 특별전 가격(성인 35,000원)과 예매처(NOL 티켓·카카오 예약하기)는 블로그 정리 기준이에요. 올리기 전 공식 예매처에서 확인하세요. 얼리버드 가격은 자료마다 달라서 뺐어요.', '더현대 크리스마스 빌리지 예약 차수는 자료마다 달라서 \'더현대Hi 앱 예약 + 현장 웨이팅\'까지만 적었어요. \'오픈 30분 만에 마감\'은 작년 1차 예약 기준(ZDNet)이에요.', '롯데타운 라이트는 12.1 점등까지만 확인됐고 운영 시간은 못 찾아서 비웠어요.', '태연 팝업(12.1~7)은 이미 끝나서 뺐어요. 올리브영·UGG 성수 팝업은 블로그에만 나와서 뺐어요.', '샤넬 예약은 카카오톡 채널 사전예약 + 현장 등록 가능(복수 기사) 기준이에요.'],
+      sources: [['아주경제 · 서울빛초롱축제·광화문 마켓 11일 동시 개최 (2026.12.4)', 'https://www.ajunews.com/view/20261204093918902'], ['이뉴스투데이 · 빛초롱축제·광화문 마켓 동시 개막', 'http://www.enewstoday.co.kr/news/articleView.html?idxno=2500639'], ['신세계그룹 뉴스룸 · 신세계스퀘어 크리스마스 영상 6일 공개', 'https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/'], ['더퍼블릭 · 신세계 홀리데이 마켓 확대', 'https://www.thepublic.kr/news/articleView.html?idxno=325162'], ['롯데월드타워 이벤트', 'https://www.lwt.co.kr/ko/event/all.do?category=all'], ['ZDNet Korea · 백화점 3사 연말 볼거리 경쟁 (2026.10.26)', 'https://zdnet.co.kr/view/?no=20261026162911'], ['한스경제 · 성수동고릴라 12월 성수 팝업 (2026.11.30)', 'http://www.hansbiz.co.kr/news/articleView.html?idxno=888626'], ['넥스트데일리 · 샤넬 21일부터 성수동 홀리데이 팝업', 'https://www.nextdaily.co.kr/news/articleView.html?idxno=255175'], ['이코노미스트 · SKT T팩토리 성수 화이트 보물트리', 'https://economist.co.kr/article/view/ecn202611200029'], ['팝가 · 치이카와 클리닉 더현대 서울', 'https://popga.co.kr/content/magazine/587'], ['더현대 서울 크리스마스 빌리지', 'https://hi.thehyundai.com/contents/780956'], ['make2t · 해리포터 호그와트 특별전 예매 (블로그)', 'https://www.make2t.kr/2026/10/harry-potter-hogwarts-exhibition-booking.html']],
+    },
   ];
 
   /* cover photos: official brand/label images (market, AI song, cake) and CC0 / CC BY photos (hiking, waffle, boong). See photos/CREDITS.md */
