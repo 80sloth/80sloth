@@ -58,4 +58,4 @@
 ### popmap reel v2 추가
 - disney.jpg — 디즈니 스타라이트 빌리지 공식 포스터 (사진=다날, 싱글리스트 2026.12) https://www.slist.kr/news/articleView.html?idxno=788263
 - gpt.jpg — 챗GPT 팝업 '닷생본부' 로고 (오픈AI 제공, 연합뉴스 경유) https://www.koreancenter.or.kr/news/articleView.html?idxno=1450318
-- kyk.jpg — 신인감독 김연경2 팝업 공식 포스터 (사진=팬엔터테인먼트, 톱스타뉴스) https://www.topstarnews.net/news/articleView.html?idxno=16281270
+- stranger.jpg — Stranger Things 로고, Wikimedia Commons 'Stranger_Things_logo.png' (Public domain) https://commons.wikimedia.org/wiki/File:Stranger_Things_logo.png
