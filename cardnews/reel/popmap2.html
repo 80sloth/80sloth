@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>연말 팝업 지도 릴스 v2</title>
+<style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#E4E9EF;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(#D9E2EC,#ECEFF2 40%)}
+#persp{position:absolute;inset:0;perspective:1500px;perspective-origin:540px 900px}
+#world{position:absolute;left:-760px;top:-900px;width:2600px;height:3600px;transform-origin:1300px 1800px;transform-style:preserve-3d}
+#wl{position:absolute;left:0;top:0;width:2600px;height:3600px;transform-style:preserve-3d}
+#world svg{position:absolute;left:0;top:0}
+.bb{position:absolute;width:0;height:0;transform-origin:0 0}
+.bb > div{transform-style:preserve-3d;position:absolute;left:0;bottom:0;transform-origin:0 100%;white-space:nowrap}
+.gu > div{font-size:34px;font-weight:780;color:#6A6780;letter-spacing:-.03em;transform:translateX(-50%);-webkit-text-stroke:8px #F6F4EF;paint-order:stroke}
+.dg > div{font-size:25px;font-weight:640;color:#77747F;letter-spacing:-.03em;-webkit-text-stroke:7px #FAF9F6;paint-order:stroke}
+.rv > div{font-size:34px;font-weight:780;color:#4C86C6;letter-spacing:.45em}
+.pin > div{width:84px;height:0}
+.pin .pv{position:absolute;left:-42px;bottom:0;width:84px;height:106px;transform-origin:50% 100%}
+.pin svg{width:84px;height:106px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.25))}
+.pin .t{position:absolute;left:42px;bottom:118px;transform:translateX(-50%);background:#fff;border-radius:44px;padding:12px 26px;font-size:38px;font-weight:860;letter-spacing:-.045em;color:#16161C;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.pin .t b{color:#FF4B2B;margin-left:10px}
+.pin .sh{position:absolute;left:-30px;bottom:-12px;width:60px;height:24px;border-radius:50%;background:rgba(0,0,0,.22);filter:blur(4px)}
+.pin .ring{position:absolute;left:-90px;bottom:-90px;width:180px;height:180px;border-radius:50%;border:6px solid #FF4B2B}
+.anchor{position:absolute;width:2px;height:2px}
+#ov{position:absolute;inset:0}
+.anc{position:absolute;width:2px;height:2px;margin:-1px 0 0 -1px}
+#haze{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(226,233,241,1) 0%,rgba(226,233,241,.85) 14%,rgba(226,233,241,0) 46%)}
+#dof{position:absolute;left:0;right:0;top:0;height:900px;pointer-events:none;backdrop-filter:blur(7px);-webkit-mask-image:linear-gradient(#000 20%,transparent 100%);mask-image:linear-gradient(#000 20%,transparent 100%)}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 58%,rgba(15,15,25,.28) 100%)}
+#top{position:absolute;left:64px;right:64px;top:170px}
+#top .kick{display:inline-flex;align-items:center;gap:12px;background:#16161C;color:#fff;font-size:30px;font-weight:760;padding:12px 24px;border-radius:44px;letter-spacing:-.02em}
+#top .kick i{width:14px;height:14px;border-radius:50%;background:#FF4B2B}
+#top h1{margin-top:22px;font-size:112px;line-height:1.02;font-weight:900;letter-spacing:-.065em;color:#16161C;-webkit-text-stroke:18px #EEF1F4;paint-order:stroke}
+#top h1 em{font-style:normal;color:#FF4B2B}
+/* spot layer */
+#spot{position:absolute;inset:0;overflow:hidden;background:#0E0E14}
+#spot .sc{position:absolute;inset:0}
+#spot .bg{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:blur(46px) saturate(1.3) brightness(.55);transform:scale(1.15)}
+#spot .ph{position:absolute;left:60px;top:330px;width:960px;height:720px;border-radius:34px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#spot .ph img{width:100%;height:100%;object-fit:cover;display:block}
+#spot .tx{position:absolute;left:72px;right:72px;top:1100px;color:#fff}
+#spot .dt{display:inline-block;font-family:"Anton";font-size:54px;line-height:1;background:#FF4B2B;color:#fff;padding:12px 22px 10px;border-radius:14px;letter-spacing:.01em}
+#spot .nm{font-size:84px;font-weight:900;letter-spacing:-.06em;line-height:1.08;margin-top:24px}
+#spot .wh{font-size:36px;font-weight:600;color:#D4D2DC;letter-spacing:-.03em;margin-top:14px}
+#spot .tg{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
+#spot .tg span{font-size:32px;font-weight:760;padding:10px 24px;border-radius:40px;background:rgba(255,255,255,.16);color:#fff;letter-spacing:-.03em}
+#spot .tg .ok{background:#1FAE66}
+#spot .tg .ry{background:#FF4B2B}
+#spot .tg .nw{background:#FFD25E;color:#3A2A00}
+#chip{position:absolute;left:64px;top:170px;display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.96);color:#16161C;border-radius:60px;padding:16px 32px 16px 24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#chip .n{font-family:"Anton";font-size:42px;color:#FF4B2B;line-height:1}
+#chip b{font-size:48px;font-weight:880;letter-spacing:-.05em;line-height:1.1}
+#chip small{font-size:32px;font-weight:700;color:#8A8796;letter-spacing:-.02em}
+#outro{position:absolute;left:50px;right:50px;top:1010px;background:#16161C;color:#fff;border-radius:38px;padding:46px 50px;box-shadow:0 24px 60px rgba(0,0,0,.32)}
+#outro .k{font-size:30px;font-weight:700;color:#FF8A70;letter-spacing:-.02em}
+#outro h2{font-size:70px;font-weight:900;letter-spacing:-.06em;line-height:1.1;margin-top:10px}
+#outro .rw{display:grid;grid-template-columns:140px 1fr;gap:0 20px;align-items:baseline;padding:16px 0;border-top:2px solid #2E2D38;font-size:33px;font-weight:720;letter-spacing:-.04em}
+#outro .rw:first-of-type{margin-top:24px}
+#outro .rw b{font-family:"Anton";font-size:44px;font-weight:400;color:#FF4B2B}
+#outro .cta{margin-top:26px;background:#FF4B2B;border-radius:26px;padding:26px 32px;font-size:42px;font-weight:880;letter-spacing:-.05em;line-height:1.2}
+#outro .cta small{display:block;font-size:28px;font-weight:620;opacity:.92;margin-top:6px}
+#credit{position:absolute;right:64px;top:118px;font-size:19px;color:#8E8B98}
+</style></head>
+<body><div id="stage">
+<div id="persp"><div id="world">
+  <svg width="2600" height="3600"><rect width="2600" height="3600" fill="#E9E6DF"/><g id="cam"></g></svg>
+  <div id="wl"></div>
+</div></div>
+<div id="ov"></div><div id="dof"></div><div id="haze"></div><div id="vig"></div>
+<div id="top"><span class="kick"><i></i>12월 서울 · 연말 팝업 11곳</span><h1>연말 팝업<br><em>지도</em> 한 번에</h1></div>
+<div id="spot"><div class="sc" id="scA"></div><div class="sc" id="scB"></div></div>
+<div id="chip"><span class="n">01</span><b>성수</b><small>1/3</small></div>
+<div id="outro"><div class="k">놓치기 전에 저장</div><h2>날짜만 기억하세요</h2>
+  <div class="rw"><b>12.11</b><span>광화문 마켓 · 서울빛초롱 개막</span></div>
+  <div class="rw"><b>12.17</b><span>해리포터 특별전 개막</span></div>
+  <div class="rw"><b>12.31</b><span>끝: 샤넬 · 더현대 빌리지 · 신세계 마켓</span></div>
+  <div class="rw"><b>1.3</b><span>끝: 롯데타운 크리스마스 마켓</span></div>
+  <div class="rw"><b>1.10</b><span>끝: 광화문 마켓 · 치이카와 클리닉</span></div>
+  <div class="cta">이번 연말, 누구랑 갈래?<small>같이 갈 사람한테 보내서 코스 정하기</small></div></div>
+<div id="credit">지도: 통계청 행정구역 경계 · 사진: 각 브랜드·언론 제공</div>
+</div>
+<script src="popmap_geo.js"></script>
+<script>
+const GEO = window.GEO, W = 1080, OX = 1300, OY = 1800;
+const $ = (s) => document.querySelector(s);
+const ZONES = [
+  { k: 'seongsu', name: '성수', z: 3.6, br: -16, spots: [
+    ['hp', '12.17 ~ 27.6.20', '해리포터<br>호그와트 특별전', '더서울라이티움 · 10:00~19:00', [['ry', '예매'], ['', '성인 35,000원']]],
+    ['chanel', '~ 12.31', '샤넬<br>홀리데이 팝업', '성수이로7가길 9 · 11:00~20:00', [['ok', '현장 등록 가능'], ['', '카톡 채널 예약']]],
+    ['skt', '~ 1.24', 'SKT<br>화이트 보물트리', 'T팩토리 성수 야외 마당', [['ok', '무료 · 바로 입장']]]] },
+  { k: 'jamsil', name: '잠실', z: 3.4, br: 14, spots: [
+    ['market', '~ 1.3', '롯데타운<br>크리스마스 마켓', '잠실 월드파크 · 11:30~22:00', [['ok', '무료 · 현장 대기'], ['', '패스트패스 15,000원']]]] },
+  { k: 'yeouido', name: '여의도', z: 3.6, br: -22, spots: [
+    ['hvil', '~ 12.31', '더현대<br>크리스마스 빌리지', '더현대 서울 5층 · 1980년대 뉴욕 거리', [['ry', '앱 예약'], ['ok', '현장 웨이팅']]],
+    ['chii', '~ 1.10', '치이카와<br>클리닉', '더현대 서울 5층 웨이브 서울', [['ry', '100% 사전예약'], ['', '팝콘D플레이']]]] },
+  { k: 'myeong', name: '명동', z: 4.4, br: 10, spots: [
+    ['ssg', '~ 1.31', '신세계스퀘어<br>크리스마스 영상', '신세계 본점 외벽 · 매일 17:00~24:00', [['ok', '무료'], ['', '홀리데이 마켓 ~12.31']]],
+    ['lotl', '12.1 ~', '롯데타운<br>라이트', '롯데백화점 본점 영플라자 외벽', [['ok', '무료'], ['nw', '올해 처음']]]] },
+  { k: 'gwang', name: '광화문', z: 4.2, br: -6, spots: [
+    ['gwm', '12.11 ~ 1.10', '광화문<br>마켓', '광화문광장 남측 · 세종로공원', [['ok', '무료'], ['nw', '12.11 개막']]],
+    ['lantern', '12.11 ~ 1.31', '서울<br>빛초롱축제', '청계광장 ~ 삼일교', [['ok', '무료'], ['nw', '역대 최장 52일']]]] },
+];
+const PL = { seongsu: ['성수', 3], jamsil: ['잠실', 1], yeouido: ['여의도', 2], myeong: ['명동', 2], gwang: ['광화문', 2] };
+
+/* ---------- map ---------- */
+const NS = 'http://www.w3.org/2000/svg', cam = $('#cam');
+const add = (tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); cam.appendChild(e); return e; };
+const GU = GEO.gu.join(''), DG = GEO.dong.join('');
+add('path', { d: GU, fill: '#F7F5F0' });
+add('path', { d: GEO.park, fill: '#CBE6BC' });
+const r1 = add('path', { d: DG, fill: 'none', stroke: '#D9D2C4', 'stroke-linejoin': 'round' });
+const r2 = add('path', { d: DG, fill: 'none', stroke: '#FFFFFF', 'stroke-linejoin': 'round' });
+add('path', { d: GEO.river, fill: '#A6D0F2' });
+const rb = add('path', { d: GEO.river, fill: 'none', stroke: '#8BBEEA' });
+const gb = add('path', { d: GU, fill: 'none', stroke: '#B5ADD0', 'stroke-dasharray': '10 7' });
+
+const wl = $('#wl');
+const ov = $('#ov'); const ALL = [];
+const bb = (cls, html, x, y) => { const e = document.createElement('div'); e.className = 'anc'; wl.appendChild(e); const v = document.createElement('div'); v.className = 'bb ' + cls; v.innerHTML = `<div>${html}</div>`; ov.appendChild(v); const o = { e, v, in: v.firstChild, x, y }; ALL.push(o); return o; };
+const guL = GEO.gul.map(([n, x, y]) => bb('gu', n, x, y));
+const dgL = GEO.dongl.filter((d) => d[3] > 14).map(([n, x, y]) => bb('dg', n, x, y));
+const rvL = [bb('rv', '한강', 175, 92), bb('rv', '한강', -300, 42), bb('rv', '한강', 520, 120)];
+const PINS = Object.entries(GEO.pins).map(([k, [x, y]]) => {
+  const o = bb('pin', `<div class="ring"></div><div class="sh"></div><div class="pv"><svg viewBox="0 0 84 106"><path d="M42 104C25 82 5 64 5 40a37 37 0 0 1 74 0c0 24-20 42-37 64z" fill="#FF4B2B" stroke="#fff" stroke-width="5"/><circle cx="42" cy="40" r="13" fill="#fff"/></svg><div class="t"></div></div>`, x, y);
+  o.k = k; o.pv = o.v.querySelector('.pv'); o.t = o.v.querySelector('.t'); o.ring = o.v.querySelector('.ring'); o.sh = o.v.querySelector('.sh'); o.an = o.e;
+  return o;
+});
+
+/* ---------- maths ---------- */
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const eIn = (t) => t * t * t, eOut = (t) => 1 - Math.pow(1 - t, 3);
+const eOutQ = (t) => 1 - Math.pow(1 - t, 5);
+const back = (t) => { const c = 2.2; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+function zoomInterp(p0, p1) {
+  const rho = 1.5, r2 = rho * rho, r4 = r2 * r2;
+  const [ux0, uy0, w0] = p0, [ux1, uy1, w1] = p1, dx = ux1 - ux0, dy = uy1 - uy0, d2 = dx * dx + dy * dy;
+  if (d2 < 1e-6) { const S = Math.log(w1 / w0) / rho; return (t) => [ux0 + t * dx, uy0 + t * dy, w0 * Math.exp(rho * t * S)]; }
+  const d1 = Math.sqrt(d2), b0 = (w1 * w1 - w0 * w0 + r4 * d2) / (2 * w0 * r2 * d1), b1 = (w1 * w1 - w0 * w0 - r4 * d2) / (2 * w1 * r2 * d1);
+  const q0 = Math.log(Math.sqrt(b0 * b0 + 1) - b0), q1 = Math.log(Math.sqrt(b1 * b1 + 1) - b1), S = (q1 - q0) / rho;
+  return (t) => { const s = t * S, c0 = Math.cosh(q0), u = w0 / (r2 * d1) * (c0 * Math.tanh(rho * s + q0) - Math.sinh(q0)); return [ux0 + u * dx, uy0 + u * dy, w0 * c0 / Math.cosh(rho * s + q0)]; };
+}
+const pitchFor = (z) => clamp(6 + 22 * Math.log2(z / 0.62), 0, 56);
+
+/* ---------- timeline ---------- */
+const INTRO = 2.6, FLY = 2.0, DIVE = 0.95, SPOT = 2.05, XF = 0.45, EXIT = 0.7;
+const OVER = { x: 30, y: -40, z: 0.64, p: 0, b: 0 }, OVEND = { x: 30, y: -10, z: 0.58, p: 0, b: 0 };
+const segs = []; let t0 = INTRO, prev = { ...OVER, z: OVER.z * 1.05 };
+ZONES.forEach((zn, i) => {
+  const [px, py] = GEO.pins[zn.k];
+  const s = { i, zn, px, py, from: prev, a: t0 };
+  s.arr = t0 + FLY; s.open = s.arr + DIVE * 0.45; s.full = s.arr + DIVE; s.close = s.full + zn.spots.length * SPOT; s.end = s.close + EXIT;
+  s.f = zoomInterp([prev.x, prev.y, W / prev.z], [px, py, W / zn.z]);
+  segs.push(s); prev = { x: px, y: py, z: zn.z, p: pitchFor(zn.z), b: zn.br }; t0 = s.end;
+});
+const OUT_A = t0, OUT_B = t0 + FLY * 1.05, END = OUT_B + 4.4;
+const outF = zoomInterp([prev.x, prev.y, W / prev.z], [OVEND.x, OVEND.y, W / OVEND.z]);
+window.DURATION = END;
+
+function camAt(t) {
+  if (t < INTRO) { const e = ease(clamp(t / INTRO)); return { x: OVER.x, y: OVER.y, z: OVER.z * (1 + 0.05 * e), p: 4 * e, b: -3 * e, mode: 'intro' }; }
+  for (const s of segs) {
+    if (t >= s.end) continue;
+    if (t < s.arr) { // flight: rise, travel, descend (van Wijk) with pitch tied to altitude
+      const u = ease(clamp((t - s.a) / FLY)), [x, y, w] = s.f(u), z = W / w;
+      return { x, y, z, p: pitchFor(z), b: lerp(s.from.b || 0, s.zn.br, ease(clamp((t - s.a) / FLY))), mode: 'fly', s };
+    }
+    if (t < s.close) { // dive into the pin, then keep a slow push while photos show
+      const d = clamp((t - s.arr) / DIVE), dz = 1 + 1.9 * eIn(d) + 0.15 * clamp((t - s.full) / (s.close - s.full));
+      return { x: s.px, y: s.py, z: s.zn.z * dz, p: lerp(pitchFor(s.zn.z), 62, eIn(d)), b: s.zn.br + 6 * eIn(d), mode: 'dive', s, d };
+    }
+    const e = eOut(clamp((t - s.close) / EXIT)); // pull back out of the pin
+    return { x: s.px, y: s.py, z: s.zn.z * lerp(3.05, 1, e), p: lerp(62, pitchFor(s.zn.z), e), b: s.zn.br + 6 * (1 - e), mode: 'exit', s, e };
+  }
+  if (t < OUT_B) { const u = ease(clamp((t - OUT_A) / (OUT_B - OUT_A))), [x, y, w] = outF(u), z = W / w; return { x, y, z, p: pitchFor(z) * (1 - u), b: lerp(prev.b, 0, u), mode: 'out' }; }
+  return { x: OVEND.x, y: OVEND.y, z: OVEND.z * (1 + 0.03 * clamp((t - OUT_B) / 4)), p: 0, b: 0, mode: 'end' };
+}
+
+/* ---------- spot layer ---------- */
+const scA = $('#scA'), scB = $('#scB');
+const spotHTML = ([img, dt, nm, wh, tg]) => `<div class="bg" style="background-image:url(../photos/popmap/big/${img}.jpg)"></div><div class="ph"><img src="../photos/popmap/big/${img}.jpg"></div><div class="tx"><span class="dt">${dt}</span><div class="nm">${nm}</div><div class="wh">${wh}</div><div class="tg">${tg.map(([k, v]) => `<span class="${k}">${v}</span>`).join('')}</div></div>`;
+let cacheA = '', cacheB = '';
+const setSc = (el, spot, which) => { const key = spot[0]; if (which === 'A' ? cacheA !== key : cacheB !== key) { el.innerHTML = spotHTML(spot); if (which === 'A') cacheA = key; else cacheB = key; } };
+
+window.render = function (t) {
+  const c = camAt(t);
+  // camera: zoom inside svg (crisp), tilt + rotate in CSS 3D
+  const tx = OX - c.x * c.z, ty = OY - c.y * c.z;
+  cam.setAttribute('transform', `translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${c.z.toFixed(5)})`);
+  const sw = 1 / c.z;
+  r1.setAttribute('stroke-width', (Math.min(9, 3 + c.z * 1.6) * sw).toFixed(4)); r2.setAttribute('stroke-width', (Math.min(6, 1.6 + c.z * 1.1) * sw).toFixed(4));
+  rb.setAttribute('stroke-width', (2 * sw).toFixed(4)); gb.setAttribute('stroke-width', (2.6 * sw).toFixed(4)); gb.setAttribute('stroke-dasharray', `${10 * sw} ${7 * sw}`);
+  $('#world').style.transform = `rotateX(${c.p.toFixed(3)}deg) rotateZ(${c.b.toFixed(3)}deg)`;
+  const bill = '';
+  const place = (o) => { o.e.style.left = (OX + (o.x - c.x) * c.z).toFixed(1) + 'px'; o.e.style.top = (OY + (o.y - c.y) * c.z).toFixed(1) + 'px'; };
+  const guO = clamp((2.0 - c.z) / 0.7), dgO = clamp((c.z - 2.0) / 0.9);
+  guL.forEach((o) => { place(o); o.in.style.transform = bill + ' translateX(-50%)'; o.v.style.opacity = guO; o.v.style.display = guO > 0 ? '' : 'none'; });
+  dgL.forEach((o) => { const dx = (o.x - c.x) * c.z, dy = (o.y - c.y) * c.z; const on = dgO > 0 && Math.abs(dx) < 800 && dy > -1500 && dy < 700; o.v.style.display = on ? '' : 'none'; place(o); if (on) { o.in.style.transform = 'translateX(-50%)'; o.v.style.opacity = dgO; } });
+  rvL.forEach((o) => { place(o); o.in.style.transform = bill + ' translateX(-50%)'; o.v.style.opacity = clamp(1.3 - Math.abs(Math.log2(c.z / 1.2)) / 1.4, 0.3, 1); o.in.style.fontSize = (26 + 9 * Math.min(c.z, 2)) + 'px'; });
+  $('#haze').style.opacity = clamp(c.p / 45); $('#dof').style.opacity = clamp((c.p - 15) / 35);
+  // pins
+  const act = c.s ? c.s.zn.k : null, wide = c.mode === 'intro' || c.mode === 'out' || c.mode === 'end';
+  PINS.forEach((o, i) => {
+    place(o);
+    const drop = clamp((t - 0.45 - i * 0.16) / 0.55);
+    const isA = o.k === act && (c.mode !== 'fly' || t > c.s.arr - 0.5);
+    const sc = (drop < 1 ? back(drop) : 1) * (isA ? 1.3 : 1) * (wide ? 1 : 0.85) * (isA && c.mode === 'dive' ? 1 + 1.2 * eIn(c.d) : 1) * (isA && c.mode === 'exit' ? 1 + 1.2 * (1 - c.e) : 1);
+    o.pv.style.transform = `${bill} translateY(${(1 - eOut(drop)) * -160}px) scale(${sc})`;
+    o.pv.style.opacity = drop > 0 ? 1 : 0; o.sh.style.opacity = drop;
+    const L = wide && o.k === 'gwang' ? ['광화문·명동', 4] : PL[o.k];
+    o.t.innerHTML = `${L[0]}<b>${L[1]}</b>`;
+    o.t.style.opacity = wide ? (o.k === 'myeong' ? 0 : drop) : (isA ? 1 : 0);
+    const rp = isA && c.mode !== 'fly' ? ((t - c.s.arr) % 1.0) / 1.0 : (c.mode === 'end' ? ((t - OUT_B + i * 0.25) % 1.5) / 1.5 : -1);
+    o.ring.style.opacity = rp >= 0 ? (1 - rp) * 0.85 : 0; o.ring.style.transform = `scale(${0.25 + rp * 1.5})`;
+  });
+  // project 3D anchors to the 2D overlay (perspective-correct scale)
+  const rects = ALL.map((o) => o.e.getBoundingClientRect());
+  ALL.forEach((o, i) => { const r = rects[i], k = clamp(r.width / 2, 0.55, 1.7); o.v.style.left = (r.left + r.width / 2).toFixed(1) + 'px'; o.v.style.top = (r.top + r.height / 2).toFixed(1) + 'px'; o.v.style.transform = `scale(${k.toFixed(3)})`; });
+  // title
+  const ti = clamp(t / 0.55), to = clamp((t - (INTRO - 0.35)) / 0.4);
+  $('#top').style.opacity = ti * (1 - to); $('#top').style.transform = `translateY(${(1 - eOut(ti)) * -40 - eOut(to) * 80}px)`;
+  // spot portal
+  const sp = $('#spot'), chip = $('#chip');
+  if (c.s && (c.mode === 'dive' || c.mode === 'exit') && t >= c.s.open) {
+    const s = c.s, n = s.zn.spots.length, rc = o2 => o2;
+    const pr = PINS.find((o) => o.k === s.zn.k).an.getBoundingClientRect();
+    const px = pr.left + pr.width / 2, py = pr.top - 60;
+    let r;
+    if (t < s.close) r = 2300 * eIn(clamp((t - s.open) / (s.full - s.open + 0.25)));
+    else r = 2300 * (1 - eOut(clamp((t - s.close) / (EXIT * 0.8))));
+    sp.style.display = r > 1 ? '' : 'none';
+    sp.style.clipPath = `circle(${r.toFixed(1)}px at ${px.toFixed(1)}px ${py.toFixed(1)}px)`;
+    // which spot + crossfade (push-through)
+    const h = clamp(t - s.full, 0, 1e9), j = Math.min(n - 1, Math.floor(h / SPOT)), local = h - j * SPOT;
+    setSc(scA, s.zn.spots[j], 'A');
+    const enter = t < s.full + 0.6 ? clamp((t - s.open) / (s.full - s.open + 0.6)) : 1;
+    const kb = 1 + 0.06 * clamp(local / SPOT);
+    let aS = (1.35 - 0.35 * eOutQ(enter)) * kb, aO = 1, aBl = (1 - eOutQ(enter)) * 14;
+    const nextIn = j < n - 1 ? clamp((local - (SPOT - XF)) / XF) : 0;
+    if (nextIn > 0) { setSc(scB, s.zn.spots[j + 1], 'B'); aS *= 1 + 0.35 * eIn(nextIn); aO = 1 - eIn(nextIn); aBl = 16 * eIn(nextIn); const bS = 0.78 + 0.22 * eOutQ(nextIn); scB.style.display = ''; scB.style.opacity = eOut(nextIn); scB.style.transform = `scale(${bS})`; scB.style.filter = `blur(${((1 - eOutQ(nextIn)) * 10).toFixed(1)}px)`; }
+    else scB.style.display = 'none';
+    scA.style.opacity = aO; scA.style.transform = `scale(${aS.toFixed(4)})`; scA.style.filter = aBl > 0.3 ? `blur(${aBl.toFixed(1)}px)` : 'none';
+    // text rises in after the photo lands
+    const ti2 = eOut(clamp((local - 0.25) / 0.45));
+    const tx2 = scA.querySelector('.tx'); if (tx2) { tx2.style.opacity = ti2; tx2.style.transform = `translateY(${(1 - ti2) * 50}px)`; }
+    chip.style.opacity = clamp((t - s.open) / 0.4) * (1 - clamp((t - s.close) / 0.3));
+    chip.querySelector('.n').textContent = String(s.i + 1).padStart(2, '0'); chip.querySelector('b').textContent = s.zn.name;
+    chip.querySelector('small').textContent = `${Math.min(n, (nextIn > 0.5 ? j + 2 : j + 1))}/${n}`;
+  } else { sp.style.display = 'none'; chip.style.opacity = 0; }
+  // outro
+  const oi = eOut(clamp((t - OUT_B + 0.15) / 0.55)), ol = $('#outro');
+  ol.style.opacity = oi; ol.style.transform = `translateY(${(1 - oi) * 140}px)`;
+  [...ol.querySelectorAll('.rw,.cta')].forEach((r, j) => { const a = eOut(clamp((t - OUT_B - 0.15 - j * 0.2) / 0.35)); r.style.opacity = a; r.style.transform = `translateX(${(1 - a) * 46}px)`; });
+  $('#credit').style.opacity = c.mode === 'end' ? oi : 0;
+};
+window.render(0);
+</script>
+</body></html>
