@@ -148,16 +148,16 @@ r,.r{color:#FF4040;font-style:normal}
 const SRC='../out/reel/ssrc/';
 // clip sequences: [folder, frames]
 const SEQ={
-  hook:[['h1',54],['h2',49]],
-  s1:[['ob',123]],
-  s2:[['mk',205]],
+  hook:[['h1',54],['h2',67]],
+  s1:[['ob',144]],
+  s2:[['mk',244]],
   s4:[['ct',230]],
   s5:[['lf',265]]
 };
 const FPS=30;
 // scene windows
-const T={hook:[0,3.4],s1:[3.4,7.5],s2:[7.5,14.3],s3:[14.3,22.6],s4:[22.6,30.2],s5:[30.2,39.0],s6:[39.0,48.5]};
-window.DURATION=48.5;
+const T={hook:[0,4.0],s1:[4.0,8.75],s2:[8.75,16.8],s3:[16.8,26.1],s4:[26.1,33.7],s5:[33.7,39.9],s6:[39.9,49.4]};
+window.DURATION=49.4;
 const $=s=>document.querySelector(s);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const eo=x=>1-Math.pow(1-cl(x),3);
@@ -186,14 +186,14 @@ window.render=async function(t){
   const P=[];
   for(const[k,[a,b]]of Object.entries(T)){const el=$('#'+k);const on=t>=a&&t<b;el.style.opacity=on?1:0;el.style.display=on?'block':'none'}
   // progress (chapters s1..s6 grouped into 5)
-  const segs=[[3.4,7.5],[7.5,14.3],[14.3,22.6],[22.6,30.2],[30.2,48.5]];
-  $('#prog').style.opacity=t>=3.4?1:0;
+  const segs=[[4.0,8.75],[8.75,16.8],[16.8,26.1],[26.1,33.7],[33.7,49.4]];
+  $('#prog').style.opacity=t>=T.s1[0]?1:0;
   document.querySelectorAll('#prog i').forEach((e,i)=>e.style.width=cl((t-segs[i][0])/(segs[i][1]-segs[i][0]))*100+'%');
-  $('#brand').style.opacity=t<3.4?0:1;
+  $('#brand').style.opacity=t<T.s1[0]?0:1;
   // HOOK
   if(t<T.hook[1]){
     P.push(setImg($('#hv'),frameOf(SEQ.hook,t)));
-    const cut=t<1.8?t:t-1.8;
+    const cut=t<1.8?t:(t-1.8)*0.75;
     $('#hv').style.transform=`scale(${1.12-0.06*eo(cut/1.6)})`;
     $('#hv').style.filter=`brightness(${1+Math.max(0,1-cut/.12)*0.8})`;
     const l1=$('#hook .l1'),l2=$('#hook .l2');
@@ -204,16 +204,16 @@ window.render=async function(t){
     $('#hook .tag').style.opacity=ramp(t,.05,.25);$('#htag').textContent=t<1.8?'실제 영상 · NASA 촬영 스타십 발사':'일론 머스크 · 다보스 포럼 2026 (WEF, CC BY 4.0)';
     // shake on stamp
     const sh=Math.max(0,1-(t-1.35)/.25)*(t>1.35?1:0);$('#stage').style.transform=`translate(${Math.sin(t*90)*14*sh}px,${Math.cos(t*77)*10*sh}px)`;
-    const ex=cl((t-3.15)/.25);$('#hook').style.opacity=1-ex;
+    const ex=cl((t-3.75)/.25);$('#hook').style.opacity=1-ex;
   } else $('#stage').style.transform='';
   // s1
   if(t>=T.s1[0]&&t<T.s1[1]){const lt=t-T.s1[0];P.push(setImg($('#v1'),frameOf(SEQ.s1,lt)));
     const c=$('#s1 .card');const p=eo(lt/.4);c.style.opacity=p;c.style.transform=`scale(${.9+.1*p})`;
     fadeUp($('#s1 .lbl'),lt,.2);fadeUp($('#s1 .cap'),lt,.35);
-    const sm=$('#s1 .cap small');sm.style.opacity=ramp(lt,1.7,.35);}
+    const sm=$('#s1 .cap small');sm.style.opacity=ramp(lt,2.2,.35);}
   // s2
   if(t>=T.s2[0]&&t<T.s2[1]){const lt=t-T.s2[0];P.push(setImg($('#v2'),frameOf(SEQ.s2,lt)));
-    chapterIn('#s2',lt);fadeUp($('#l2'),lt,.3);window_($('#c2a'),lt,.45,3.5);window_($('#c2b'),lt,3.55,99);}
+    chapterIn('#s2',lt);fadeUp($('#l2'),lt,.3);window_($('#c2a'),lt,.45,4.3);window_($('#c2b'),lt,4.35,99);}
   // s3 chart
   if(t>=T.s3[0]&&t<T.s3[1]){const lt=t-T.s3[0];
     const hd=$('#s3 .hd');const ph=eo(lt/.35);hd.style.opacity=ph;hd.style.transform=`translateX(${(1-ph)*-60}px)`;
@@ -223,7 +223,7 @@ window.render=async function(t){
     const pc=cl((lt-.4)/2.4);$('#pct').textContent='-'+Math.round(52*eo(pc))+'%';$('#ipo').setAttribute('opacity',cl((lt-2.6)/.4));
     const pb=eb((lt-2.7)/.3);$('#pct').style.transform=`scale(${lt>2.7?1+.18*(1-pb)+.0:1})`;$('#pct').style.opacity=ramp(lt,.3,.2);$('#pct').style.transformOrigin='0 50%';
     fadeUp($('#s3 .bigs'),lt,.8);
-    document.querySelectorAll('#s3 .st').forEach((e,i)=>{const a=3.2+i*1.1;const p=eb((lt-a)/.35);e.style.opacity=cl((lt-a)/.12);e.style.transform=`translateX(${(1-p)*120}px)`});
+    document.querySelectorAll('#s3 .st').forEach((e,i)=>{const a=4.6+i*1.0;const p=eb((lt-a)/.35);e.style.opacity=cl((lt-a)/.12);e.style.transform=`translateX(${(1-p)*120}px)`});
     $('#s3 .src').style.opacity=ramp(lt,3,.4);}
   // s4
   if(t>=T.s4[0]&&t<T.s4[1]){const lt=t-T.s4[0];P.push(setImg($('#v4'),frameOf(SEQ.s4,lt)));
@@ -231,7 +231,7 @@ window.render=async function(t){
     fadeUp($('#l4'),lt,.3);window_($('#c4a'),lt,.45,4.3);window_($('#c4b'),lt,4.35,99);}
   // s5
   if(t>=T.s5[0]&&t<T.s5[1]){const lt=t-T.s5[0];P.push(setImg($('#v5'),frameOf(SEQ.s5,lt)));
-    chapterIn('#s5',lt);fadeUp($('#l5'),lt,.3);window_($('#c5a'),lt,.45,4.6);window_($('#c5b'),lt,4.65,99);}
+    chapterIn('#s5',lt);fadeUp($('#l5'),lt,.3);window_($('#c5a'),lt,.45,3.0);window_($('#c5b'),lt,3.05,99);}
   // s6
   if(t>=T.s6[0]){const lt=t-T.s6[0];
     fadeUp($('#s6 .h1'),lt,0);fadeUp($('#s6 .h2'),lt,.12,.4,60);
