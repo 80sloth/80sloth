@@ -59,3 +59,5 @@
 - disney.jpg — 디즈니 스타라이트 빌리지 공식 포스터 (사진=다날, 싱글리스트 2026.12) https://www.slist.kr/news/articleView.html?idxno=788263
 - gpt.jpg — 챗GPT 팝업 '닷생본부' 로고 (오픈AI 제공, 연합뉴스 경유) https://www.koreancenter.or.kr/news/articleView.html?idxno=1450318
 - stranger.jpg — Stranger Things 로고, Wikimedia Commons 'Stranger_Things_logo.png' (Public domain) https://commons.wikimedia.org/wiki/File:Stranger_Things_logo.png
+- coex.jpg — 별마당도서관 'READ THE LIBRARY' 크리스마스 (사진=신세계프라퍼티, ZDNet Korea) https://zdnet.co.kr/view/?no=20261116104435
+- ganadi.jpg — 가나디 팝업 (2025년 5월, 사진=유지희 기자/한국경제, 자료 사진) https://www.hankyung.com/article/2025052046527
