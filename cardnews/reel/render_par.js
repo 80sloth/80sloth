@@ -1,9 +1,9 @@
-// node reel/render_par.js popmap2 [workers=4]  → 60fps frames rendered in parallel, tmix motion blur → out/reel/<id>.mp4
+// node reel/render_par.js popmap2 [workers=4] [fps=60]  → 60fps frames rendered in parallel, tmix motion blur → out/reel/<id>.mp4
 const { chromium } = require('playwright');
 const { spawnSync } = require('child_process');
 const path = require('path'); const fs = require('fs');
 (async () => {
-  const id = process.argv[2] || 'popmap2', N = +(process.argv[3] || 4), fps = 60;
+  const id = process.argv[2] || 'popmap2', N = +(process.argv[3] || 4), fps = +(process.argv[4] || 60);
   const outDir = path.join(__dirname, '..', 'out', 'reel'), fr = path.join(outDir, id + '_frames');
   fs.mkdirSync(fr, { recursive: true });
   const browser = await chromium.launch();
@@ -22,6 +22,6 @@ const path = require('path'); const fs = require('fs');
   }));
   await browser.close();
   const out = path.join(outDir, id + '.mp4');
-  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(fr, '%05d.jpg'), '-vf', 'tmix=frames=2,fps=30', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '20', '-movflags', '+faststart', out], { stdio: 'inherit' });
+  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(fr, '%05d.jpg'), ...(fps > 30 ? ['-vf', 'tmix=frames=2,fps=30'] : []), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '20', '-movflags', '+faststart', out], { stdio: 'inherit' });
   if (r.status === 0) { fs.rmSync(fr, { recursive: true }); console.log('✓', out, dur.toFixed(2) + 's'); } else console.log('ffmpeg failed');
 })();
