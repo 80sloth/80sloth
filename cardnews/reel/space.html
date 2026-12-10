@@ -65,7 +65,7 @@ y{color:#FFD43B;font-style:normal}
 <div id="grad"></div><div id="leak"></div>
 <div class="ov" id="o_hook"><div class="top"><span class="chip"><i></i>실제 영상 · NASA</span></div>
   <div class="big"><div class="l0">2026 SPACE</div><div class="l1">우주를 뒤집은</div><div class="l2">명장면 7</div></div>
-  <div class="pillh">마지막 장면은 소름 주의</div></div>
+  <div class="pillh">3번은 진짜 역대급</div></div>
 <div id="scenes"></div>
 <div id="endc"><div class="bg"></div><div class="tag">저장해 두고 보는</div><div class="h">2026 <span>우주 명장면</span> 7</div><div class="rows"></div>
   <div class="q">이 중에 몇 개 <em>알고 있었어요?</em></div><div class="bt"><div>우주 좋아하는 친구에게 공유</div><div>저장</div></div>
@@ -94,7 +94,7 @@ S.forEach(s=>{if(!s.num)return;const d=document.createElement('div');d.className
   d.innerHTML=`<div class="top"><span class="no">${String(s.num).padStart(2,'0')}<small>/${String(N).padStart(2,'0')}</small></span><span class="chip"><i></i>2026 우주 명장면</span></div>
   ${s.hud||''}<div class="cr">${s.credit}</div>
   <div class="btm"><div class="en">${s.en}</div><div class="ttl">${[...s.title].map(c=>`<span>${c===' '?'&nbsp;':c}</span>`).join('')}</div><div class="sub">${s.sub}</div>${s.pill?`<div class="pill">${s.pill}</div>`:''}</div>`;
-  $('#scenes').appendChild(d);});
+  $('#scenes').appendChild(d);const tt=d.querySelector('.ttl');if(s.title.length>6)tt.style.fontSize=Math.min(104,Math.floor(940/s.title.length*1.05))+'px';});
 $('#seg').innerHTML=S.filter(s=>s.num).map(()=>'<div><i></i></div>').join('');
 $('#endc .rows').innerHTML=S.filter(s=>s.num).map((s,i,a)=>`<div class="rw${i==a.length-1?' last':''}"><b>${s.num}</b><span>${s.title}</span><small>${s.short}</small></div>`).join('');
 window.render=async function(t){
@@ -108,7 +108,7 @@ window.render=async function(t){
   const kb=1.04+0.06*cl(ct/(s.t1-s.t0+TR));M.style.transform=`scale(${s.zoomOut?1.12-0.06*cl(ct/(s.t1-s.t0)):kb})`;
   const p=cl((t-(s.t1-TR))/TR);
   if(p>0&&nx&&nx.clips&&nx.id!=='end'){
-    const[rx,ry,rw]=s.rect||[620,1180,330];const rh=rw*16/9;
+    const[rx,ry,rw]=s.rect||[700,330,300];const rh=rw*16/9;
     P.push(setImg(Nn,frameOf(nx.clips,t-(s.t1-TR))));Nn.style.objectPosition=(nx.px||50)+'% 50%';
     const pop=eb(p/.3),z1=eio((p-.25)/.75),Z=Math.pow(1080/rw,z1);
     const cx=rx+rw/2,cy=ry+rh/2,tx=cx+(540-cx)*z1-Z*cx,ty=cy+(960-cy)*z1-Z*cy;
