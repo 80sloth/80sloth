@@ -68,6 +68,8 @@ r,.r{color:#FF4040;font-style:normal}
 .cta .bt div{font-size:34px;font-weight:800;letter-spacing:-.04em;padding:18px 30px;border-radius:50px;background:#111;color:#fff}
 .cta .bt div+div{background:#FF4040}
 #s6 .src{bottom:90px}
+#s6 .feed{position:absolute;left:0;right:0;top:1700px;text-align:center;opacity:0}
+#s6 .feed span{display:inline-block;background:#FFD43B;color:#111;font-size:44px;font-weight:900;letter-spacing:-.04em;padding:18px 40px;border-radius:60px;box-shadow:0 10px 40px rgba(255,212,59,.35)}
 #prog{position:absolute;left:40px;right:40px;top:60px;display:flex;gap:10px;opacity:0}
 #prog div{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden}
 #prog div i{display:block;height:100%;width:0;background:#fff}
@@ -143,6 +145,7 @@ r,.r{color:#FF4040;font-style:normal}
   </div>
   <div class="cta"><div class="q">당신이라면 지금<br><span class="y">줍줍?</span> 아니면 <r>탈출?</r></div>
     <div class="bt"><div>코인 하는 친구에게 공유</div><div>저장</div></div></div>
+  <div class="feed"><span>자세한 내용은 피드에서 확인하세요 👉</span></div>
   <div class="src">12월 11일 기준 보도 종합 · 투자 권유 아님</div>
 </div>
 
@@ -241,7 +244,8 @@ window.render=async function(t){
     fadeUp($('#s6 .h1'),lt,0);fadeUp($('#s6 .h2'),lt,.12,.4,60);
     document.querySelectorAll('#s6 .rw').forEach((e,i)=>{const a=.5+i*.32;const p=eo((lt-a)/.35);e.style.opacity=p;e.style.transform=`translateX(${(1-p)*-80}px)`});
     const cta=$('#s6 .cta');const pc=eb((lt-3.0)/.4);cta.style.opacity=cl((lt-3)/.15);cta.style.transform=`translateY(${(1-pc)*80}px) scale(${.92+.08*pc})`;
-    $('#s6 .src').style.opacity=ramp(lt,3.4,.4);}
+    $('#s6 .src').style.opacity=ramp(lt,3.4,.4);
+    const fd=$('#s6 .feed');const pf=eb((lt-6.7)/.4);fd.style.opacity=cl((lt-6.7)/.12);fd.style.transform=`translateY(${(1-pf)*60}px) scale(${(.85+.15*pf)*(1+.03*Math.sin(Math.max(0,lt-7.2)*7))})`;}
   await Promise.all(P);
 };
 function chapterIn(id,lt){const hd=$(id+' .hd');const ph=eo(lt/.35);hd.style.opacity=ph;hd.style.transform=`translateX(${(1-ph)*-60}px)`;
