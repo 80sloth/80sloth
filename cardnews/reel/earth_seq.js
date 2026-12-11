@@ -13,13 +13,12 @@ window.SCN=[
 {id:'s4',num:4,t0:25.55,t1:33.5,clips:[['s4',260]],en:'KĪLAUEA · HAWAI‘I',title:'용암 분수',sub:'한 번의 분화로는 역대 최다,<br>48번째 용암 분수',pill:'역대 최다 기록',credit:'NOAA / CIRA',short:'6월',rect:TR,
  hud:'<div class="hud"><div class="k">용암 분수 에피소드</div><div class="v"><span data-k="n">1</span><small>번째</small></div></div>',
  hudFn:(o,lt)=>{const p=eo((lt-.4)/3.2);o.querySelector('.hud').style.opacity=eo((lt-.2)/.3);o.querySelector('[data-k=n]').textContent=Math.max(1,Math.round(48*p))}},
-{id:'s5',num:5,t0:33.5,t1:39.5,clips:[['s5',201]],en:'SAHARAN DUST · JUL',title:'사하라 먼지',sub:'아프리카에서 대서양을 건너<br>아메리카 하늘까지',pill:'대서양 횡단',credit:'NOAA / CIRA',short:'7월',rect:TR,
- hud:'<div class="hud"><div class="k">아프리카 → 아메리카</div><div class="meter"><i></i><em style="left:0%;transform:none">🌍</em><em style="left:100%;transform:translateX(-100%)">🌎</em></div></div>',
- hudFn:(o,lt)=>{const p=eo((lt-.4)/4);o.querySelector('.hud').style.opacity=eo((lt-.2)/.3);o.querySelector('.meter i').style.width=p*100+'%'}},
-{id:'s6',num:6,t0:39.5,t1:47.15,clips:[['s6',251]],en:'WILDFIRE SMOKE · JUL',title:'산불 연기',sub:'캐나다 산불 연기가 미국까지,<br>한때 지구에서 공기가 가장 나쁜 곳',pill:'공기질 세계 최악',credit:'NOAA / CIRA',short:'7월',rect:TR,
+{id:'s5',num:5,t0:33.5,t1:40.7,clips:[['s5',237]],en:'SUPER TYPHOON CHAMPI · OCT',title:'눈 속 소용돌이',sub:'슈퍼태풍의 눈 안에서<br>춤추는 작은 소용돌이들',pill:'슈퍼태풍 참피',credit:'NOAA / CIRA',short:'10월',rect:TR,
+},
+{id:'s6',num:6,t0:40.7,t1:48.35,clips:[['s6',251]],en:'WILDFIRE SMOKE · JUL',title:'산불 연기',sub:'캐나다 산불 연기가 미국 동북부까지,<br>한때 지구에서 공기가 가장 나쁜 곳',pill:'공기질 세계 최악',credit:'NOAA / CIRA',short:'7월',rect:TR,
  hud:'<div class="hud"><div class="k">공기질 순위 (나쁜 순)</div><div class="v" data-k="r">#50</div></div>',
  hudFn:(o,lt)=>{const p=eo((lt-.4)/2.6);o.querySelector('.hud').style.opacity=eo((lt-.2)/.3);const r=Math.max(1,Math.round(50-49*p));const e=o.querySelector('[data-k=r]');e.textContent='#'+r;e.style.color=r==1?'#FF3B3B':'#fff'}},
-{id:'s7',num:7,t0:47.15,t1:53.15,clips:[['s7',201]],en:'TOTAL ECLIPSE · AUG 12',title:'달 그림자',sub:'정지궤도 위성이 본 개기일식,<br>지구 위를 지나가는 달 그림자',pill:'마지막 장면',credit:'NOAA / CIRA',short:'8월 12일',rect:TR},
-{id:'end',t0:53.15,t1:60.15,clips:[['z1',210]]}
+{id:'s7',num:7,t0:48.35,t1:54.35,clips:[['s7',201]],en:'TOTAL ECLIPSE · AUG 12',title:'달 그림자',sub:'정지궤도 위성이 본 개기일식,<br>지구 위를 지나가는 달 그림자',pill:'마지막 장면',credit:'NOAA / CIRA',short:'8월 12일',rect:TR},
+{id:'end',t0:54.35,t1:61.35,clips:[['z1',210]]}
 ];
 })();
