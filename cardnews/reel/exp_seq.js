@@ -17,7 +17,7 @@ window.SCN=[
 {id:'s3',num:3,rank:5,t0:18.2,t1:24.5,clips:[['c1',210]],en:'B-2 SPIRIT',title:'폭격기',sub:'미국 B-2 스텔스 폭격기<br>개발비 포함 대당 21억 달러',pill:'역대 가장 비싼 비행기',credit:'U.S. Air Force',short:'약 3조',rect:TR,...P(30000,'6위의 5배','대당 가격')},
 {id:'s4',num:4,rank:4,t0:24.5,t1:30.0,clips:[['d1',90],['d2',96]],en:'NASA SLS ROCKET',title:'로켓 발사',sub:'나사 SLS 로켓, 1회 발사 비용<br>(NASA 감사관 추산 41억 달러)',pill:'한 번 쏘면 끝',credit:'NASA',short:'약 6조',rect:TR,...P(60000,'5위의 2배','1회 발사 비용')},
 {id:'s5',num:5,rank:3,t0:30.0,t1:35.8,clips:[['e1',90],['e2',105]],en:'JAMES WEBB SPACE TELESCOPE',title:'우주망원경',sub:'금으로 코팅한 거울 18장<br>개발비 약 100억 달러',pill:'역대 가장 비싼 망원경',credit:'NASA',short:'약 14조',rect:TR,...P(140000,'4위의 2.4배')},
-{id:'s6',num:6,rank:2,t0:35.8,t1:41.3,clips:[['f1',186]],en:'USS GERALD R. FORD',title:'항공모함',sub:'미국 최신 항공모함 1척<br>건조비 약 133억 달러',pill:'역대 가장 비싼 군함',credit:'U.S. Navy',short:'약 18조',rect:TR,...P(180000,'3위의 1.3배')},
+{id:'s6',num:6,rank:2,t0:35.8,t1:41.3,clips:[['f1',90],['f2',96]],en:'USS GERALD R. FORD',title:'항공모함',sub:'미국 최신 항공모함 1척<br>건조비 약 133억 달러',pill:'역대 가장 비싼 군함',credit:'U.S. Navy',short:'약 18조',rect:TR,...P(180000,'3위의 1.3배')},
 {id:'s7',num:7,rank:1,t0:41.3,t1:48.7,clips:[['g1',165],['g2',78]],en:'INTERNATIONAL SPACE STATION',title:'우주정거장',sub:'지금도 머리 위 400km를 도는 집<br>총비용 최대 1,500억 달러 추정',pill:'인류가 만든 가장 비싼 물건',credit:'NASA',short:'최대 200조',rect:TR,...P(2000000,'2위의 11배','총 비용 (추정)')},
 {id:'end',t0:48.7,t1:55.3,clips:[['z1',198]]}
 ];
