@@ -11,7 +11,8 @@ y,.y{color:#FFD43B;font-style:normal}
 r,.r{color:#FF4040;font-style:normal}
 /* hook */
 #hook img{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
-#hook .shade{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.82) 78%,rgba(0,0,0,.9))}
+#hook .shade{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 36%,rgba(0,0,0,.8) 56%,rgba(0,0,0,.88) 80%,rgba(0,0,0,.92))}
+#hook .hcr{position:absolute;right:40px;top:1856px;font-size:20px;font-weight:600;color:rgba(255,255,255,.7)}
 #hook .tag{position:absolute;left:60px;top:150px;font-size:32px;font-weight:700;letter-spacing:-.02em;color:#fff;background:rgba(0,0,0,.45);padding:10px 22px;border-radius:40px}
 #hook .tag i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#FF4040;margin-right:12px;vertical-align:2px}
 #hook .big{position:absolute;left:0;right:0;top:1130px;text-align:center}
@@ -80,10 +81,11 @@ r,.r{color:#FF4040;font-style:normal}
 <div class="sc" id="hook">
   <img id="hv">
   <div class="shade"></div>
-  <div class="tag"><i></i>실제 영상 · 구글 양자컴퓨터 연구실</div>
+  <div class="tag"><i></i>실제 사진 · IBM 양자컴퓨터</div>
   <div class="stamp">폭락</div>
   <div class="big"><div class="l1">비트코인</div><div class="l2">사흘 만에 -30%</div></div>
   <div class="pill">범인은 양자컴퓨터?</div>
+  <div class="hcr">사진: Lars Ploughman (CC BY-SA 2.0) · IBM Q</div>
 </div>
 
 <div class="sc" id="s1">
@@ -210,7 +212,7 @@ window.render=async function(t){
   if(t<T.hook[1]){
     P.push(setImg($('#hv'),frameOf(SEQ.hook,t)));
     const cut=t<2.7?t*0.6:(t-2.7)*0.8;
-    $('#hv').style.transform=`scale(${1.12-0.06*eo(cut/1.6)})`;
+    
     $('#hv').style.filter=`brightness(${1+Math.max(0,1-cut/.12)*0.8})`;
     const l1=$('#hook .l1'),l2=$('#hook .l2');
     const p1=ramp(t,0,.18);l1.style.opacity=p1;l1.style.transform=`scale(${1.4-.4*p1})`;
