@@ -143,7 +143,7 @@ r,.r{color:#FF4040;font-style:normal}
   </div>
   <div class="cta"><div class="q">당신이라면 지금<br><span class="y">줍줍?</span> 아니면 <r>탈출?</r></div>
     <div class="bt"><div>코인 하는 친구에게 공유</div><div>저장</div></div></div>
-  <div class="src">12월 8일 기준 보도 종합 · 투자 권유 아님</div>
+  <div class="src">12월 11일 기준 보도 종합 · 투자 권유 아님</div>
 </div>
 
 <div id="prog"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div>
@@ -174,11 +174,11 @@ function fadeUp(el,t,a,d=.35,dist=40){const p=ramp(t,a,d);el.style.opacity=p;el.
 function window_(el,t,a,b,d=.3,dist=40){const pin=ramp(t,a,d),pout=cl((t-(b-.2))/.2);el.style.opacity=pin*(1-pout);el.style.transform=`translateY(${(1-pin)*dist-pout*20}px)`}
 
 // chart
-const PTS=[[0,80000,'11.5','8만$'],[28,59309,'12.3','5.9만$'],[30,40810,'12.5','4만 810$'],[32,46579,'12.7','4.6만$']];
-(function(){const svg=$('#ch');const X=d=>90+d/32*830,Y=v=>40+(85000-v)/(85000-35000)*520;let g='';
+const PTS=[[0,80000,'11.5','8만$'],[28,59309,'12.3','5.9만$'],[30,40810,'12.5','4만 810$'],[36,46837,'12.11','4.7만$']];
+(function(){const svg=$('#ch');const X=d=>90+d/36*830,Y=v=>40+(85000-v)/(85000-35000)*520;let g='';
  for(const v of[40000,60000,80000]){g+=`<line x1="80" x2="960" y1="${Y(v)}" y2="${Y(v)}" stroke="#262B36" stroke-width="2"/><text x="70" y="${Y(v)+9}" fill="#6C7484" font-size="26" font-weight="600" text-anchor="end">${v/10000}만</text>`}
  const d=PTS.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join(' ');
- g+=`<path id="ar" d="${d} L ${X(32)} 580 L ${X(0)} 580 Z" fill="url(#gr)" opacity="0"/>`;
+ g+=`<path id="ar" d="${d} L ${X(36)} 580 L ${X(0)} 580 Z" fill="url(#gr)" opacity="0"/>`;
  g+=`<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF4040" stop-opacity=".35"/><stop offset="1" stop-color="#FF4040" stop-opacity="0"/></linearGradient></defs>`;
  g+=`<path id="ln" d="${d}" fill="none" stroke="#FF4040" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>`;
  PTS.forEach((p,i)=>{const low=i==2;g+=`<g class="pt" data-i="${i}" opacity="0"><circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${low?16:11}" fill="${low?'#FFD43B':'#fff'}" stroke="#0C0E13" stroke-width="4"/><text x="${X(p[0])+(i==0?20:i==3?-6:i==1?-24:0)}" y="${Y(p[1])+(low?62:-30)}" fill="${low?'#FFD43B':'#fff'}" font-size="${low?40:34}" font-weight="880" text-anchor="${i==0?'start':i==1?'end':'middle'}">${p[3]}</text><text x="${X(p[0])+(i==0?20:i==1?-24:0)}" y="${Y(p[1])+(low?100:-72)}" fill="#8C94A4" font-size="26" font-weight="640" text-anchor="${i==0?'start':i==1?'end':'middle'}">${p[2]}${low?' 장중 최저':''}</text></g>`});
