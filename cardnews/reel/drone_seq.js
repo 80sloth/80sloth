@@ -14,7 +14,7 @@ window.SCN=[
 {id:'s4',num:4,t0:25.4,t1:32.2,clips:[['d1',111],['d2',115]],chip:'WHY IT MATTERS',en:'WHY IT MATTERS · 02',title:'조용하다',sub:'불꽃놀이는 최대 170dB,<br>반려동물·참전용사에겐 공포',pill:'드론쇼는 음악만 있으면 끝',credit:CR,short:'소음 걱정 끝',rect:TR,
  hud:big('불꽃놀이 소음 (최대)','dB'),hudFn:cnt(170,170)},
 {id:'s5',num:5,t0:32.2,t1:37.7,clips:[['e1',80],['e2',109]],chip:'WHY IT MATTERS',en:'WHY IT MATTERS · 03',title:'하늘 = 광고판',sub:'로고도 글자도 원하는 대로,<br>밤하늘이 통째로 브랜드 무대',pill:'한 번 짠 쇼는 재사용도 가능',credit:CR,short:'로고·글자 그대로',rect:TR},
-{id:'s6',num:6,t0:37.7,t1:47.7,clips:[['f1',39],['f2',39],['f3',39],['f4',39],['f5',39],['f6',39],['f7',39],['f8',51]],cuts:[.6,1.9,3.2,4.5,5.8,7.1,8.4],chip:'HIGHLIGHT',en:'HIGHLIGHT · USA 250',title:'실제 쇼 하이라이트',sub:'독수리·성조기·우주왕복선·자유의 여신상,<br>전부 드론 수백 대가 그린 그림',pill:'♪ The Stars and Stripes Forever',credit:CR,short:'하이라이트',rect:TR},
+{id:'s6',num:6,t0:37.7,t1:47.7,clips:[['f1',39],['f2',39],['f3',39],['f4',39],['f5',39],['f6',39],['f7',39],['f8',51]],cuts:[.6,1.9,3.2,4.5,5.8,7.1,8.4],chip:'HIGHLIGHT',en:'HIGHLIGHT · USA 250',title:'실제 쇼 하이라이트',sub:'독수리·성조기·우주왕복선·자유의 여신상,<br>전부 드론 수백 대가 그린 그림',pill:'▶ 실제 쇼 영상',credit:CR,short:'하이라이트',rect:TR},
 {id:'end',t0:47.7,t1:55.0,clips:[['z1',240]]}
 ];
 })();
