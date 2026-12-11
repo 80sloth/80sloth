@@ -35,9 +35,16 @@ y{color:#FFD43B;font-style:normal}
 .meter u{position:absolute;top:-10px;width:4px;height:32px;background:#fff;text-decoration:none}
 .meter em{position:absolute;top:30px;font-family:"Pretendard";font-style:normal;font-size:24px;font-weight:700;color:rgba(255,255,255,.8);white-space:nowrap;transform:translateX(-50%)}
 .ring{position:absolute;right:60px;top:290px;width:250px;height:250px}
-#o_hook .big{position:absolute;left:0;right:0;top:1080px;text-align:center}
+#o_hook .big{position:absolute;left:0;right:0;top:1180px;text-align:center}
+#o_hook .vs{position:absolute;left:0;right:0;top:300px;display:flex;justify-content:center;align-items:center;gap:26px}
+#o_hook .vs>div{font-size:64px;font-weight:880;letter-spacing:-.04em;padding:14px 30px;border-radius:18px}
+#o_hook .vs b{font-family:"Anton";font-weight:400;font-size:80px;margin-left:10px}
+#o_hook .vs .ai{background:rgba(255,255,255,.14);border:3px solid rgba(255,255,255,.5);color:#fff;position:relative}
+#o_hook .vs .ai:after{content:"";position:absolute;left:-6%;right:-6%;top:50%;height:8px;background:#FF3B3B;transform:scaleX(var(--k,0)) rotate(-6deg);transform-origin:0 50%}
+#o_hook .vs .x{font-family:"Anton";font-size:52px;color:#FFD43B;padding:0}
+#o_hook .vs .hu{background:#FFD43B;color:#111}
 #o_hook .l0{font-family:"Anton";font-size:60px;letter-spacing:.1em;color:#FFD43B}
-#o_hook .l1{font-size:110px;font-weight:920;letter-spacing:-.06em;line-height:1.05}
+#o_hook .l1{font-size:78px;font-weight:920;letter-spacing:-.06em;line-height:1.05}
 #o_hook .l2{font-size:150px;font-weight:920;letter-spacing:-.06em;line-height:1.02;color:#FFD43B}
 #o_hook .pillh{position:absolute;left:50%;top:1530px;transform:translateX(-50%);background:#FF3B3B;font-size:46px;font-weight:860;padding:18px 40px;border-radius:60px;white-space:nowrap}
 #seg{position:absolute;left:56px;right:56px;top:76px;display:flex;gap:8px;opacity:0}
@@ -66,8 +73,9 @@ y{color:#FFD43B;font-style:normal}
 <div id="cont"><img id="m"><div id="ins"><img id="n"><b></b></div></div>
 <div id="grad"></div><div id="leak"></div>
 <div class="ov" id="o_hook"><div class="top"><span class="chip"><i></i>WHAT'S NOW · 트렌드 브리프</span></div>
-  <div class="big"><div class="l0">HUMAN-MADE</div><div class="l1">AI 시대인데</div><div class="l2">‘손맛’이 비싸졌다</div></div>
-  <div class="pillh">왜 뜨는지 1분 정리</div></div>
+  <div class="vs"><div class="ai">AI <b>1초</b></div><div class="x">VS</div><div class="hu">사람 <b>3일</b></div></div>
+  <div class="big"><div class="l1">근데 더 비싸게 팔리는 건</div><div class="l2">사람 쪽?</div></div>
+  <div class="pillh">이유 3가지, 1분 정리</div></div>
 <div id="scenes"></div>
 <div id="endc"><div class="bg"></div><div class="tag">저장해 두고 보는</div><div class="h"><span>사람이 만든 것</span>이 뜨는 이유</div><div class="rows"></div>
   <div class="q">AI가 만든 것 vs 사람이 만든 것<br><em>당신은 어디에 더 쓰나요?</em></div><div class="bt"><div>친구에게 공유</div><div>저장</div></div>
@@ -127,12 +135,16 @@ window.render=async function(t){
   // overlays
   const fadeOut=1-cl((t-(s.t1-TR))/.22);
   if(s.id==='hook'){ov.style.opacity=fadeOut;
-    const l0=$('#o_hook .l0'),l1=$('#o_hook .l1'),l2=$('#o_hook .l2'),ph=$('#o_hook .pillh');
-    l0.style.opacity=ramp(t,0,.2);l0.style.letterSpacing=(0.5-0.4*ramp(t,0,.5))+'em';
-    const p1=ramp(t,.1,.2);l1.style.opacity=p1;l1.style.transform=`translateY(${(1-p1)*60}px)`;
-    const p2=eb((t-.3)/.35);l2.style.opacity=cl((t-.3)/.1);l2.style.transform=`scale(${2.4-1.4*p2})`;
+    const l1=$('#o_hook .l1'),l2=$('#o_hook .l2'),ph=$('#o_hook .pillh');
+    const ai=$('#o_hook .ai'),hu=$('#o_hook .hu'),vx=$('#o_hook .x');
+    const qa=eb(t/.3);ai.style.opacity=cl(t/.08);ai.style.transform=`translateX(${(1-qa)*-200}px)`;
+    const qh=eb((t-.15)/.3);hu.style.opacity=cl((t-.15)/.08);hu.style.transform=`translateX(${(1-qh)*200}px)`;
+    vx.style.opacity=ramp(t,.25,.2);vx.style.transform=`scale(${2-ramp(t,.25,.3)})`;
+    ai.style.setProperty('--k',eo((t-1.0)/.25));ai.style.opacity=cl(t/.08)*(1-.45*cl((t-1.0)/.3));
+    const p1=ramp(t,.45,.2);l1.style.opacity=p1;l1.style.transform=`translateY(${(1-p1)*60}px)`;
+    const p2=eb((t-.65)/.35);l2.style.opacity=cl((t-.65)/.1);l2.style.transform=`scale(${2.4-1.4*p2})`;
     const pp=eb((t-1.4)/.3);ph.style.opacity=cl((t-1.4)/.1);ph.style.transform=`translateX(-50%) scale(${(.6+.4*pp)*(1+.035*Math.sin(Math.max(0,t-1.8)*8))})`;
-    const sh=t>.55&&t<.85?1-(t-.55)/.3:0;$('#stage').style.transform=`translate(${Math.sin(t*90)*12*sh}px,${Math.cos(t*77)*9*sh}px)`;
+    const sh=t>.9&&t<1.2?1-(t-.9)/.3:0;$('#stage').style.transform=`translate(${Math.sin(t*90)*12*sh}px,${Math.cos(t*77)*9*sh}px)`;
   } else $('#stage').style.transform='';
   if(s.num){ov.style.opacity=fadeOut;
     const top=ov.querySelector('.top');top.style.opacity=ramp(lt,.05,.25);top.style.transform=`translateY(${(1-ramp(lt,.05,.3))*-30}px)`;
