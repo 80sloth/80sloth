@@ -17,3 +17,6 @@ ex c3a google1080.webm 237.4 1.35 card
 ex c3b google1080.webm 235.75 1.6 card
 ex c3c google1080.webm 245.1 5.2 card
 ex c4 ibmfast.webm 2 9.9 card
+# Fed scene (White House "President Trump Tours the Federal Reserve (20250724)", public domain) — file copied as tr.webm into the video dir
+ex fd1 tr.webm 14.0 4.6 card
+ex fd2 tr.webm 103.0 4.6 card
