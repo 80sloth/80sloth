@@ -1,0 +1,178 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>로봇 TOP5 릴스 v2</title><style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0C0E13;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;color:#fff}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0C0E13}
+y{color:#FFD43B;font-style:normal}
+#cont{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;overflow:hidden}
+#cont>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#ins{position:absolute;overflow:hidden;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#ins img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#ins b{position:absolute;inset:0;border:8px solid #fff;border-radius:4px}
+#grad{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0) 22%,rgba(0,0,0,0) 50%,rgba(0,0,0,.78) 72%,rgba(0,0,0,.92) 86%,rgba(0,0,0,.92))}
+#tint{position:absolute;inset:0;background:rgba(8,10,16,.82);opacity:0}
+.ov{position:absolute;inset:0;opacity:0}
+.rk{position:absolute;left:56px;top:150px;display:flex;align-items:flex-end;gap:18px}
+.rk .n{font-family:"Anton";font-size:230px;line-height:.86;color:#FFD43B;text-shadow:0 8px 30px rgba(0,0,0,.5)}
+.rk .w{font-size:70px;font-weight:900;margin-bottom:6px}
+.rk .t{font-size:58px;font-weight:880;letter-spacing:-.05em;margin:0 0 10px 6px;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+.lbl{position:absolute;left:60px;top:1150px;background:#fff;color:#111;font-size:32px;font-weight:820;letter-spacing:-.035em;padding:10px 24px;border-radius:12px}
+.cap{position:absolute;left:60px;right:60px;top:1240px;font-size:70px;font-weight:880;line-height:1.24;letter-spacing:-.05em;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+.cap small{display:block;margin-top:18px;font-size:32px;font-weight:600;color:#C2C7D2;letter-spacing:-.03em;line-height:1.4}
+.cr{position:absolute;right:30px;top:1110px;font-size:20px;font-weight:600;color:rgba(255,255,255,.7)}
+#o_hook .tag{position:absolute;left:60px;top:150px;font-size:32px;font-weight:700;background:rgba(0,0,0,.45);padding:10px 22px;border-radius:40px}
+#o_hook .tag i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#FF4040;margin-right:12px;vertical-align:2px}
+#o_hook .top5{position:absolute;left:60px;top:230px;font-family:"Anton";font-size:64px;color:#FFD43B}
+#o_hook .top5 span{font-family:"Pretendard";font-size:38px;font-weight:800;color:#fff;margin-left:14px;vertical-align:10px}
+#o_hook .big{position:absolute;left:0;right:0;top:1150px;text-align:center}
+#o_hook .l1{font-size:92px;font-weight:880;letter-spacing:-.05em;line-height:1.05}
+#o_hook .l2{font-size:140px;font-weight:920;letter-spacing:-.06em;line-height:1.02;color:#FFD43B;margin-top:6px}
+#o_hook .stamp{position:absolute;right:70px;top:920px;border:12px solid #FF2E2E;color:#FF2E2E;font-size:110px;font-weight:920;padding:6px 34px 14px;border-radius:26px;background:rgba(255,255,255,.92)}
+#o_hook .pill{position:absolute;left:50%;top:1520px;transform:translateX(-50%);background:#FF2E2E;font-size:52px;font-weight:860;letter-spacing:-.045em;padding:20px 46px;border-radius:70px;white-space:nowrap}
+#race{position:absolute;left:60px;right:60px;top:420px}
+#race .rr{margin-bottom:46px;opacity:0}
+#race .rl{display:flex;justify-content:space-between;font-size:38px;font-weight:800;letter-spacing:-.04em;margin-bottom:12px}
+#race .rl b{font-family:"Anton";font-weight:400;font-size:52px}
+#race .bar{height:62px;border-radius:14px;background:rgba(255,255,255,.12);overflow:hidden}
+#race .bar i{display:block;height:100%;width:0;border-radius:14px}
+#endbg{position:absolute;inset:0;opacity:0}
+#endbg .h1{position:absolute;left:60px;top:150px;font-size:40px;font-weight:760;color:#FFD43B}
+#endbg .h2{position:absolute;left:60px;top:205px;font-size:80px;font-weight:920;letter-spacing:-.06em;line-height:1.1}
+.tile{position:absolute;width:300px;height:375px;border-radius:18px;overflow:hidden;opacity:0;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile div{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:30px;font-weight:860;letter-spacing:-.04em;line-height:1.2}
+.tile div b{display:block;font-family:"Anton";font-weight:400;font-size:40px;color:#FFD43B}
+.cta{position:absolute;left:60px;right:60px;top:1215px;background:#fff;color:#111;border-radius:34px;padding:44px 40px 40px;text-align:center;opacity:0}
+.cta .q{font-size:62px;font-weight:920;letter-spacing:-.055em;line-height:1.2}
+.cta .q span{color:#E5A800}
+.cta .bt{display:flex;gap:20px;justify-content:center;margin-top:30px}
+.cta .bt div{font-size:32px;font-weight:800;padding:16px 28px;border-radius:50px;background:#111;color:#fff}
+.cta .bt div+div{background:#FF4040}
+#endbg .src{position:absolute;left:60px;right:60px;top:1590px;font-size:24px;color:#7F8796;font-weight:560}
+#prog{position:absolute;left:40px;right:40px;top:56px;display:flex;gap:12px;opacity:0}
+#prog div{flex:1;text-align:center;font-size:26px;font-weight:800;color:rgba(255,255,255,.55);border-radius:30px;padding:8px 0;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3)}
+#prog div.on{background:#FF4040;color:#fff;border-color:#FF4040}
+#prog div.done{color:rgba(255,255,255,.8)}
+</style></head><body><div id="stage">
+<div id="endbg">
+  <div class="h1">저장해두고 보는</div><div class="h2">로봇이 인간을 넘은<br>순간 TOP 5</div>
+  <div class="tile" id="t0" style="left:45px;top:420px"><img src="../out/reel/r2src/r5/0070.jpg"><div><b>5위</b>도끼파 춤</div></div>
+  <div class="tile" id="t1" style="left:390px;top:420px"><img src="../out/reel/r2src/r4a/0060.jpg"><div><b>4위</b>2천만 원대</div></div>
+  <div class="tile" id="t2" style="left:735px;top:420px"><img src="../out/reel/r2src/r3a/0040.jpg"><div><b>3위</b>로봇 매장</div></div>
+  <div class="tile" id="t3" style="left:217px;top:815px"><img src="../out/reel/r2src/r2/0100.jpg"><div><b>2위</b>상장 첫날 7배</div></div>
+  <div class="tile" id="t4" style="left:562px;top:815px"><img src="../out/reel/r2src/r1c/0058.jpg"><div><b>1위</b>50분 26초</div></div>
+  <div class="cta"><div class="q">다음에 로봇한테<br><span>넘어갈 일</span>은 뭘까?</div><div class="bt"><div>로봇 좋아하는 친구에게 공유</div><div>저장</div></div></div>
+  <div class="src">자료: AP·SCMP·헤럴드경제 등 보도 · 영상: China News Service (CC BY 3.0)</div>
+</div>
+<div id="cont"><img id="m"><div id="ins"><img id="n"><b></b></div></div>
+<div id="grad"></div><div id="tint"></div>
+<div class="ov" id="o_hook">
+  <div class="tag"><i></i>실제 영상 · 중국 휴머노이드 로봇</div>
+  <div class="top5">TOP 5<span>로봇이 인간을 넘은 순간</span></div>
+  <div class="stamp">실화</div>
+  <div class="big"><div class="l1">인간 세계기록을</div><div class="l2">깬 로봇 등장</div></div>
+  <div class="pill">몇 분 차이? 1위에서 공개</div>
+</div>
+<div class="ov" id="o_r5"><div class="rk"><span class="n">5</span><span class="w">위</span><span class="t">춤도 사람처럼</span></div>
+  <div class="cr">영상: China News Service (CC BY 3.0)</div><div class="lbl">엔진AI 휴머노이드 · 2025년 3월 공개</div>
+  <div class="cap">영화 ‘쿵푸허슬’ 도끼파 춤을<br><y>사람 댄서와 똑같이</y><small>중국 선전 로봇기업 엔진AI 시연 영상</small></div></div>
+<div class="ov" id="o_r4"><div class="rk"><span class="n">4</span><span class="w">위</span><span class="t">가격이 내려왔다</span></div>
+  <div class="cr">영상: China News Service (CC BY 3.0)</div><div class="lbl">중국 지난 로봇 매장 진열 모습</div>
+  <div class="cap">휴머노이드 가격<br><y>2천만 원대</y>부터<small>유니트리 G1 약 1만 6천 달러부터 · 사양·환율에 따라 다름</small></div></div>
+<div class="ov" id="o_r3"><div class="rk"><span class="n">3</span><span class="w">위</span><span class="t">자동차처럼 판다</span></div>
+  <div class="cr">영상: China News Service (CC BY 3.0)</div><div class="lbl">‘로봇 6S 센터’ · 중국 지난, 2025년 12월</div>
+  <div class="cap">자동차 대리점처럼<br><y>로봇 전문 매장</y> 등장<small>보고, 체험하고, 사는 곳 · 중국신문사 현장 취재</small></div></div>
+<div class="ov" id="o_r2"><div class="rk"><span class="n">2</span><span class="w">위</span><span class="t">주식시장도 열광</span></div>
+  <div class="cr">영상: China News Service (CC BY 3.0) · 자료화면</div><div class="lbl">로봇 매장 시연 모습</div>
+  <div class="cap">유니트리 상장 첫날<br>시초가 <y>공모가의 7배</y><small>2026년 8월 19일 상하이 · 청약 경쟁률 8,000배 이상</small></div></div>
+<div class="ov" id="o_r1"><div class="rk"><span class="n">1</span><span class="w">위</span><span class="t">마라톤 세계기록</span></div>
+  <div class="cr" id="cr1">영상: China News Service (CC BY 3.0) · 자료화면</div><div class="lbl" id="l1">자료화면 · 엔진AI 로봇 달리기 시연</div>
+  <div id="race">
+    <div class="rr" id="rr0"><div class="rl"><span>로봇 우승 (2026)</span><b style="color:#FFD43B">50:26</b></div><div class="bar"><i style="background:#FFD43B"></i></div></div>
+    <div class="rr" id="rr1"><div class="rl"><span>인간 세계기록</span><b>57:20</b></div><div class="bar"><i style="background:#fff"></i></div></div>
+    <div class="rr" id="rr2"><div class="rl"><span>로봇 우승 (2025)</span><b style="color:#9AA2B2">2:40:42</b></div><div class="bar"><i style="background:#5A6272"></i></div></div>
+  </div>
+  <div class="cap" id="c1a">베이징 하프마라톤 21km<br>로봇 우승 기록 <y>50분 26초</y><small>2026년 4월 19일 · 사람과 별도 코스, 자율주행 부문</small></div>
+  <div class="cap" id="c1b">인간 세계기록보다<br><y>6분 54초</y> 빨랐다<small>1년 전 우승 로봇은 2시간 40분 · 결승 직전 난간 충돌만 없었으면 더 빨랐다고</small></div></div>
+<div id="prog"><div>5위</div><div>4위</div><div>3위</div><div>2위</div><div>1위 ?</div></div>
+</div>
+<script>
+const SRC='../out/reel/r2src/',FPS=30,TR=0.75;
+const K=['hook','r5','r4','r3','r2','r1','end'];
+const SEQ={hook:[['h1',54],['h2',78],['h3',28]],r5:[['r5',147]],r4:[['r4a',108],['r4b',54]],r3:[['r3a',97],['r3b',78]],r2:[['r2',186]],r1:[['r1a',72],['r1b',64],['r1c',58]]};
+const PAN={hook:[50,50],r5:[35,60],r4:[30,65],r3:[40,60],r2:[30,55],r1:[40,55]};
+const T={hook:[0,5.2],r5:[5.2,10.0],r4:[10.0,15.3],r3:[15.3,20.5],r2:[20.5,26.6],r1:[26.6,40.4],end:[40.4,47.6]};
+const RECT={hook:[600,250,330,587],r5:[140,300,330,587],r4:[620,330,330,587],r3:[120,260,330,587],r2:[600,300,330,587]};
+window.DURATION=47.6;
+const $=s=>document.querySelector(s);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+const eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ramp=(t,a,d)=>eo((t-a)/d);
+function frameOf(seq,lt){let f=Math.max(0,Math.floor(lt*FPS+1e-6));for(const[n,c]of seq){if(f<c)return SRC+n+'/'+String(f+1).padStart(4,'0')+'.jpg';f-=c}const[n,c]=seq[seq.length-1];return SRC+n+'/'+String(c).padStart(4,'0')+'.jpg'}
+async function setImg(el,src){if(el.getAttribute('src')!==src){el.setAttribute('src',src);try{await el.decode()}catch(e){}}}
+const ct=(k,t)=>t-T[k][0]+(k==='hook'?0:TR);
+const pan=(k,t)=>{const[a,b]=T[k],[x0,x1]=PAN[k];return x0+(x1-x0)*cl((t-a+TR)/(b-a+TR))};
+function fadeUp(el,lt,a,d=.35,dist=40){const p=ramp(lt,a,d);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dist}px)`}
+function win(el,lt,a,b){const pin=ramp(lt,a,.3),pout=cl((lt-(b-.2))/.2);el.style.opacity=pin*(1-pout);el.style.transform=`translateY(${(1-pin)*40-pout*20}px)`}
+window.render=async function(t){
+  const P=[];let ki=K.findIndex(k=>t>=T[k][0]&&t<T[k][1]);if(ki<0)ki=K.length-1;const k=K[ki],nk=K[ki+1];
+  const C=$('#cont'),M=$('#m'),I=$('#ins'),N=$('#n');
+  K.forEach(x=>{const o=$('#o_'+x);if(o){o.style.opacity=0;o.style.display=x===k?'block':'none'}});
+  // footage
+  if(k!=='end'){
+    P.push(setImg(M,frameOf(SEQ[k],ct(k,t))));M.style.objectPosition=pan(k,t)+'% 50%';
+    const b=T[k][1],p=cl((t-(b-TR))/TR);
+    if(p>0&&nk!=='end'){ // infinite zoom into next
+      const[rx,ry,rw,rh]=RECT[k];P.push(setImg(N,frameOf(SEQ[nk],t-(b-TR))));N.style.objectPosition=PAN[nk][0]+'% 50%';
+      const pop=eb(p/.3),z1=eio((p-.22)/.78),Z=Math.pow(1080/rw,z1);
+      const cx=rx+rw/2,cy=ry+rh/2,tx=cx+(540-cx)*z1-Z*cx,ty=cy+(960-cy)*z1-Z*cy;
+      I.style.left=rx+'px';I.style.top=ry+'px';I.style.width=rw+'px';I.style.height=rh+'px';
+      I.style.opacity=cl(p/.08);I.style.transform=`scale(${.4+.6*pop})`;I.querySelector('b').style.opacity=1-cl((z1-.6)/.4);
+      C.style.transform=`matrix(${Z},0,0,${Z},${tx},${ty})`;M.style.filter=`blur(${z1*6}px) brightness(${1-.3*z1})`;
+    } else if(p>0&&nk==='end'){ // zoom out into collage tile
+      I.style.opacity=0;const z=eio(p),tl=[562,815,300,375],s=1+(tl[2]/1080-1)*z;
+      const tcx=tl[0]+150,tcy=tl[1]+187.5,cx=540+(tcx-540)*z,cy=960+(tcy-960)*z;
+      C.style.transform=`matrix(${s},0,0,${s},${cx-540*s},${cy-960*s})`;const ch=(1920-1350)/2*z;C.style.clipPath=`inset(${ch}px 0 ${ch}px 0 round ${z*60}px)`;M.style.filter='';
+    } else {I.style.opacity=0;C.style.transform='';C.style.clipPath='';M.style.filter='';}
+    C.style.display='block';
+  } else {C.style.display='none';}
+  // hook flash on hard cuts
+  if(k==='hook'){const cuts=[0,1.8,4.4];let c0=0;for(const c of cuts)if(t>=c)c0=c;const cut=t-c0;if(t<T.hook[1]-TR)M.style.filter=`brightness(${1+Math.max(0,1-cut/.12)*.8})`;}
+  // overlays
+  const tp=cl((t-(T[k][1]-TR))/.25);const ov=$('#o_'+k);const lt=t-T[k][0];
+  $('#grad').style.opacity=k==='end'?0:1;
+  if(ov){ov.style.opacity=1-tp;}
+  if(k==='hook'){const l1=$('#o_hook .l1'),l2=$('#o_hook .l2');
+    const p1=ramp(t,0,.18);l1.style.opacity=p1;l1.style.transform=`scale(${1.4-.4*p1})`;
+    const p2=eb((t-.15)/.3);l2.style.opacity=cl((t-.15)/.1);l2.style.transform=`scale(${2.2-1.2*p2})`;
+    const t5=$('#o_hook .top5');t5.style.opacity=ramp(t,.6,.25);
+    const ps=eb((t-1.15)/.28);const st=$('#o_hook .stamp');st.style.opacity=cl((t-1.15)/.06);st.style.transform=`rotate(-12deg) scale(${3-2*ps})`;
+    const pp=eb((t-1.9)/.3);const pl=$('#o_hook .pill');pl.style.opacity=cl((t-1.9)/.1);pl.style.transform=`translateX(-50%) scale(${(.6+.4*pp)*(1+.04*Math.sin(Math.max(0,t-2.3)*8))})`;
+    const sh=t>1.35?Math.max(0,1-(t-1.35)/.25):0;$('#stage').style.transform=`translate(${Math.sin(t*90)*14*sh}px,${Math.cos(t*77)*10*sh}px)`;}
+  else $('#stage').style.transform='';
+  if(['r5','r4','r3','r2','r1'].includes(k)){
+    const rk=$('#o_'+k+' .rk');const pn=eb(lt/.4);rk.style.opacity=cl(lt/.12);rk.style.transform=`scale(${.4+.6*pn})`;rk.style.transformOrigin='0 100%';
+    fadeUp($('#o_'+k+' .lbl'),lt,.25);fadeUp($('#o_'+k+' .cr'),lt,.25,.3,0);
+    if(k!=='r1')fadeUp($('#o_'+k+' .cap'),lt,.4);}
+  if(k==='r1'){const sw=cl((lt-6.2)/.4);$('#tint').style.opacity=sw*(1-tp);
+    $('#l1').style.opacity=(+$('#l1').style.opacity)*(1-sw);
+    const W=[50.43/160.7,57.33/160.7,1],A=[6.5,7.3,9.4];
+    W.forEach((w,i)=>{const p=eo((lt-A[i])/.9);$('#rr'+i).style.opacity=cl((lt-A[i]+.15)/.2);$('#rr'+i+' i').style.width=(w*100*p)+'%'});
+    win($('#c1a'),lt,.4,6.3);win($('#c1b'),lt,6.4,99);} else $('#tint').style.opacity=0;
+  // end collage
+  const E=$('#endbg');const et=t-T.end[0];E.style.opacity=t>=T.end[0]-TR?1:0;
+  if(t>=T.end[0]-TR){fadeUp($('#endbg .h1'),et,0);fadeUp($('#endbg .h2'),et,.1,.4,50);
+    [0,1,2,3].forEach(i=>{const a=.2+i*.22,p=eb((et-a)/.4),e=$('#t'+i);e.style.opacity=cl((et-a)/.1);e.style.transform=`scale(${.5+.5*p}) rotate(${(1-p)*(i%2?6:-6)}deg)`});
+    $('#t4').style.opacity=et>=0?1:0;
+    const cta=$('.cta');const pc=eb((et-1.9)/.4);cta.style.opacity=cl((et-1.9)/.15);cta.style.transform=`translateY(${(1-pc)*80}px) scale(${.92+.08*pc})`;
+    $('#endbg .src').style.opacity=ramp(et,2.4,.4);}
+  // progress chips
+  const R=['r5','r4','r3','r2','r1'];$('#prog').style.opacity=t>=T.r5[0]&&t<T.end[0]-TR?1:0;
+  document.querySelectorAll('#prog div').forEach((e,i)=>{const[a,b]=T[R[i]];e.className=t>=a&&t<b?'on':t>=b?'done':'';if(i==4)e.textContent=t>=a?'1위':'1위 ?'});
+  await Promise.all(P);
+};
+</script></body></html>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>양자 패닉 릴스</title>
+<style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0C0E13;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;color:#fff}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#1A1E28 0%,#0C0E13 70%)}
+.sc{position:absolute;inset:0;opacity:0}
+y,.y{color:#FFD43B;font-style:normal}
+r,.r{color:#FF4040;font-style:normal}
+/* hook */
+#hook img{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+#hook .shade{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 36%,rgba(0,0,0,.8) 56%,rgba(0,0,0,.88) 80%,rgba(0,0,0,.92))}
+#hook .hcr{position:absolute;right:40px;top:1856px;font-size:20px;font-weight:600;color:rgba(255,255,255,.7)}
+#hook .tag{position:absolute;left:60px;top:150px;font-size:32px;font-weight:700;letter-spacing:-.02em;color:#fff;background:rgba(0,0,0,.45);padding:10px 22px;border-radius:40px}
+#hook .tag i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#FF4040;margin-right:12px;vertical-align:2px}
+#hook .big{position:absolute;left:0;right:0;top:1130px;text-align:center}
+#hook .big .l1{font-size:92px;font-weight:880;letter-spacing:-.05em;line-height:1.05}
+#hook .big .l2{font-size:150px;font-weight:920;letter-spacing:-.06em;line-height:1.02;color:#FF4040;margin-top:6px}
+#hook .pill{position:absolute;left:50%;top:1520px;transform:translateX(-50%);background:#FF2E2E;color:#fff;font-size:58px;font-weight:860;letter-spacing:-.045em;padding:20px 46px;border-radius:70px;white-space:nowrap;box-shadow:0 14px 40px rgba(255,46,46,.4)}
+#hook .stamp{position:absolute;right:70px;top:880px;border:12px solid #FF2E2E;color:#FF2E2E;font-size:120px;font-weight:920;letter-spacing:-.04em;padding:6px 34px 14px;border-radius:26px;background:rgba(255,255,255,.92);transform-origin:50% 50%}
+/* chapter pages */
+.hd{position:absolute;left:70px;right:70px;top:150px}
+.hd .no{display:inline-flex;align-items:center;justify-content:center;width:92px;height:92px;border-radius:50%;background:#FF4040;font-family:"Anton";font-size:58px;color:#fff;vertical-align:middle}
+.hd .ti{display:inline-block;vertical-align:middle;margin-left:22px;font-size:82px;font-weight:900;letter-spacing:-.055em}
+.card{position:absolute;left:40px;top:330px;width:1000px;height:563px;border-radius:30px;overflow:hidden;background:#000;box-shadow:0 0 0 6px rgba(255,255,255,.95),0 30px 70px rgba(0,0,0,.6)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .cr{position:absolute;right:16px;bottom:12px;font-size:20px;font-weight:600;color:rgba(255,255,255,.85);background:rgba(0,0,0,.45);padding:5px 12px;border-radius:12px}
+.lbl{position:absolute;left:40px;top:930px;background:#fff;color:#111;font-size:34px;font-weight:820;letter-spacing:-.035em;padding:12px 26px;border-radius:14px}
+.cap{position:absolute;left:70px;right:70px;top:1040px;font-size:62px;font-weight:840;line-height:1.3;letter-spacing:-.05em}
+.cap small{display:block;margin-top:20px;font-size:34px;font-weight:600;color:#A8AEBC;letter-spacing:-.03em;line-height:1.4}
+/* intro (vance) */
+#s1 .card{top:420px}
+#s1 .lbl{top:1020px}
+#s1 .cap{top:1130px}
+/* chart */
+#s3 .big{position:absolute;left:70px;top:290px;font-family:"Anton";font-size:200px;color:#FF4040;line-height:1;letter-spacing:.01em}
+#s3 .bigs{position:absolute;left:76px;top:510px;font-size:40px;font-weight:760;letter-spacing:-.04em;color:#fff}
+#s3 .bigs b{color:#FFD43B}
+#s3 svg{position:absolute;left:40px;top:600px}
+#s3 .stats{position:absolute;left:60px;right:60px;top:1250px}
+.st{display:flex;align-items:center;justify-content:space-between;background:#1B1F29;border-radius:24px;padding:28px 36px;margin-bottom:22px;border:2px solid #2A303C}
+.st .k{font-size:38px;font-weight:700;color:#C8CDD8;letter-spacing:-.04em}
+.st .k small{display:block;font-size:26px;color:#7F8796;font-weight:600;margin-top:6px}
+.st .v{font-size:66px;font-weight:900;letter-spacing:-.05em;color:#FFD43B;white-space:nowrap}
+.src{position:absolute;left:70px;right:70px;bottom:120px;font-size:24px;color:#7F8796;font-weight:560;letter-spacing:-.02em}
+/* key diagram */
+.kd{position:absolute;left:60px;right:60px;top:1030px;display:flex;align-items:center;justify-content:space-between}
+.kb{width:330px;height:170px;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:44px;font-weight:880;letter-spacing:-.05em}
+.kb small{font-size:26px;font-weight:600;margin-top:6px;opacity:.8}
+.kb.pub{background:#243049;border:3px solid #5C7CC0}
+.kb.pri{background:#3A1E22;border:3px solid #FF4040}
+.ka{flex:1;text-align:center;font-size:28px;font-weight:760;color:#FFD43B;letter-spacing:-.03em;position:relative}
+.ka:after{content:"";display:block;height:6px;margin:12px 20px 0;background:linear-gradient(90deg,#FFD43B,#FF4040);border-radius:3px}
+#s4 .cap{top:1290px}
+/* summary */
+#s6 .h1{position:absolute;left:70px;top:150px;font-size:40px;font-weight:760;color:#FFD43B;letter-spacing:-.03em}
+#s6 .h2{position:absolute;left:70px;top:210px;font-size:84px;font-weight:920;letter-spacing:-.06em;line-height:1.1}
+#s6 .rows{position:absolute;left:60px;right:60px;top:440px}
+.rw{display:flex;align-items:center;border-bottom:2px solid #262B36;padding:26px 10px}
+.rw .d{width:200px;font-size:34px;font-weight:760;color:#8C94A4;letter-spacing:-.03em}
+.rw .n{width:330px;font-size:60px;font-weight:920;letter-spacing:-.05em;color:#FFD43B;white-space:nowrap}
+.rw .t{flex:1;font-size:34px;font-weight:680;letter-spacing:-.04em;color:#E6E9EF;line-height:1.3}
+.cta{position:absolute;left:60px;right:60px;top:1330px;background:#fff;color:#111;border-radius:34px;padding:50px 40px 44px;text-align:center}
+.cta .q{font-size:64px;font-weight:920;letter-spacing:-.055em;line-height:1.2}
+.cta .q .y{color:#E5A800}
+.cta .bt{display:flex;gap:20px;justify-content:center;margin-top:34px}
+.cta .bt div{font-size:34px;font-weight:800;letter-spacing:-.04em;padding:18px 30px;border-radius:50px;background:#111;color:#fff}
+.cta .bt div+div{background:#FF4040}
+#s6 .src{bottom:90px}
+#s6 .feed{position:absolute;left:0;right:0;top:1700px;text-align:center;opacity:0}
+#s6 .feed span{display:inline-block;background:#FFD43B;color:#111;font-size:44px;font-weight:900;letter-spacing:-.04em;padding:18px 40px;border-radius:60px;box-shadow:0 10px 40px rgba(255,212,59,.35)}
+#prog{position:absolute;left:40px;right:40px;top:60px;display:flex;gap:10px;opacity:0}
+#prog div{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden}
+#prog div i{display:block;height:100%;width:0;background:#fff}
+#brand{position:absolute;right:46px;top:86px;font-size:24px;font-weight:800;letter-spacing:.12em;color:rgba(255,255,255,.55)}
+</style></head>
+<body><div id="stage">
+
+<div class="sc" id="hook">
+  <img id="hv">
+  <div class="shade"></div>
+  <div class="tag"><i></i>실물 비트코인 · 2011년 25BTC 금화</div>
+  <div class="stamp">폭락</div>
+  <div class="big"><div class="l1">비트코인</div><div class="l2">사흘 만에 -30%</div></div>
+  <div class="pill">범인은 양자컴퓨터?</div>
+  <div class="hcr">사진: Gage Skidmore (CC BY-SA 3.0)</div>
+</div>
+
+<div class="sc" id="s1">
+  <div class="card"><img id="v1"><div class="cr">영상: The White House (Public domain)</div></div>
+  <div class="lbl">JD 밴스 美 부통령 · 비트코인 2025 콘퍼런스</div>
+  <div class="cap">1년 반 전엔 美 부통령까지<br>무대에 올라 <y>‘비트코인 지지’</y><small>그 비트코인이 한 달 새 <r>반토막</r> 났어요.<br>도대체 무슨 일이?</small></div>
+</div>
+
+<div class="sc" id="s2">
+  <div class="hd"><span class="no">1</span><span class="ti">무슨 일이야?</span></div>
+  <div class="card"><img id="v2"><div class="cr">영상: Google Quantum AI (CC BY 3.0) · 자료화면</div></div>
+  <div class="lbl" id="l2">12월 2일 · 미국 국가안보국(NSA)</div>
+  <div class="cap" id="c2a">NSA가 <y>“양자컴퓨터에 대비해<br>암호를 서둘러 바꿔라”</y> 권고<small>빅테크 8곳도 지지 입장</small></div>
+  <div class="cap" id="c2b">앞서 오픈AI·앤트로픽 연구진도<br><y>일부 암호의 수학적 약점</y>을<br>찾았다고 밝혀<small>당장 위협은 아니라는 설명에도 시장은 겁먹음</small></div>
+</div>
+
+<div class="sc" id="s3">
+  <div class="hd"><span class="no">2</span><span class="ti">얼마나 빠졌어?</span></div>
+  <div class="big" id="pct">-49%</div>
+  <div class="bigs">한 달 만에 <b>8만 → 4만 달러</b> · 2년 11개월 만의 최저</div>
+  <svg width="1000" height="600" viewBox="0 0 1000 600" id="ch"></svg>
+  <div class="stats">
+    <div class="st"><div class="k">하루 실현 손실<small>12월 3일 · 역대 최대</small></div><div class="v">40억 달러</div></div>
+    <div class="st"><div class="k">24시간 강제청산<small>롱 포지션만 36.6억 달러</small></div><div class="v">44.8억 달러</div></div>
+    <div class="st"><div class="k">공포·탐욕 지수<small>100점 만점 · 극단적 공포</small></div><div class="v">7</div></div>
+  </div>
+  <div class="src">자료: 코인베이스·코인게코(가격), 글래스노드·코인글래스 / 세계일보·데일리안 보도 · 그래프는 주요 시점 연결</div>
+</div>
+
+<div class="sc" id="s4">
+  <div class="hd"><span class="no">3</span><span class="ti">양자가 왜 무서워?</span></div>
+  <div class="card"><img id="v4"><div class="cr">영상: Google Quantum AI (CC BY 3.0) · 자료화면</div></div>
+  <div class="kd">
+    <div class="kb pub">공개키<small>누구나 볼 수 있음</small></div>
+    <div class="ka">양자컴퓨터로<br>역산?</div>
+    <div class="kb pri">개인키<small>= 지갑 열쇠</small></div>
+  </div>
+  <div class="cap" id="c4a">이론상 양자컴퓨터는<br>공개키로 <y>개인키를 계산</y>할 수 있어요<small>개인키가 털리면 코인을 그대로 빼갈 수 있음</small></div>
+  <div class="cap" id="c4b">공개키가 이미 드러난 지갑에<br><y>약 200만 개</y>가 들어 있다는 추정<small>스탠다드차타드 추정 · ‘사토시 지갑이 움직였다’ 루머까지 돌았지만 아캄은 “라벨 오류”</small></div>
+</div>
+
+<div class="sc" id="s5">
+  <div class="hd"><span class="no">4</span><span class="ti">근데 반전</span></div>
+  <div class="card"><img id="v5"><div class="cr">영상: IBM Research (CC BY 3.0) · 배속 영상</div></div>
+  <div class="lbl" id="l5">IBM 양자컴퓨터 조립 현장</div>
+  <div class="cap" id="c5a">전문가들 <y>“지금 양자 기술로는<br>턱없이 부족”</y><small>타이거리서치 “과도한 패닉셀” · 마이클 세일러도 ‘양자 패닉’이라 표현</small></div>
+  <div class="cap" id="c5b">비트코인 개발진은<br><y>1월까지 양자내성 서명</y><br>도입을 목표로 준비 중<small>비트와이즈 CEO “패닉할 이유는 없지만 보안 전환은 필요”</small></div>
+</div>
+
+<div class="sc" id="fd">
+  <div class="hd"><span class="no">5</span><span class="ti">악재 하나 더</span></div>
+  <div class="card"><img id="vf"><div class="cr">자료화면: 2025.7 연준 본부 (백악관 영상, Public domain)</div></div>
+  <div class="lbl" id="lf">12월 9일 · 미국 연준(Fed) 금리 결정</div>
+  <div class="cap" id="cfa">연준, 기준금리 <y>0.25%p 인상</y><br>연 4.00~4.25%<small>올해 두 번째 인상 · 투표권자 12명 전원 찬성</small></div>
+  <div class="cap" id="cfb">내년에 <y>두 번 더</y><br>올릴 수도 있다는 신호<small>점도표 2027년 말 금리 중앙값 4.6% · 12.10 미국 11월 물가 3.7%↑ → 위험자산 부담</small></div>
+</div>
+
+<div class="sc" id="s6">
+  <div class="h1">저장해두고 보는</div>
+  <div class="h2">숫자로 보는<br>‘양자 패닉’</div>
+  <div class="rows">
+    <div class="rw"><div class="d">12.2</div><div class="n">NSA 권고</div><div class="t">양자 대비 암호 조기 전환</div></div>
+    <div class="rw"><div class="d">12.3</div><div class="n">40억 달러</div><div class="t">하루 실현 손실, 역대 최대</div></div>
+    <div class="rw"><div class="d">12.5</div><div class="n">4만 810$</div><div class="t">장중 최저, 2년 11개월 만</div></div>
+    <div class="rw"><div class="d">12.9</div><div class="n">금리 인상</div><div class="t">연 4.00~4.25%, 내년 추가 인상 신호</div></div>
+    <div class="rw"><div class="d">노출</div><div class="n">200만 개</div><div class="t">공개키 드러난 지갑 속 BTC(추정)</div></div>
+    <div class="rw"><div class="d">1월</div><div class="n">양자내성</div><div class="t">새 서명 방식 도입 목표</div></div>
+  </div>
+  <div class="cta"><div class="q">당신이라면 지금<br><span class="y">줍줍?</span> 아니면 <r>탈출?</r></div>
+    <div class="bt"><div>코인 하는 친구에게 공유</div><div>저장</div></div></div>
+  <div class="feed"><span>자세한 내용은 피드에서 확인하세요 👉</span></div>
+  <div class="src">12월 11일 기준 보도 종합 · 투자 권유 아님</div>
+</div>
+
+<div id="prog"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div>
+<div id="brand">TREND BRIEF</div>
+</div>
+<script>
+const SRC='../out/reel/qsrc/';
+// clip sequences: [folder, frames]
+const SEQ={
+  hook:[['h1',82],['h2',61]],
+  s1:[['vc',151]],
+  s2:[['c1a',58],['c1b',61],['c1c',53],['c1d',28],['c1e',118],['c1f',67]],
+  s4:[['c3a',42],['c3b',50],['c3c',157]],
+  s5:[['c4',298]],
+  fd:[['fd1',139],['fd2',138]]
+};
+const FPS=30;
+// scene windows
+const T={hook:[0,4.7],s1:[4.7,9.65],s2:[9.65,20.55],s3:[20.55,29.5],s4:[29.5,37.8],s5:[37.8,47.6],fd:[47.6,56.6],s6:[56.6,66.0]};
+window.DURATION=66.0;
+const $=s=>document.querySelector(s);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+const eb=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ramp=(t,a,d)=>eo((t-a)/d);
+function frameOf(seq,lt){let f=Math.floor(lt*FPS+1e-6);for(const[n,c]of seq){if(f<c)return SRC+n+'/'+String(f+1).padStart(4,'0')+'.jpg';f-=c}const[n,c]=seq[seq.length-1];return SRC+n+'/'+String(c).padStart(4,'0')+'.jpg'}
+async function setImg(el,src){if(el.getAttribute('src')!==src){el.setAttribute('src',src);try{await el.decode()}catch(e){}}}
+function fadeUp(el,t,a,d=.35,dist=40){const p=ramp(t,a,d);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dist}px)`}
+function window_(el,t,a,b,d=.3,dist=40){const pin=ramp(t,a,d),pout=cl((t-(b-.2))/.2);el.style.opacity=pin*(1-pout);el.style.transform=`translateY(${(1-pin)*dist-pout*20}px)`}
+
+// chart
+const PTS=[[0,80000,'11.5','8만$'],[28,59309,'12.3','5.9만$'],[30,40810,'12.5','4만 810$'],[36,46837,'12.11','4.7만$']];
+(function(){const svg=$('#ch');const X=d=>90+d/36*830,Y=v=>40+(85000-v)/(85000-35000)*520;let g='';
+ for(const v of[40000,60000,80000]){g+=`<line x1="80" x2="960" y1="${Y(v)}" y2="${Y(v)}" stroke="#262B36" stroke-width="2"/><text x="70" y="${Y(v)+9}" fill="#6C7484" font-size="26" font-weight="600" text-anchor="end">${v/10000}만</text>`}
+ const d=PTS.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join(' ');
+ g+=`<path id="ar" d="${d} L ${X(36)} 580 L ${X(0)} 580 Z" fill="url(#gr)" opacity="0"/>`;
+ g+=`<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF4040" stop-opacity=".35"/><stop offset="1" stop-color="#FF4040" stop-opacity="0"/></linearGradient></defs>`;
+ g+=`<path id="ln" d="${d}" fill="none" stroke="#FF4040" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>`;
+ PTS.forEach((p,i)=>{const low=i==2;g+=`<g class="pt" data-i="${i}" opacity="0"><circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${low?16:11}" fill="${low?'#FFD43B':'#fff'}" stroke="#0C0E13" stroke-width="4"/><text x="${X(p[0])+(i==0?20:i==3?-6:i==1?-24:0)}" y="${Y(p[1])+(low?62:-30)}" fill="${low?'#FFD43B':'#fff'}" font-size="${low?40:34}" font-weight="880" text-anchor="${i==0?'start':i==1?'end':'middle'}">${p[3]}</text><text x="${X(p[0])+(i==0?20:i==1?-24:0)}" y="${Y(p[1])+(low?100:-72)}" fill="#8C94A4" font-size="26" font-weight="640" text-anchor="${i==0?'start':i==1?'end':'middle'}">${p[2]}${low?' 장중 최저':''}</text></g>`});
+ svg.innerHTML=g;})();
+const LN=$('#ln'),LL=LN.getTotalLength();LN.style.strokeDasharray=LL;
+
+window.render=async function(t){
+  const P=[];
+  for(const[k,[a,b]]of Object.entries(T)){const el=$('#'+k);const on=t>=a&&t<b;el.style.opacity=on?1:0;el.style.display=on?'block':'none'}
+  // progress (chapters s1..s6 grouped into 5)
+  const segs=[[4.7,9.65],[9.65,20.55],[20.55,29.5],[29.5,37.8],[37.8,47.6],[47.6,66.0]];
+  $('#prog').style.opacity=t>=T.s1[0]?1:0;
+  document.querySelectorAll('#prog i').forEach((e,i)=>e.style.width=cl((t-segs[i][0])/(segs[i][1]-segs[i][0]))*100+'%');
+  $('#brand').style.opacity=t<T.s1[0]?0:1;
+  // HOOK
+  if(t<T.hook[1]){
+    P.push(setImg($('#hv'),frameOf(SEQ.hook,t)));
+    const cut=t<2.7?t*0.6:(t-2.7)*0.8;
+    
+    $('#hv').style.filter=`brightness(${1+Math.max(0,1-cut/.12)*0.8})`;
+    const l1=$('#hook .l1'),l2=$('#hook .l2');
+    const p1=ramp(t,0,.18);l1.style.opacity=p1;l1.style.transform=`scale(${1.4-.4*p1})`;
+    const p2=eb((t-.15)/.3);l2.style.opacity=cl((t-.15)/.1);l2.style.transform=`scale(${2.2-1.2*p2})`;
+    const ps=eb((t-1.15)/.28);const st=$('#hook .stamp');st.style.opacity=cl((t-1.15)/.06);st.style.transform=`rotate(-12deg) scale(${3-2*ps})`;
+    const pp=eb((t-1.7)/.3);const pl=$('#hook .pill');pl.style.opacity=cl((t-1.7)/.1);pl.style.transform=`translateX(-50%) scale(${.6+.4*pp})`;
+    $('#hook .tag').style.opacity=ramp(t,.05,.25);
+    // shake on stamp
+    const sh=Math.max(0,1-(t-1.35)/.25)*(t>1.35?1:0);$('#stage').style.transform=`translate(${Math.sin(t*90)*14*sh}px,${Math.cos(t*77)*10*sh}px)`;
+    const ex=cl((t-4.45)/.25);$('#hook').style.opacity=1-ex;
+  } else $('#stage').style.transform='';
+  // s1
+  if(t>=T.s1[0]&&t<T.s1[1]){const lt=t-T.s1[0];P.push(setImg($('#v1'),frameOf(SEQ.s1,lt)));
+    const c=$('#s1 .card');const p=eo(lt/.4);c.style.opacity=p;c.style.transform=`scale(${.9+.1*p})`;
+    fadeUp($('#s1 .lbl'),lt,.2);fadeUp($('#s1 .cap'),lt,.35);
+    const sm=$('#s1 .cap small');sm.style.opacity=ramp(lt,2.0,.35);}
+  // s2
+  if(t>=T.s2[0]&&t<T.s2[1]){const lt=t-T.s2[0];P.push(setImg($('#v2'),frameOf(SEQ.s2,lt)));
+    chapterIn('#s2',lt);fadeUp($('#l2'),lt,.3);window_($('#c2a'),lt,.45,5.5);window_($('#c2b'),lt,5.55,99);}
+  // s3 chart
+  if(t>=T.s3[0]&&t<T.s3[1]){const lt=t-T.s3[0];
+    const hd=$('#s3 .hd');const ph=eo(lt/.35);hd.style.opacity=ph;hd.style.transform=`translateX(${(1-ph)*-60}px)`;
+    const dr=cl((lt-.3)/2.4);const de=dr<.85?dr/.85*0.87:0.87+(dr-.85)/.15*0.13;LN.style.strokeDashoffset=LL*(1-eo(dr));
+    $('#ar').setAttribute('opacity',cl((lt-2.4)/.5));
+    const shown=eo(dr);document.querySelectorAll('#s3 .pt').forEach((g,i)=>{const th=[0,.62,.85,.98][i];g.setAttribute('opacity',cl((shown-th)/.08+0.0001))});
+    const pc=cl((lt-.4)/2.4);$('#pct').textContent='-'+Math.round(49*eo(pc))+'%';
+    const pb=eb((lt-2.7)/.3);$('#pct').style.transform=`scale(${lt>2.7?1+.18*(1-pb)+.0:1})`;$('#pct').style.opacity=ramp(lt,.3,.2);$('#pct').style.transformOrigin='0 50%';
+    fadeUp($('#s3 .bigs'),lt,.8);
+    document.querySelectorAll('#s3 .st').forEach((e,i)=>{const a=5.0+i*0.8;const p=eb((lt-a)/.35);e.style.opacity=cl((lt-a)/.12);e.style.transform=`translateX(${(1-p)*120}px)`});
+    $('#s3 .src').style.opacity=ramp(lt,3,.4);}
+  // s4
+  if(t>=T.s4[0]&&t<T.s4[1]){const lt=t-T.s4[0];P.push(setImg($('#v4'),frameOf(SEQ.s4,lt)));
+    chapterIn('#s4',lt);
+    const kb=document.querySelectorAll('#s4 .kd > div');kb.forEach((e,i)=>{const a=.4+i*.45;const p=eb((lt-a)/.35);e.style.opacity=cl((lt-a)/.12);const pu=(i==2&&lt>1.7)?1+.06*Math.sin((lt-1.7)*9)*Math.max(0,1-(lt-1.7)/2.5):1;e.style.transform=`scale(${(.7+.3*p)*pu})`});
+    window_($('#c4a'),lt,1.6,4.4);window_($('#c4b'),lt,4.45,99);}
+  // s5
+  if(t>=T.s5[0]&&t<T.s5[1]){const lt=t-T.s5[0];P.push(setImg($('#v5'),frameOf(SEQ.s5,lt)));
+    chapterIn('#s5',lt);fadeUp($('#l5'),lt,.3);window_($('#c5a'),lt,.45,5.7);window_($('#c5b'),lt,5.75,99);}
+  if(t>=T.fd[0]&&t<T.fd[1]){const lt=t-T.fd[0];P.push(setImg($('#vf'),frameOf(SEQ.fd,lt)));
+    chapterIn('#fd',lt);fadeUp($('#lf'),lt,.3);window_($('#cfa'),lt,.45,4.6);window_($('#cfb'),lt,4.65,99);}
+  // s6
+  if(t>=T.s6[0]){const lt=t-T.s6[0];
+    fadeUp($('#s6 .h1'),lt,0);fadeUp($('#s6 .h2'),lt,.12,.4,60);
+    document.querySelectorAll('#s6 .rw').forEach((e,i)=>{const a=.5+i*.32;const p=eo((lt-a)/.35);e.style.opacity=p;e.style.transform=`translateX(${(1-p)*-80}px)`});
+    const cta=$('#s6 .cta');const pc=eb((lt-3.0)/.4);cta.style.opacity=cl((lt-3)/.15);cta.style.transform=`translateY(${(1-pc)*80}px) scale(${.92+.08*pc})`;
+    $('#s6 .src').style.opacity=ramp(lt,3.4,.4);
+    const fd=$('#s6 .feed');const pf=eb((lt-6.7)/.4);fd.style.opacity=cl((lt-6.7)/.12);fd.style.transform=`translateY(${(1-pf)*60}px) scale(${(.85+.15*pf)*(1+.03*Math.sin(Math.max(0,lt-7.2)*7))})`;}
+  await Promise.all(P);
+};
+function chapterIn(id,lt){const hd=$(id+' .hd');const ph=eo(lt/.35);hd.style.opacity=ph;hd.style.transform=`translateX(${(1-ph)*-60}px)`;
+  const no=$(id+' .no');const pn=eb((lt-.05)/.35);no.style.transform=`scale(${.3+.7*pn})`;
+  const c=$(id+' .card');const p=eo((lt-.1)/.4);c.style.opacity=p;c.style.transform=`translateY(${(1-p)*80}px)`;}
+</script></body></html>
