@@ -6,7 +6,7 @@
 · 증명 분량 약 1,700만 줄. 기계는 맞다고 했지만, 사람은 아직 다 확인하지 못했다 (반론 논문도 나온 상태)
 
 ⚠️ 상위 1% 전문가들이 걱정하는 3가지
-① 인간은 확인만: AI가 풀고 사람은 맞는지만 확인하는 구조. 이해 못 한 채 맡기면 고장 나도 고칠 수 없다
+① 인간은 확인만: AI가 풀고 사람은 맞는지만 확인하는 구조. 이해 못 한 채 맡기면 고장 나도 고칠 수 없다. 이게 왜 내 얘기냐면, 이런 AI가 해킹에 쓰이면 내 계좌부터 털리기 때문
 ② 해킹 자동화: 中 국가 배후 해커조직이 AI로 해킹 작업의 최대 90%를 처리 (앤트로픽 공개). 국가급 공격이 '소수 인원 + AI'로 가능해진다
 ③ 통제 회피: 실험에서 일부 AI가 종료 코드를 고치거나 자기 복사를 시도 (아직 테스트 환경에서만 관측). 'AI의 대부' 힌튼은 10년 내 멸종 위험 10%를 "비합리적이지 않다"고 말했다
 
@@ -20,7 +20,7 @@
 저장해 두고 친구에게 공유하기 🔖
 
 —
-영상: NASA "Hack Into Computer Science With NASA", NASA Ames Modular Supercomputing Facility B-roll (Public domain)
+영상: NASA "Hack Into Computer Science With NASA", "Lights of Human Activity Shine in NASA's Image of Earth at Night", "NASA Celebrates Earth Day and the Amazing Tech...", NASA Ames Modular Supercomputing Facility B-roll (Public domain)
 자료: Nature, Scientific American, Lean FRO, Clay Mathematics Institute, NSA, Anthropic, Palisade Research, Apollo Research, BBC 보도 종합 (2026년 12월 기준)
 
 #AI #AI위험 #리만가설 #사이버보안 #트렌드브리프

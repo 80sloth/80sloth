@@ -47,6 +47,13 @@ y{color:#FFD43B;font-style:normal}
 #o_hook .l1{font-size:78px;font-weight:920;letter-spacing:-.06em;line-height:1.05}
 #o_hook .l2{font-size:122px;font-weight:920;letter-spacing:-.06em;line-height:1.02;color:#FFD43B}
 #o_hook .pillh{position:absolute;left:50%;top:1530px;transform:translateX(-50%);background:#FF3B3B;font-size:46px;font-weight:860;padding:18px 40px;border-radius:60px;white-space:nowrap}
+#o_hook .hk0{position:absolute;left:0;right:0;top:290px;text-align:center;font-size:46px;font-weight:840;letter-spacing:-.04em;text-shadow:0 4px 24px rgba(0,0,0,.7)}
+#o_hook .hk0 b{color:#FFD43B}
+#o_hook .hkn{position:absolute;left:0;right:0;top:360px;text-align:center;font-family:"Anton";font-size:176px;line-height:1.1;color:#FFD43B;letter-spacing:.01em;text-shadow:0 10px 50px rgba(0,0,0,.75);white-space:nowrap}
+#o_hook .hkn small{font-family:"Pretendard";font-weight:900;font-size:92px;color:#fff;margin-left:8px}
+.hud.mine .k{font-size:40px;color:#fff}
+.hud.mine .mt{font-family:"Pretendard";font-weight:920;font-size:118px;letter-spacing:-.06em;line-height:1.05;margin-top:10px}
+.hud.mine .mt em{font-style:normal;color:#fff;background:#FF3B3B;padding:0 18px;border-radius:14px}
 #seg{position:absolute;left:56px;right:56px;top:76px;display:flex;gap:8px;opacity:0}
 #seg div{flex:1;height:7px;border-radius:4px;background:rgba(255,255,255,.25);overflow:hidden}
 #seg div i{display:block;height:100%;width:0;background:#fff}
@@ -73,9 +80,10 @@ y{color:#FFD43B;font-style:normal}
 <div id="cont"><img id="m"><div id="ins"><img id="n"><b></b></div></div>
 <div id="grad"></div><div id="leak"></div>
 <div class="ov" id="o_hook"><div class="top"><span class="chip"><i></i>WHAT'S NOW · 트렌드 브리프</span></div>
-  <div class="vs"><div class="ai">인간 <b>167년</b></div><div class="x">VS</div><div class="hu">AI가 <b>풀었다</b></div></div>
-  <div class="big"><div class="l1">그런데 그 답을</div><div class="l2">사람은 못 읽는다</div></div>
-  <div class="pillh">1,700만 줄짜리 증명</div></div>
+  <div class="hk0">인류가 <b>167년</b> 못 푼 문제, AI가 쓴 증명</div>
+  <div class="hkn"><span id="hkn">0</span><small>줄</small></div>
+  <div class="big"><div class="l1">AI가 풀었는데</div><div class="l2">사람은 못 읽는다</div></div>
+  <div class="pillh">이게 내 계좌 얘기인 이유 👇</div></div>
 <div id="scenes"></div>
 <div id="endc"><div class="bg"></div><div class="tag">저장해 두고 보는</div><div class="h"><span>AI 위험</span> 1분 정리</div><div class="rows"></div>
   <div class="q">AI에게 어디까지 맡길 수 있나요?<br><em>당신의 선은 어디?</em></div><div class="bt"><div>친구에게 공유</div><div>저장</div></div>
@@ -135,16 +143,14 @@ window.render=async function(t){
   // overlays
   const fadeOut=1-cl((t-(s.t1-TR))/.22);
   if(s.id==='hook'){ov.style.opacity=fadeOut;
-    const l1=$('#o_hook .l1'),l2=$('#o_hook .l2'),ph=$('#o_hook .pillh');
-    const ai=$('#o_hook .ai'),hu=$('#o_hook .hu'),vx=$('#o_hook .x');
-    const qa=eb(t/.3);ai.style.opacity=cl(t/.08);ai.style.transform=`translateX(${(1-qa)*-200}px)`;
-    const qh=eb((t-.15)/.3);hu.style.opacity=cl((t-.15)/.08);hu.style.transform=`translateX(${(1-qh)*200}px)`;
-    vx.style.opacity=ramp(t,.25,.2);vx.style.transform=`scale(${2-ramp(t,.25,.3)})`;
-    ai.style.setProperty('--k',eo((t-1.0)/.25));ai.style.opacity=cl(t/.08)*(1-.45*cl((t-1.0)/.3));
-    const p1=ramp(t,.45,.2);l1.style.opacity=p1;l1.style.transform=`translateY(${(1-p1)*60}px)`;
-    const p2=eb((t-.65)/.35);l2.style.opacity=cl((t-.65)/.1);l2.style.transform=`scale(${2.4-1.4*p2})`;
-    const pp=eb((t-1.4)/.3);ph.style.opacity=cl((t-1.4)/.1);ph.style.transform=`translateX(-50%) scale(${(.6+.4*pp)*(1+.035*Math.sin(Math.max(0,t-1.8)*8))})`;
-    const sh=t>.9&&t<1.2?1-(t-.9)/.3:0;$('#stage').style.transform=`translate(${Math.sin(t*90)*12*sh}px,${Math.cos(t*77)*9*sh}px)`;
+    const l1=$('#o_hook .l1'),l2=$('#o_hook .l2'),ph=$('#o_hook .pillh'),k0=$('#o_hook .hk0'),kn=$('#o_hook .hkn');
+    k0.style.opacity=ramp(t,0,.2);k0.style.transform=`translateY(${(1-ramp(t,0,.3))*-30}px)`;
+    const pc=eo((t-.1)/1.0);$('#hkn').textContent=Math.round(17000000*pc).toLocaleString('en-US');
+    const pz=eb((t-.05)/.35);kn.style.opacity=cl((t-.05)/.1);kn.style.transform=`scale(${(.4+.6*pz)*(1+.06*Math.max(0,1-Math.abs(t-1.15)/.15))})`;
+    const p1=ramp(t,.9,.2);l1.style.opacity=p1;l1.style.transform=`translateY(${(1-p1)*60}px)`;
+    const p2=eb((t-1.1)/.35);l2.style.opacity=cl((t-1.1)/.1);l2.style.transform=`scale(${2.2-1.2*p2})`;
+    const pp=eb((t-1.7)/.3);ph.style.opacity=cl((t-1.7)/.1);ph.style.transform=`translateX(-50%) scale(${(.6+.4*pp)*(1+.035*Math.sin(Math.max(0,t-2.1)*8))})`;
+    const sh=t>1.1&&t<1.4?1-(t-1.1)/.3:0;$('#stage').style.transform=`translate(${Math.sin(t*90)*12*sh}px,${Math.cos(t*77)*9*sh}px)`;
   } else $('#stage').style.transform='';
   if(s.num){ov.style.opacity=fadeOut;
     const top=ov.querySelector('.top');top.style.opacity=ramp(lt,.05,.25);top.style.transform=`translateY(${(1-ramp(lt,.05,.3))*-30}px)`;
