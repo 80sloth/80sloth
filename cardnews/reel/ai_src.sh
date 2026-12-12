@@ -9,19 +9,20 @@ ex(){ mkdir -p $O/$1; find $O/$1 -name '*.jpg' -delete; case $2 in sc.mp4) w=405
  ffmpeg -nostdin -loglevel error -y -ss $3 -t $4 -i $V/$2 -vf "${6:-}fps=30,crop=$w:$h:$5:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5" -q:v 3 $O/$1/%04d.jpg; echo $1 $(ls $O/$1|wc -l); }
 ex h1 cs.mp4 74.0 2.4 656
 ex h2 cs.mp4 82.0 1.5 656
-ex h3 cs.mp4 12.0 1.5 656
+ex h3 sc.mp4 106.0 1.5 437
 ex h4 cs.mp4 316.5 1.5 656
 ex a1 cs.mp4 6.5 2.6 656
-ex a2 cs.mp4 69.0 2.4 656
+ex a2 cs.mp4 12.0 1.8 656
 ex a3 cs.mp4 84.0 2.4 656
-ex a4 sc.mp4 186.0 2.6 437
-ex b1 cs.mp4 317.8 2.6 656
-ex b2 en.mp4 35.5 2.1 466
-ex b3 cs.mp4 65.5 2.0 656
-ex b4 ed.mp4 57.0 2.0 60
+ex a4 sc.mp4 186.0 3.2 437
+ex b1 cs.mp4 64.5 2.6 656
+ex b2 cs.mp4 317.8 2.8 656
+ex b3 cs.mp4 69.0 2.0 656
+ex b4 en.mp4 35.5 1.9 466
+ex b5 ed.mp4 57.0 2.0 60
 ex d1 cs.mp4 26.0 2.2 656
-ex d2 en.mp4 27.0 2.0 656
-ex d3 sc.mp4 112.0 1.6 437
+ex d2 en.mp4 27.0 3.0 656
+ex d3 sc.mp4 112.0 2.6 437
 ex e1 cs.mp4 60.0 4.4 656
 ex e2 cs.mp4 60.3 2.75 656 setpts=2*PTS,
 ex f1 en.mp4 12.0 3.0 656
