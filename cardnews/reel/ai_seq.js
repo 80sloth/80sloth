@@ -7,7 +7,7 @@ const cnt=(to,max,pre)=>(o,lt)=>{const p=eo((lt-.4)/2.2);o.querySelector('.hud')
 const N='영상: NASA (Public domain)';
 window.SCN=[
 {id:'hook',t0:0,t1:6.9,clips:[['h1',72],['h2',45],['h3',45],['h4',46]],cuts:[2.4,3.9,5.4],rect:TR},
-{id:'s1',num:1,t0:6.9,t1:16.2,clips:[['a1',78],['a2',72],['a3',72],['a4',78]],cuts:[1.9,4.3,6.7],chip:"WHAT'S NOW",en:"WHAT'S NOW · RIEMANN",title:'AI가 풀었다',sub:'상금 100만 달러 수학 최대 난제 ‘리만 가설’<br>2026년 11월, AI(클로드)와 함께 만든 증명',pill:'검증은 통과, 사람은 아직 확인 중',credit:N,short:'167년 난제 해결',rect:TR,
+{id:'s1',num:1,t0:6.9,t1:16.2,clips:[['a1',78],['a2',72],['a3',72],['a4',78]],cuts:[1.9,4.3,6.7],chip:"WHAT'S NOW",en:"WHAT'S NOW · RIEMANN",title:'AI가 풀었다',sub:'상금 100만 달러 수학 최대 난제 ‘리만 가설’<br>2026년 11월, AI(클로드)와 함께 만든 증명',pill:'검증은 통과, 사람은 아직 확인 중',credit:N,short:'167년간의 난제',rect:TR,
  hud:big('인류가 못 푼 시간','년'),hudFn:cnt(167,167)},
 {id:'s2',num:2,t0:16.2,t1:24.1,clips:[['b1',78],['b2',63],['b3',60],['b4',59]],cuts:[1.9,4.0,6.0],chip:'WHY IT MATTERS',en:'PROBLEM · 01',title:'인간은 확인만',sub:'AI가 풀고, 사람은 맞는지만 확인<br>이해 못 한 채 맡기는 구조',pill:'AI가 해킹에 쓰이면?',credit:N,short:'내 계좌와 직결',rect:TR,
  hud:`<div class="hud mine"><div class="k">이게 왜 내 얘기냐면</div><div class="mt">내 계좌부터<br><em>털린다</em></div></div>`,hudFn:(o,lt)=>{const h=o.querySelector('.hud');const k=o.querySelector('.hud .k'),m=o.querySelector('.mt');const a=eo((lt-2.9)/.25),q=eo((lt-4.9)/.3);h.style.opacity=1;k.style.opacity=a;m.style.opacity=cl((lt-4.9)/.1);m.style.transform=`scale(${1.6-.6*q})`;m.style.transformOrigin='0 50%'}},
