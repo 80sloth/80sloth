@@ -17,6 +17,6 @@ window.SCN=[
  hud:big('힌튼이 본 멸종 위험','%'),hudFn:cnt(10,100)},
 {id:'s5',num:5,t0:47.2,t1:58.7,clips:[['f1',156],['f2',132],['f3',78]],cuts:[4.5,8.9],chip:'그래서 지금',en:'WHAT NOW · NSA',title:'“암호 바꿔라”',sub:'12월 2일 美 국가안보국(NSA) 경고,<br>더 센 공격에도 안 뚫리는 새 암호로',pill:'AI가 와도 버틸 자물쇠로',credit:N,short:'NSA 경고',rect:TR},
 {id:'s6',num:6,t0:58.7,t1:69.7,clips:[['g1',174],['g2',84],['g3',93]],cuts:[5.1,7.9],chip:'FACT CHECK',en:'FACT CHECK · 내 계좌는?',title:'아직 안 뚫렸다',sub:'실제로 뚫린 사례는 아직 0건,<br>언제까지 안전할진 아무도 모른다',pill:'AI보다 먼저 바꿔야 산다',credit:N,short:'뚫린 사례 0',rect:TR},
-{id:'end',t0:69.7,t1:78.2,clips:[['z1',279]]}
+{id:'end',t0:69.7,t1:78.8,clips:[['z1',294]]}
 ];
 })();
