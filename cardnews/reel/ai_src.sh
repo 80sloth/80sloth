@@ -20,7 +20,7 @@ ex b6 en.mp4 14.8 2.35 656 setpts=2*PTS,
 ex b2 cs.mp4 317.8 3.2 656
 ex b3 cs.mp4 69.0 2.4 656
 ex b4 en.mp4 35.5 2.05 466 setpts=2*PTS,
-ex b5 ed.mp4 57.0 1.0 60 setpts=2*PTS,
+ex b5 ed.mp4 57.0 1.2 60 setpts=2*PTS,
 ex d1 cs.mp4 26.0 2.2 656
 ex d2 en.mp4 27.0 3.0 656
 ex d3 sc.mp4 112.0 2.6 437
