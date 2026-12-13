@@ -68,14 +68,17 @@ y{color:#FFD43B;font-style:normal}
 .rw span{flex:1;font-size:36px;font-weight:840;letter-spacing:-.04em}
 .rw small{font-size:24px;font-weight:700;color:#6B7280}
 .rw.last{background:#FFD43B}
-#endc .q{position:absolute;left:70px;right:70px;top:1290px;line-height:1.3;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:20px;text-align:center;padding:24px;font-size:40px;font-weight:840;letter-spacing:-.04em}
+#endc .q{position:absolute;left:70px;right:70px;top:1240px;line-height:1.3;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:20px;text-align:center;padding:24px;font-size:40px;font-weight:840;letter-spacing:-.04em}
 #endc .q em{font-style:normal;color:#FFD43B}
-#endc .bt{position:absolute;left:0;right:0;top:1490px;display:flex;justify-content:center;gap:18px}
+#endc .bt{position:absolute;left:0;right:0;top:1430px;display:flex;justify-content:center;gap:18px}
 #endc .bt div{font-size:32px;font-weight:800;padding:16px 28px;border-radius:50px;background:#fff;color:#111}
 #endc .bt div+div{background:#FF3B3B;color:#fff}
-#endc .feed{position:absolute;left:0;right:0;top:1600px;text-align:center;opacity:0}
+#endc .feed{position:absolute;left:0;right:0;top:1525px;text-align:center;opacity:0}
 #endc .feed span{display:inline-block;background:#FFD43B;color:#111;font-size:44px;font-weight:880;letter-spacing:-.04em;padding:18px 38px;border-radius:60px;box-shadow:0 12px 36px rgba(0,0,0,.45)}
-#endc .src{position:absolute;left:70px;right:70px;top:1740px;font-size:22px;color:rgba(255,255,255,.55);text-align:center}
+#endc .fol{position:absolute;left:0;right:0;top:1640px;text-align:center;opacity:0}
+#endc .fol span{display:inline-flex;align-items:center;gap:18px;background:#fff;color:#111;font-size:40px;font-weight:860;letter-spacing:-.04em;padding:14px 34px 14px 14px;border-radius:60px;box-shadow:0 12px 36px rgba(0,0,0,.5)}
+#endc .fol b{background:#FF3B3B;color:#fff;padding:12px 26px;border-radius:50px;font-size:42px}
+#endc .src{position:absolute;left:70px;right:70px;top:1790px;font-size:22px;color:rgba(255,255,255,.55);text-align:center}
 </style></head><body><div id="stage">
 <div id="cont"><img id="m"><div id="ins"><img id="n"><b></b></div></div>
 <div id="grad"></div><div id="leak"></div>
@@ -87,7 +90,7 @@ y{color:#FFD43B;font-style:normal}
 <div id="scenes"></div>
 <div id="endc"><div class="bg"></div><div class="tag">저장해 두고 보는</div><div class="h"><span>AI 위험</span> 1분 정리</div><div class="rows"></div>
   <div class="q">AI에게 어디까지 맡길 수 있나요?<br><em>당신의 선은 어디?</em></div><div class="bt"><div>친구에게 공유</div><div>저장</div></div>
-  <div class="feed"><span>자세한 내용은 피드에서 확인하세요 👉</span></div><div class="src">영상: NASA (Public domain) · 2026년 12월 기준 보도 종합</div></div>
+  <div class="feed"><span>자세한 내용은 피드에서 확인하세요 👉</span></div><div class="fol"><span><b>＋ 팔로우</b>다음 AI 소식, 가장 먼저</span></div><div class="src">영상: NASA (Public domain) · 2026년 12월 기준 보도 종합</div></div>
 <div id="seg"></div><div id="flash"></div>
 </div>
 <script src="ai_seq.js"></script>
@@ -171,7 +174,7 @@ window.render=async function(t){
     const qq=$('#endc .q');qq.style.opacity=ramp(lt,1.7,.3);
     const bt=$('#endc .bt');const qb=eb((lt-2.0)/.35);bt.style.opacity=cl((lt-2)/.12);bt.style.transform=`scale(${.8+.2*qb})`;
     $('#endc .src').style.opacity=ramp(lt,2.4,.4);
-    const fd=$('#endc .feed');const pf=eb((lt-4.3)/.4);fd.style.opacity=cl((lt-4.3)/.12);fd.style.transform=`translateY(${(1-pf)*60}px) scale(${(.85+.15*pf)*(1+.03*Math.sin(Math.max(0,lt-4.8)*7))})`;} else E.style.opacity=0;
+    const fd=$('#endc .feed');const pf=eb((lt-3.3)/.4);fd.style.opacity=cl((lt-3.3)/.12);fd.style.transform=`translateY(${(1-pf)*60}px) scale(${.85+.15*pf})`;const fo=$('#endc .fol');const pq=eb((lt-4.8)/.4);fo.style.opacity=cl((lt-4.8)/.12);fo.style.transform=`translateY(${(1-pq)*60}px) scale(${(.8+.2*pq)*(1+.04*Math.sin(Math.max(0,lt-5.3)*7))})`;} else E.style.opacity=0;
   await Promise.all(P);
 };
 </script></body></html>

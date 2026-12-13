@@ -31,4 +31,4 @@ ex f3 en.mp4 25.0 2.6 656
 ex g1 en.mp4 4.0 2.9 656
 ex g2 sc.mp4 76.0 2.8 437
 ex g3 en.mp4 30.0 3.1 656
-ex z1 sc.mp4 186.0 7.9 437
+ex z1 sc.mp4 186.0 9.3 437

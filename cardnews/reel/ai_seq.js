@@ -17,6 +17,6 @@ window.SCN=[
  hud:big('힌튼이 본 멸종 위험','%'),hudFn:cnt(10,100)},
 {id:'s5',num:5,t0:45.3,t1:52.6,clips:[['f1',90],['f2',72],['f3',78]],cuts:[2.3,4.7],chip:'그래서 지금',en:'WHAT NOW · NSA',title:'“암호 바꿔라”',sub:'12월 2일 美 국가안보국(NSA) 경고,<br>빅테크 8곳도 공동 지지',pill:'비트코인 5만 달러 붕괴',credit:N,short:'NSA 경고',rect:TR},
 {id:'s6',num:6,t0:52.6,t1:60.7,clips:[['g1',87],['g2',84],['g3',93]],cuts:[2.2,5.0],chip:'FACT CHECK',en:'FACT CHECK · 내 계좌는?',title:'아직 안 뚫렸다',sub:'실제로 뚫린 사례는 아직 0건,<br>남은 건 자물쇠를 바꿀 시간',pill:'문제는 ‘언제’냐',credit:N,short:'뚫린 사례 0',rect:TR},
-{id:'end',t0:60.7,t1:67.9,clips:[['z1',237]]}
+{id:'end',t0:60.7,t1:69.2,clips:[['z1',279]]}
 ];
 })();
