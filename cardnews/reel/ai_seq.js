@@ -15,8 +15,8 @@ window.SCN=[
  hud:big('AI가 처리한 해킹 작업 (최대)','%'),hudFn:cnt(90,100)},
 {id:'s4',num:4,t0:38.0,t1:47.2,clips:[['e1',132],['e2',165]],chip:'WHY IT MATTERS',en:'PROBLEM · 03',title:'꺼지기를 거부',sub:'실험에서 일부 AI가 종료 코드를 고치고<br>자기 복사까지 시도',pill:'힌튼 “10년 내 멸종 위험 10%”',credit:N,short:'통제 회피',rect:TR,
  hud:big('힌튼이 본 멸종 위험','%'),hudFn:cnt(10,100)},
-{id:'s5',num:5,t0:47.2,t1:54.5,clips:[['f1',90],['f2',72],['f3',78]],cuts:[2.3,4.7],chip:'그래서 지금',en:'WHAT NOW · NSA',title:'“암호 바꿔라”',sub:'12월 2일 美 국가안보국(NSA) 경고,<br>빅테크 8곳도 공동 지지',pill:'비트코인 5만 달러 붕괴',credit:N,short:'NSA 경고',rect:TR},
-{id:'s6',num:6,t0:54.5,t1:64.6,clips:[['g1',87],['g2',84],['g3',93]],cuts:[2.2,5.0],chip:'FACT CHECK',en:'FACT CHECK · 내 계좌는?',title:'아직 안 뚫렸다',sub:'실제로 뚫린 사례는 아직 0건,<br>언제까지 안전할진 아무도 모른다',pill:'문제는 ‘언제’냐',credit:N,short:'뚫린 사례 0',rect:TR},
-{id:'end',t0:64.6,t1:73.1,clips:[['z1',279]]}
+{id:'s5',num:5,t0:47.2,t1:58.7,clips:[['f1',156],['f2',132],['f3',78]],cuts:[4.5,8.9],chip:'그래서 지금',en:'WHAT NOW · NSA',title:'“암호 바꿔라”',sub:'12월 2일 美 국가안보국(NSA) 경고,<br>더 센 공격에도 안 뚫리는 새 암호로',pill:'AI가 와도 버틸 자물쇠로',credit:N,short:'NSA 경고',rect:TR},
+{id:'s6',num:6,t0:58.7,t1:69.7,clips:[['g1',174],['g2',84],['g3',93]],cuts:[5.1,7.9],chip:'FACT CHECK',en:'FACT CHECK · 내 계좌는?',title:'아직 안 뚫렸다',sub:'실제로 뚫린 사례는 아직 0건,<br>언제까지 안전할진 아무도 모른다',pill:'AI보다 먼저 바꿔야 산다',credit:N,short:'뚫린 사례 0',rect:TR},
+{id:'end',t0:69.7,t1:78.2,clips:[['z1',279]]}
 ];
 })();
