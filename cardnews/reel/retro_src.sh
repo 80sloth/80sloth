@@ -18,4 +18,13 @@ ex tape_c tape 15.5 4 833:1080:543:0
 ex leica pola 12 6 833:1080:543:0
 ex disney disney 11.5 5.5 370:480:135:0
 [ -s $V/lp.webm ] && ffprobe -v error $V/lp.webm && ex lp lp 3 6 555:720:362:0
+# v2: celebs in retro fashion + digicam
+ex dia_a dia 67 3 833:1080:540:0
+ex dia_b dia 93 3 833:1080:200:0
+ex gidle_c gidle4k 40.5 3 833:1080:500:0
+ex gidle_g gidle4k 32 2.5 833:1080:400:0
+ex lsf_a lsf 34.5 3 833:1080:500:0
+ex lsf_s lsf 46 2.5 833:1080:600:0
+ex onewe_c onewe 36.5 3 833:1080:543:0
+ex pl20 pl20 0 8.5 555:720:330:0
 echo "}" >> $O/counts.js
