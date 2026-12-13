@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>2026 밈 결산 릴스 v2</title>
+<style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0D0D12;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;color:#fff}
+#band{position:absolute;left:0;top:0;width:1080px;height:520px;background:#0D0D12;z-index:5}
+#band .k{position:absolute;left:56px;top:120px;display:inline-flex;align-items:center;gap:12px;background:#1E1E28;padding:10px 22px;border-radius:40px;font-size:27px;font-weight:780;letter-spacing:-.02em}
+#band .k i{width:12px;height:12px;border-radius:50%;background:#FF4B2B}
+#band .n{position:absolute;right:56px;top:112px;font-family:"Anton";font-size:48px}
+#band .n small{font-size:28px;opacity:.55}
+#band .mo{position:absolute;left:56px;top:196px;font-family:"Anton";font-size:46px;color:#FFD25E;letter-spacing:.02em}
+#band .ti{position:absolute;left:52px;right:40px;top:248px;font-size:104px;font-weight:920;letter-spacing:-.07em;line-height:1.02;white-space:nowrap}
+#band .ti.s{font-size:84px;top:262px}
+#band .me{position:absolute;left:56px;right:56px;top:378px;font-size:40px;font-weight:760;letter-spacing:-.05em;color:#C9C8D2;line-height:1.3}
+#band .me b{color:#fff}
+#band .bar{position:absolute;left:56px;right:56px;top:480px;height:6px;border-radius:6px;background:#23232E;overflow:hidden}
+#band .bar u{display:block;height:100%;background:#FF4B2B;width:0}
+#vp{position:absolute;left:0;top:520px;width:1080px;height:1400px;overflow:hidden;background:#111}
+#scene{position:absolute;inset:0}
+#scene img.ft{position:absolute;left:0;top:0;width:1080px;height:1400px;object-fit:cover}
+#scene svg{position:absolute;left:0;top:0}
+.bub{position:absolute;background:#fff;color:#111;border-radius:40px;padding:22px 34px;font-size:60px;font-weight:900;letter-spacing:-.06em;box-shadow:0 14px 40px rgba(0,0,0,.35);white-space:nowrap;transform-origin:20% 100%}
+.bub:after{content:"";position:absolute;left:70px;bottom:-30px;border:18px solid transparent;border-top:28px solid #fff}
+.tag{position:absolute;background:#FFD25E;color:#111;font-size:44px;font-weight:900;letter-spacing:-.05em;padding:12px 24px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+/* end */
+#end{position:absolute;inset:0;background:#0D0D12;opacity:0;z-index:8}
+#end .tg{position:absolute;left:0;right:0;top:250px;text-align:center}
+#end .tg span{display:inline-block;background:#FF4B2B;font-size:32px;font-weight:860;padding:10px 26px;border-radius:40px}
+#end h3{position:absolute;left:0;right:0;top:320px;text-align:center;font-size:92px;font-weight:920;letter-spacing:-.065em}
+#end h3 em{font-style:normal;color:#FFD25E}
+#end .grid{position:absolute;left:70px;right:70px;top:470px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#end .grid div{background:#FFFDF7;color:#121218;border-radius:22px;padding:20px 22px;font-size:38px;font-weight:880;letter-spacing:-.055em;display:flex;align-items:center;gap:14px;white-space:nowrap;overflow:hidden}
+#end .grid b{font-family:"Anton";font-weight:400;font-size:28px;color:#fff;background:#121218;border-radius:10px;padding:4px 10px}
+#end .q{position:absolute;left:70px;right:70px;top:1110px;text-align:center;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:22px;padding:22px;font-size:46px;font-weight:860;letter-spacing:-.05em}
+#end .q em{font-style:normal;color:#FFD25E}
+#end .bt{position:absolute;left:0;right:0;top:1260px;display:flex;justify-content:center;gap:18px}
+#end .bt div{font-size:32px;font-weight:800;padding:16px 28px;border-radius:50px;background:#fff;color:#111}
+#end .bt div+div{background:#FF3B3B;color:#fff}
+#end .fol{position:absolute;left:0;right:0;top:1370px;text-align:center;opacity:0}
+#end .fol span{display:inline-flex;align-items:center;gap:18px;background:#fff;color:#111;font-size:40px;font-weight:860;letter-spacing:-.04em;padding:14px 14px 14px 18px;border-radius:60px;box-shadow:0 12px 36px rgba(0,0,0,.5)}
+#end .fol .av{font-style:normal;width:84px;height:84px;border-radius:50%;background:#1F3B2C;color:#EADFC4;font-family:Georgia,serif;font-weight:700;font-size:23px;line-height:.92;display:flex;align-items:center;justify-content:center;text-align:left;box-shadow:0 0 0 4px #fff,0 0 0 7px #1F3B2C}
+#end .fol u{text-decoration:none;display:flex;flex-direction:column;text-align:left;line-height:1.1}
+#end .fol strong{font-size:40px;font-weight:880}
+#end .fol small{font-size:24px;font-weight:700;color:#555}
+#end .fol b{background:#FF3B3B;color:#fff;padding:12px 26px;border-radius:50px;font-size:42px}
+#end .src{position:absolute;left:70px;right:70px;top:1530px;font-size:22px;color:rgba(255,255,255,.5);text-align:center;line-height:1.5}
+</style></head><body>
+<div id="vp"><div id="scene"></div><div id="flash"></div></div>
+<div id="band"><span class="k"><i></i>2026 MEME RECAP · now.whys</span><span class="n" id="cnt"></span><div class="mo" id="mo"></div><div class="ti" id="ti"></div><div class="me" id="me"></div><div class="bar"><u id="pg"></u></div></div>
+<div id="end"><div class="tg"><span>저장해 두고 보는</span></div><h3><em>2026</em> 밈 결산</h3><div class="grid" id="grid"></div>
+  <div class="q">10개 중 몇 개 알았어? <em>댓글로 👇</em></div><div class="bt"><div>친구에게 공유</div><div>저장</div></div>
+  <div class="fol"><span><i class="av">now.<br>whys</i><u><strong>now.whys</strong><small>지금 뜨는 소식, 가장 먼저</small></u><b>＋ 팔로우</b></span></div>
+  <div class="src">영상: Wikimedia Commons (mellowrie ASMR · Nesnad · Beachfront B-Roll, CC BY/BY-SA) · 디저트 영상은 이미지 컷<br>캐릭터 일러스트: now.whys 자체 제작 · 밈 시기는 2026년 보도·커뮤니티 기준</div></div>
+<script>
+const SRC='../out/reel/meme2src/',FPS=30;
+const $=s=>document.querySelector(s);
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},
+ ebk=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},sn=Math.sin;
+/* ---------- mascot (now.whys original) ---------- */
+function M(o={}){
+ const s=o.sq||0, by=330+s*40, hy=190+s*55, aL=o.aL??200, aR=o.aR??-20, lean=o.lean||0;
+ const arm=(x,y,a,len=95)=>{const r=a*Math.PI/180,x2=x+Math.cos(r)*len,y2=y+Math.sin(r)*len;return `<path d="M${x} ${y} L${x2} ${y2}" stroke="#16161C" stroke-width="44" stroke-linecap="round"/><path d="M${x} ${y} L${x2} ${y2}" stroke="#FFF3D6" stroke-width="30" stroke-linecap="round"/>`};
+ const leg=(x,d)=>`<path d="M${x} ${by+60} Q${x+d*s*40} ${by+95} ${x} ${470}" stroke="#16161C" stroke-width="46" stroke-linecap="round" fill="none"/><path d="M${x} ${by+60} Q${x+d*s*40} ${by+95} ${x} ${470}" stroke="#FFF3D6" stroke-width="32" stroke-linecap="round" fill="none"/>`;
+ const ey=o.eye||'o', ex1=152, ex2=248, eyy=hy+5;
+ let eyes='';
+ if(ey==='o') eyes=[ex1,ex2].map(x=>`<ellipse cx="${x}" cy="${eyy}" rx="20" ry="27" fill="#16161C"/><circle cx="${x+7}" cy="${eyy-9}" r="8" fill="#fff"/>`).join('');
+ if(ey==='wide') eyes=[ex1,ex2].map(x=>`<circle cx="${x}" cy="${eyy}" r="36" fill="#fff" stroke="#16161C" stroke-width="7"/><circle cx="${x}" cy="${eyy}" r="9" fill="#16161C"/>`).join('');
+ if(ey==='shut') eyes=[ex1,ex2].map(x=>`<path d="M${x-22} ${eyy} Q${x} ${eyy+16} ${x+22} ${eyy}" stroke="#16161C" stroke-width="8" fill="none" stroke-linecap="round"/>`).join('');
+ if(ey==='flat') eyes=[ex1,ex2].map(x=>`<path d="M${x-24} ${eyy} L${x+24} ${eyy}" stroke="#16161C" stroke-width="9" stroke-linecap="round"/><path d="M${x-20} ${eyy+16} Q${x} ${eyy+24} ${x+20} ${eyy+16}" stroke="#B9A98A" stroke-width="5" fill="none"/>`).join('');
+ if(ey==='happy') eyes=[ex1,ex2].map(x=>`<path d="M${x-22} ${eyy+6} Q${x} ${eyy-20} ${x+22} ${eyy+6}" stroke="#16161C" stroke-width="9" fill="none" stroke-linecap="round"/>`).join('');
+ if(ey==='star') eyes=[ex1,ex2].map(x=>`<path transform="translate(${x} ${eyy}) scale(1.5)" d="M0-20 L6-6 L21-6 L9 3 L13 18 L0 9 L-13 18 L-9 3 L-21-6 L-6-6Z" fill="#FFC52E" stroke="#16161C" stroke-width="3"/>`).join('');
+ if(ey==='heart') eyes=[ex1,ex2].map(x=>`<path transform="translate(${x} ${eyy}) scale(1.4)" d="M0 14 C-22-2-14-20 0-10 C14-20 22-2 0 14Z" fill="#FF4B6B" stroke="#16161C" stroke-width="3"/>`).join('');
+ const mt=o.mouth||'smile', my=hy+62;
+ const mouths={smile:`<path d="M182 ${my} Q200 ${my+18} 218 ${my}" stroke="#16161C" stroke-width="8" fill="none" stroke-linecap="round"/>`,
+  flat:`<path d="M184 ${my+6} L216 ${my+6}" stroke="#16161C" stroke-width="8" stroke-linecap="round"/>`,
+  o:`<ellipse cx="200" cy="${my+8}" rx="14" ry="18" fill="#16161C"/>`,
+  open:`<path d="M168 ${my-4} Q200 ${my+62} 232 ${my-4} Z" fill="#16161C"/><path d="M182 ${my+24} Q200 ${my+44} 218 ${my+24}" fill="#FF6B7A"/>`,
+  grin:`<path d="M170 ${my-2} Q200 ${my+40} 230 ${my-2} Z" fill="#fff" stroke="#16161C" stroke-width="7"/>`,
+  zz:`<path d="M186 ${my+6} Q193 ${my} 200 ${my+6} Q207 ${my+12} 214 ${my+6}" stroke="#16161C" stroke-width="7" fill="none"/>`};
+ const acc=o.acc||[];let top='',front='',back='';
+ if(!acc.includes('nohook')) top+=`<g transform="translate(200 ${hy-122})"><path d="M-30-38 Q-30-80 8-80 Q44-80 40-48 Q36-26 6-20 L6 0" stroke="#FF4B2B" stroke-width="15" fill="none" stroke-linecap="round"/><circle cx="6" cy="20" r="9" fill="#FF4B2B"/></g>`;
+ if(acc.includes('cap')) top+=`<path d="M92 ${hy-60} Q200 ${hy-170} 308 ${hy-60} Z" fill="#2B59FF" stroke="#16161C" stroke-width="7"/><path d="M92 ${hy-62} L40 ${hy-40} L96 ${hy-38}Z" fill="#2B59FF" stroke="#16161C" stroke-width="6"/>`;
+ if(acc.includes('shades')) front+=`<g><rect x="112" y="${eyy-26}" width="80" height="48" rx="16" fill="#16161C"/><rect x="208" y="${eyy-26}" width="80" height="48" rx="16" fill="#16161C"/><path d="M190 ${eyy-8} L210 ${eyy-8}" stroke="#16161C" stroke-width="8"/><path d="M124 ${eyy-14} L150 ${eyy-14}" stroke="#fff" stroke-width="6" opacity=".7"/></g>`;
+ if(acc.includes('glasses')) front+=`<g fill="none" stroke="#6B5A3A" stroke-width="7"><circle cx="${ex1}" cy="${eyy}" r="34"/><circle cx="${ex2}" cy="${eyy}" r="34"/><path d="M186 ${eyy} L214 ${eyy}"/></g>`;
+ if(acc.includes('stache')) front+=`<path d="M200 ${my-8} Q176 ${my-22} 150 ${my+4} Q172 ${my+2} 200 ${my+4} Q228 ${my+2} 250 ${my+4} Q224 ${my-22} 200 ${my-8}Z" fill="#EDEDED" stroke="#16161C" stroke-width="5"/>`;
+ if(acc.includes('brows')) front+=`<path d="M120 ${eyy-46} L180 ${eyy-38} M220 ${eyy-38} L280 ${eyy-46}" stroke="#DDD" stroke-width="14" stroke-linecap="round"/>`;
+ if(acc.includes('band')) top+=`<rect x="82" y="${hy-70}" width="236" height="34" rx="14" fill="#FF4B2B" stroke="#16161C" stroke-width="6"/>`;
+ if(acc.includes('santa')) top+=`<path d="M86 ${hy-62} Q190 ${hy-210} 300 ${hy-110} Q318 ${hy-70} 314 ${hy-60} Z" fill="#E8283B" stroke="#16161C" stroke-width="7"/><rect x="78" y="${hy-78}" width="244" height="40" rx="20" fill="#fff" stroke="#16161C" stroke-width="6"/><circle cx="312" cy="${hy-112}" r="26" fill="#fff" stroke="#16161C" stroke-width="6"/>`;
+ const bodyFill=o.body||'#FFF3D6';
+ let bodyX='';
+ if(acc.includes('suit')) bodyX=`<path d="M200 ${by-60} L170 ${by-60} L200 ${by+60} L230 ${by-60}Z" fill="#fff"/><path d="M200 ${by-50} L188 ${by-34} L200 ${by+40} L212 ${by-34}Z" fill="#E8283B" stroke="#16161C" stroke-width="4"/>`;
+ if(acc.includes('santaB')) bodyX=`<rect x="110" y="${by+30}" width="180" height="26" fill="#fff" stroke="#16161C" stroke-width="5"/><circle cx="200" cy="${by-20}" r="8" fill="#fff" stroke="#16161C" stroke-width="3"/>`;
+ return `<g transform="rotate(${lean} 200 470)">${back}${leg(165,-1)}${leg(235,1)}
+  ${arm(118,by-30,aL)}${arm(282,by-30,aR)}
+  <ellipse cx="200" cy="${by}" rx="98" ry="${88-s*10}" fill="${bodyFill}" stroke="#16161C" stroke-width="9"/>${bodyX}
+  <circle cx="200" cy="${hy}" r="122" fill="#FFF3D6" stroke="#16161C" stroke-width="9"/>
+  ${eyes}<ellipse cx="128" cy="${hy+46}" rx="20" ry="12" fill="#FFB3B0" opacity=".85"/><ellipse cx="272" cy="${hy+46}" rx="20" ry="12" fill="#FFB3B0" opacity=".85"/>
+  ${mouths[mt]}${front}${top}</g>`;
+}
+const svgWrap=(inner,bg='')=>`<svg width="1080" height="1400" viewBox="0 0 1080 1400">${bg}${inner}</svg>`;
+const place=(m,x,y,sc=1.6,rot=0)=>`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc}) translate(-200 -470)">${m}</g>`;
+function frame(n,lt,max){const f=Math.max(1,Math.min(max,1+Math.floor(lt*FPS)));return SRC+n+'/'+String(f).padStart(4,'0')+'.jpg'}
+function foot(cuts,lt){let acc=0;for(const c of cuts){if(lt<acc+c[1])return [c[0],lt-acc+(c[3]||0)/FPS,c[2],c[4]||1];acc+=c[1]}const c=cuts[cuts.length-1];return [c[0],c[1]+(c[3]||0)/FPS,c[2],c[4]||1]}
+/* ---------- scenes ---------- */
+// each: [band month, title, title class, meaning html, voice dur, draw(lt,D) -> html]
+const VD=[3.662,4.185,3.431,3.950,2.160,4.210,5.525,3.160,3.442,3.740,2.581,3.926,5.444];
+const MEMES=[
+ ['JAN','두쫀쿠','', '두바이 쫀득쿠키 · <b>오픈런</b>까지 부른 디저트','foot',[['dzk1',2.5,82],['dzk2',3,80]]],
+ ['JAN','“아 운동 많이 된다 얘들아”','s','김동현 유튜브 훈련 영상의 <b>담담한 말투</b>에서 시작','gym'],
+ ['MAR','캐치 캐치','', '최예나 · 中 도우인 챌린지 <b>9억 뷰</b>','catch'],
+ ['MAR','상하이 버터떡','', '‘넥스트 두쫀쿠’ · 디저트 유행 <b>바통 터치</b>','foot',[['btd2',1.3,73,0,1.15],['btd1',3,74,15,1.4]]],
+ ['SPRING','자려고 누웠는데 갑자기','s','아이오아이 ‘갑자기’ 패러디 · <b>상황극 패러디</b> 폭발','bed'],
+ ['JUN','“단어 알지? 싸워”','s','월드컵 탈락 후 <b>홍명보 발언</b> 패러디 폭발','fight'],
+ ['SUMMER','거제 야호~','', '리센느 유행어 · <b>리센느 빵 60만 개</b>','geoje'],
+ ['SUMMER','완전히 야르한 아침','s','기분 좋을 때 외치는 감탄사 <b>야르!</b>','yar'],
+ ['OCT','영크크 vs 늙크크','s','세대 감성 구분법 · <b>밤티</b>·느좋과 함께','gen'],
+ ['NOV','산타 카리나','', '에스파 팬미팅 직캠 <b>950만 뷰</b> → 챌린지까지','santa'],
+];
+const SC=[];let T0=0;
+SC.push({id:'hook',t0:0,t1:3.9});T0=3.9;
+MEMES.forEach((m,i)=>{const d=Math.max(3.0,VD[i+1]+.75);SC.push({id:'m'+i,i,t0:T0,t1:T0+d});T0+=d});
+SC.push({id:'out',t0:T0,t1:T0+VD[11]+.8});T0=SC[SC.length-1].t1;
+SC.push({id:'end',t0:T0,t1:T0+VD[12]+1.3});T0=SC[SC.length-1].t1;
+window.DURATION=T0;window.SCN=SC;
+const V0=i=>.22; // voice delay into scene
+function bub(txt,x,y,lt,a,extra=''){if(lt<a)return '';const p=ebk((lt-a)/.3);return `<div class="bub" style="left:${x}px;top:${y}px;transform:scale(${p});${extra}">${txt}</div>`}
+const DRAW={
+ foot:(m,lt,D)=>{const [n,l,max,zz]=foot(m[5],lt);const z=zz*(1.04+.05*(lt/D));return `<img class="ft" src="${frame(n,l,max)}" style="transform:scale(${z});transform-origin:50% 100%">`},
+ gym:(m,lt)=>{const rep=Math.max(0,lt-.3),s=(1-Math.cos(rep*5.2))/2;const bar=`<g transform="translate(540 ${880+s*90})"><rect x="-360" y="-14" width="720" height="28" rx="12" fill="#9AA0AE" stroke="#16161C" stroke-width="6"/>${[-330,-290,290,330].map(x=>`<rect x="${x-18}" y="-90" width="36" height="180" rx="10" fill="#2C2F3A" stroke="#16161C" stroke-width="6"/>`).join('')}</g>`;
+  const sweat=[0,1,2].map(k=>{const ph=(lt*1.6+k*.33)%1;return `<path transform="translate(${400+k*130+ph*40} ${640+ph*160}) scale(${1-ph*.4})" d="M0-26 Q16 0 0 12 Q-16 0 0-26Z" fill="#7FD3FF" stroke="#16161C" stroke-width="4" opacity="${1-ph}"/>`}).join('');
+  const bg=`<rect width="1080" height="1400" fill="#3B4258"/><rect y="1080" width="1080" height="320" fill="#262A36"/>${[0,1,2,3,4,5].map(k=>`<rect x="${k*190+20}" y="120" width="150" height="760" rx="10" fill="#444C65"/>`).join('')}<text x="540" y="260" text-anchor="middle" font-family="Anton" font-size="150" fill="#FF4B2B" opacity=".9" letter-spacing="10">GYM</text>`;
+  const cnt=Math.floor(rep*5.2/(2*Math.PI))+1;
+  return svgWrap(place(M({sq:s,eye:'flat',mouth:'flat',aL:-150,aR:-30,acc:['band']}),540,1300,1.9)+bar+sweat,bg)+`<div class="tag" style="left:780px;top:1180px;font-family:Anton;font-size:64px">x${String(cnt).padStart(2,'0')}</div>`+bub('아 운동 많이 된다 얘들아…',90,330,lt,V0()+2.0,'font-size:56px')},
+ catch:(m,lt)=>{const b=Math.abs(sn(lt*7))*30,a=sn(lt*7);const bg=`<defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6FB5"/><stop offset="1" stop-color="#6B3BFF"/></linearGradient></defs><rect width="1080" height="1400" fill="url(#cg)"/>${[0,1,2].map(k=>`<path d="M${200+k*340} 0 L${80+k*340+sn(lt*2+k)*200} 1400 L${320+k*340+sn(lt*2+k)*200} 1400Z" fill="#fff" opacity=".13"/>`).join('')}<rect y="1180" width="1080" height="220" fill="#2A1450"/>`;
+  const hearts=[0,1,2,3,4].map(k=>{const ph=(lt*.7+k*.2)%1;return `<path transform="translate(${150+k*190+sn(lt*3+k)*30} ${1100-ph*900}) scale(${1.6+k%2})" d="M0 14 C-22-2-14-20 0-10 C14-20 22-2 0 14Z" fill="#fff" opacity="${(1-ph)*.9}"/>`}).join('');
+  return svgWrap(hearts+place(M({eye:'happy',mouth:'grin',aL:-120+a*50,aR:-60-a*50,lean:a*8}),540,1260-b,2.0),bg)+`<div class="tag" style="left:60px;top:60px;font-family:Anton;font-size:84px;background:#fff">CATCH CATCH ♪</div>`},
+ bed:(m,lt)=>{const hit=V0()+1.35,on=lt>hit;const sh=on?sn(lt*60)*Math.max(0,1-(lt-hit)*2)*18:0;
+  const bg=`<rect width="1080" height="1400" fill="${on?'#2B2350':'#151735'}"/><rect x="640" y="120" width="320" height="380" rx="16" fill="#0B0C22" stroke="#6E6A9E" stroke-width="12"/><circle cx="800" cy="280" r="70" fill="#FFE9A6"/><circle cx="830" cy="262" r="62" fill="#0B0C22"/><rect x="60" y="860" width="960" height="420" rx="40" fill="#5A4A8A"/><rect x="60" y="820" width="300" height="140" rx="60" fill="#F4F0FF" stroke="#16161C" stroke-width="8"/>`;
+  const zz=on?'':[0,1,2].map(k=>{const ph=(lt*.8+k*.33)%1;return `<text x="${420+ph*120}" y="${700-ph*260}" font-family="Anton" font-size="${60+k*20}" fill="#C9C3FF" opacity="${1-ph}">Z</text>`}).join('');
+  const masc=place(M({eye:on?'wide':'shut',mouth:on?'o':'zz',aL:120,aR:60,acc:[]}),450,1010,1.25,-90);
+  const blanket=`<path d="M300 880 Q620 820 1000 900 L1000 1260 L300 1260Z" fill="#8F7BD6" stroke="#16161C" stroke-width="9"/>`;
+  const bang=on?`<text x="560" y="620" font-family="Anton" font-size="${200*ebk((lt-hit)/.25)}" fill="#FFD25E" stroke="#16161C" stroke-width="8" transform="rotate(-8 560 620)">!!</text>`:'';
+  return `<div style="position:absolute;inset:0;transform:translate(${sh}px,${-sh/2}px)">`+svgWrap(masc+blanket+zz+bang,bg)+`</div>`+bub(on?'갑자기 ♪':'자려고 누웠는데…',80,60,lt,.3)},
+ fight:(m,lt)=>{const a1=V0()+2.85,a2=V0()+3.6,a3=V0()+5.08;const punch=lt>a3?ebk((lt-a3)/.3):0;
+  const bg=`<rect width="1080" height="1400" fill="#1C2433"/><rect x="60" y="80" width="960" height="560" rx="20" fill="#26412F" stroke="#8B6B3E" stroke-width="24"/><text x="540" y="${lt>a1?420:-200}" text-anchor="middle" font-family="Anton" font-size="${lt>a1?220*ebk((lt-a1)/.3):0}" fill="#F4F4F4" opacity=".92">FIGHT</text><rect y="1150" width="1080" height="250" fill="#141A26"/><rect x="380" y="1060" width="320" height="140" rx="16" fill="#3A4A68" stroke="#16161C" stroke-width="8"/>`;
+  const mic=`<g transform="translate(700 950)"><rect x="-14" y="0" width="28" height="160" rx="12" fill="#2A2A2A" stroke="#16161C" stroke-width="5"/><circle cx="0" cy="-10" r="34" fill="#555" stroke="#16161C" stroke-width="6"/></g>`;
+  const z=1+punch*.12;
+  return `<div style="position:absolute;inset:0;transform:scale(${z});transform-origin:50% 70%">`+svgWrap(place(M({eye:'flat',mouth:lt>a3?'open':'flat',aL:110,aR:-120,acc:['suit'],body:'#2A3550'}),540,1260,1.7)+mic,bg)+`</div>`+bub('단어 알지?',90,700,lt,a2)+(lt>a3?`<div class="tag" style="left:560px;top:620px;font-size:${120}px;background:#FF4B2B;color:#fff;transform:rotate(-6deg) scale(${ebk((lt-a3)/.25)})">싸워.</div>`:'')},
+ geoje:(m,lt)=>{const w=k=>`M0 ${980+k*70} ${[...Array(12)].map((_,j)=>`Q${j*100+50} ${980+k*70+sn(lt*2+j+k)*26} ${j*100+100} ${980+k*70}`).join(' ')} L1080 1400 L0 1400Z`;
+  const bg=`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EC8FF"/><stop offset="1" stop-color="#CDEFFF"/></linearGradient></defs><rect width="1080" height="1400" fill="url(#sk)"/><circle cx="860" cy="220" r="110" fill="#FFE27A"/><path d="M0 1000 Q160 760 360 980 Q520 800 700 990Z" fill="#3E8A6B"/><path d="M600 1000 Q820 820 1080 970 L1080 1000Z" fill="#2F7058"/><path d="${w(0)}" fill="#2F8BE0"/><path d="${w(1)}" fill="#1F6DC2"/><path d="${w(2)}" fill="#1757A0"/><path d="M300 1260 Q540 1140 780 1260 L820 1400 L260 1400Z" fill="#8C7A66" stroke="#16161C" stroke-width="8"/>`;
+  const a=sn(lt*9);const echo=[0,1,2].map(k=>{const st=V0()+.2+k*.45;if(lt<st)return '';const p=cl((lt-st)/1.2);return `<text x="${700}" y="${520-k*40}" font-family="Pretendard" font-weight="900" font-size="${90+p*90}" fill="#fff" stroke="#16161C" stroke-width="6" opacity="${1-p}" transform="rotate(-6 700 500)">야호~</text>`}).join('');
+  return svgWrap(echo+place(M({eye:'happy',mouth:'open',aL:-140+a*20,aR:-40-a*20,acc:[]}),540,1270,1.5),bg)+`<div class="tag" style="left:60px;top:60px">🥖 리센느 빵 60만 개</div>`+bub('거제 야호~!',100,380,lt,.15)},
+ yar:(m,lt,D)=>{const j=Math.abs(sn(lt*5))*120;const spark=[0,1,2,3,4,5].map(k=>{const ph=(lt*1.2+k/6)%1,an=k*1.05;return `<path transform="translate(${540+Math.cos(an)*(180+ph*260)} ${780+Math.sin(an)*(180+ph*200)-j}) scale(${1.4*(1-ph)})" d="M0-30 L8-8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8-8Z" fill="#FFE27A" stroke="#16161C" stroke-width="3"/>`}).join('');
+  return `<img class="ft" src="${frame('yar',lt,151)}" style="transform:scale(${1.05+.05*lt/D})"><div style="position:absolute;inset:0;background:linear-gradient(rgba(255,200,120,.25),rgba(0,0,0,0) 40%)"></div>`+svgWrap(spark+place(M({eye:'star',mouth:'grin',aL:-130,aR:-50}),540,1320-j,1.6))+(lt>V0()+2.0?`<div class="bub" style="left:80px;top:80px;font-size:64px;background:linear-gradient(90deg,#FF5E5E,#FFB443,#FFE34D,#5BDB7A,#4DA8FF,#A46BFF);color:#fff;-webkit-text-stroke:2px #16161C;transform:scale(${ebk((lt-V0()-2)/.3)})">완전히 야르한 아침이다</div>`:'')},
+ gen:(m,lt,D)=>{const bob=sn(lt*6)*14,shake=sn(lt*3)*4;
+  return `<img class="ft" src="${frame('old',lt,150)}" style="filter:blur(3px) brightness(.7)">`+svgWrap(`<rect x="0" y="0" width="540" height="1400" fill="#FF4B9A" opacity=".18"/><rect x="540" y="0" width="540" height="1400" fill="#8C7B60" opacity=".25"/>`+place(M({eye:'o',mouth:'grin',aL:-120,aR:30,acc:['cap','shades']}),280,1280+bob,1.15,-4)+place(M({eye:'flat',mouth:'flat',aL:120,aR:70,acc:['glasses','stache','brows'],lean:6+shake}),800,1290,1.15)+`<path d="M920 1010 L950 1300" stroke="#6B4A2A" stroke-width="18" stroke-linecap="round"/>`)+
+  `<div class="tag" style="left:110px;top:160px;font-size:60px;background:#FF4B9A;color:#fff">영크크</div><div class="tag" style="left:650px;top:160px;font-size:60px;background:#8C7B60;color:#fff">늙크크</div><div class="tag" style="left:470px;top:430px;font-family:Anton;font-size:80px;transform:scale(${ebk(lt/.4)})">VS</div>`},
+ santa:(m,lt)=>{const a=sn(lt*6);const snow=[...Array(22)].map((_,k)=>{const x=(k*137)%1080,ph=((lt*.25)+k*.045)%1;return `<circle cx="${x+sn(lt+k)*20}" cy="${ph*1400}" r="${5+k%4*3}" fill="#fff" opacity=".85"/>`}).join('');
+  const lights=[...Array(9)].map((_,k)=>`<circle cx="${60+k*120}" cy="${90+sn(k)*20}" r="18" fill="${['#FF4B4B','#FFD25E','#5BDB7A'][k%3]}" opacity="${.5+.5*Math.abs(sn(lt*4+k))}"/>`).join('');
+  const bg=`<rect width="1080" height="1400" fill="#1A2A4A"/><path d="M0 90 Q540 170 1080 90" stroke="#333" stroke-width="5" fill="none"/>${lights}<rect y="1150" width="1080" height="250" fill="#EAF2FF"/>`;
+  return svgWrap(snow+place(M({eye:'happy',mouth:'smile',aL:-100+a*40,aR:-80-a*40,lean:a*10,acc:['santa','santaB'],body:'#E8283B'}),540,1280-Math.abs(a)*30,1.8),bg)+`<div class="tag" style="left:60px;top:200px;background:#E8283B;color:#fff">🎅 산타 카리나</div>`},
+};
+/* end grid */
+$('#grid').innerHTML=MEMES.map((m,i)=>`<div><b>${String(i+1).padStart(2,'0')}</b>${m[1].replace(/[“”]/g,'').replace('아 운동 많이 된다 얘들아','운동 많이 된다').replace('자려고 누웠는데 갑자기','자려고 누웠는데').replace('완전히 야르한 아침','야르!')}</div>`).join('');
+let cur='';
+window.render=async function(T){
+ const sc=SC.find(s=>T>=s.t0&&T<s.t1)||SC[SC.length-1];const lt=T-sc.t0,D=sc.t1-sc.t0;
+ const band=$('#band'),scene=$('#scene');let html='';
+ $('#end').style.opacity=sc.id==='end'?1:0;
+ if(sc.id==='hook'){
+  $('#cnt').innerHTML='';$('#mo').textContent='2026';
+  $('#ti').className='ti';$('#ti').innerHTML='올해 밈 <span style="color:#FF4B2B">10개</span>';$('#me').innerHTML='몇 개나 알아? <b>👀</b>';
+  const k=Math.min(MEMES.length-1,Math.floor(lt/.36));const m=MEMES[k];html=DRAW[m[4]](m,1.8+((lt%.36)),5);
+  $('#pg').style.width='0%';
+  $('#flash').style.opacity=Math.max(0,.5-(lt%.36)/.12*.5);
+ } else if(sc.id[0]==='m'){
+  const i=sc.i,m=MEMES[i];
+  $('#cnt').innerHTML=String(i+1).padStart(2,'0')+'<small>/10</small>';$('#mo').textContent=m[0];
+  const ti=$('#ti');ti.className='ti '+m[2];ti.innerHTML=m[1];ti.style.transform=`translateX(${(1-eo(lt/.35))*-80}px)`;ti.style.opacity=cl(lt/.15);
+  $('#me').innerHTML=m[3];$('#me').style.opacity=cl((lt-.25)/.2);
+  $('#pg').style.width=((i+lt/D)/MEMES.length*100)+'%';
+  html=DRAW[m[4]](m,lt,D);
+  $('#flash').style.opacity=Math.max(0,.55-lt/.15*.55);
+ } else if(sc.id==='out'){
+  $('#cnt').innerHTML='';$('#mo').textContent='WHY';$('#ti').className='ti';$('#ti').innerHTML='밈 수명 <span style="color:#FFD25E">2주</span>';$('#me').innerHTML='크로플은 식는 데 5개월, <b>두쫀쿠는 2주</b> (이투데이)';$('#ti').style.transform='none';$('#ti').style.opacity=1;$('#me').style.opacity=1;$('#pg').style.width='100%';
+  const p1=eo((lt-.6)/.6),p2=eo((lt-1.0)/.6);
+  html=`<img class="ft" src="${frame('out',lt,150)}" style="filter:brightness(.45)">`+svgWrap(`<rect x="140" y="${1100-760*p1}" width="340" height="${760*p1}" rx="18" fill="#FF4B2B"/><rect x="600" y="${1100-70*p2}" width="340" height="${70*p2}" rx="12" fill="#FFD25E"/><text x="310" y="${1060-760*p1}" text-anchor="middle" font-family="Pretendard" font-weight="900" font-size="72" fill="#fff" opacity="${p1}">5개월</text><text x="770" y="${1000}" text-anchor="middle" font-family="Pretendard" font-weight="900" font-size="72" fill="#FFD25E" opacity="${p2}">2주</text><text x="310" y="1190" text-anchor="middle" font-family="Pretendard" font-weight="800" font-size="48" fill="#fff">크로플 (2020)</text><text x="770" y="1190" text-anchor="middle" font-family="Pretendard" font-weight="800" font-size="48" fill="#fff">두쫀쿠 (2026)</text>`);
+  $('#flash').style.opacity=Math.max(0,.55-lt/.15*.55);
+ } else {
+  const en=$('#end');en.querySelector('h3').style.transform=`scale(${.75+.25*ebk(lt/.4)})`;
+  [...$('#grid').children].forEach((e,j)=>{const a=.25+j*.07,q=ebk((lt-a)/.35);e.style.opacity=cl((lt-a)/.1);e.style.transform=`translateY(${(1-q)*60}px)`});
+  en.querySelector('.q').style.opacity=cl((lt-1.2)/.25);const bt=en.querySelector('.bt');bt.style.opacity=cl((lt-1.6)/.15);
+  const fo=en.querySelector('.fol');const fs=3.3;const pq=ebk((lt-fs)/.4);fo.style.opacity=cl((lt-fs)/.12);fo.style.transform=`translateY(${(1-pq)*60}px) scale(${(.8+.2*pq)*(1+.04*sn(Math.max(0,lt-fs-.5)*7))})`;
+ }
+ if(html!==cur){scene.innerHTML=html;cur=html;}
+ const imgs=[...scene.querySelectorAll('img')];await Promise.all(imgs.map(i=>i.decode().catch(()=>{})));
+};
+</script></body></html>
