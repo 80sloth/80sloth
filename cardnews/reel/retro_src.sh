@@ -28,3 +28,6 @@ ex lsf_s lsf 46 2.5 833:1080:600:0
 ex onewe_c onewe 36.5 3 833:1080:543:0
 ex pl20 pl20 0 8.5 555:720:330:0
 echo "}" >> $O/counts.js
+# v3: famous celebs
+ex bp_rl bp1 27.0 1.0 420:545:470:110
+ex hyuna hyuna 35 4 833:1080:470:0
