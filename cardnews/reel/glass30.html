@@ -60,7 +60,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0D0D12;font-fam
 #end .pts div{padding:18px 26px;margin-bottom:14px;font-size:36px}
 #end .pts b{font-size:40px;min-width:170px}
 #end .bt{top:1335px}
-#end .fol{top:1510px}
+#end .fol{top:1540px}
 #end .cr{top:1660px}
 #end .co{position:absolute;left:0;right:0;top:185px;text-align:center}
 #end .co small{display:block;font-size:28px;font-weight:700;color:rgba(255,255,255,.6);letter-spacing:.02em}
@@ -89,7 +89,7 @@ const pick=(...ns)=>ns.find(has)||ns[0];
 function fr(n,l,off=0){const max=CNT[n]||1;const f=Math.max(1,Math.min(max,1+off+Math.floor(l*FPS)));return SRC+n+'/'+String(f).padStart(4,'0')+'.jpg'}
 function img(n,l,o={}){const z=(o.z||1.04)+(o.dz||.04)*l/3;return `<img class="ft" src="${fr(n,l,o.off||0)}" style="transform:scale(${z});transform-origin:${o.org||'50% 50%'};${o.f?'filter:'+o.f:''}">`}
 function cuts(list,lt,o){let a=0;for(const [n,d,off] of list){if(lt<a+d)return img(n,lt-a,{...o,off:off||0});a+=d}const c=list[list.length-1];return img(c[0],lt-a+c[1],{...o,off:c[2]||0})}
-const VD=[4.534,2.769,3.294,2.792,1.538,3.237,5.941];
+const VD=[4.534,2.769,3.294,2.792,1.538,3.237,8.519];
 const PAD=[.8,.75,5,5,5,3];
 const digi=(lt)=>`<div class="rec"><i style="opacity:${sn(lt*6)>0?1:.2}"></i>REC</div><div class="bat"><i></i></div><div class="cnr" style="left:40px;top:130px;border-right:0;border-bottom:0"></div><div class="cnr" style="right:40px;top:130px;border-left:0;border-bottom:0"></div><div class="cnr" style="left:40px;bottom:150px;border-right:0;border-top:0"></div><div class="cnr" style="right:40px;bottom:150px;border-left:0;border-top:0"></div><div class="date">'26 12 13</div>`;
 const vhs=(lt)=>`<div class="osd">▶ PLAY</div><div class="osd" style="left:auto;right:54px">SP</div><div class="date" style="color:#fff;text-shadow:2px 2px 0 #000">1993 &nbsp;0${Math.floor(lt)%10}:${String(12+Math.floor(lt*3)%40).padStart(2,'0')}</div>`;
@@ -115,8 +115,8 @@ const S=[ // [title, meaning, src, draw]
  ['충전 한 번에 <em>최대 9시간</em>','일반 안경처럼 <b>그냥 쓰면 끝</b>','영상: 젠틀몬스터 · 자료: 비즈워치',(lt)=>({html:gv('batt',lt,{z:1,dz:0})+tg(60,120,58,'#fff','🔋 최대 9시간',.3,lt,'#111',-2),ui:''})],
 ];
 const SC=[];let T=0;S.forEach((s,i)=>{const d=VD[i]+PAD[i];SC.push({i,t0:T,t1:T+d});T+=d});
-SC.push({i:'end',t0:T,t1:T+VD[6]+5});T+=VD[6]+5;window.DURATION=T;window.SCN=SC;
-$('#cr').innerHTML='영상: 젠틀몬스터 공식 홈페이지 (Intelligent Eyewear) · 제품 이미지: 삼성전자 뉴스룸 (원본 그대로 사용)<br>자료: 삼성전자, 구글 코리아 블로그, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
+SC.push({i:'end',t0:T,t1:T+VD[6]+1.0});T+=VD[6]+1.0;window.DURATION=T;window.SCN=SC;
+$('#cr').innerHTML='영상: 젠틀몬스터 공식 홈페이지 (Intelligent Eyewear, 사용 허락) · 제품 이미지: 삼성전자 뉴스룸 (원본 그대로 사용)<br>자료: 삼성전자, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
 let cur='';
 window.render=async function(t){
  const sc=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const lt=t-sc.t0,D=sc.t1-sc.t0;
@@ -130,7 +130,7 @@ window.render=async function(t){
   const en=$('#end');en.querySelector('.co').style.transform=`scale(${.8+.2*ebk(lt/.4)})`;en.querySelector('.tg').style.transform=`rotate(-2deg) scale(${ebk((lt-.5)/.4)})`;[...en.querySelectorAll('.lu div')].forEach((e,j)=>{const a=.15+j*.09;e.style.opacity=cl((lt-a)/.12);e.style.transform=`scale(${.85+.15*ebk((lt-a)/.35)})`});
   [...en.querySelectorAll('.pts div')].forEach((e,j)=>{const a=.8+j*.18;e.style.opacity=cl((lt-a)/.12);e.style.transform=`translateX(${(1-eo((lt-a)/.35))*-80}px)`});
   
-  const fo=en.querySelector('.fol'),fs=1.6,pq=ebk((lt-fs)/.4);fo.style.opacity=cl((lt-fs)/.12);fo.style.transform=`translateY(${(1-pq)*60}px) scale(${(.8+.2*pq)*(1+.04*sn(Math.max(0,lt-fs-.5)*7))})`;
+  const fo=en.querySelector('.fol'),fs=6.1,pq=ebk((lt-fs)/.4);fo.style.opacity=cl((lt-fs)/.12);fo.style.transform=`translateY(${(1-pq)*60}px) scale(${(.8+.2*pq)*(1+.04*sn(Math.max(0,lt-fs-.5)*7))})`;
  }
  const tr=sc.i!=='end'&&lt<.15?1-lt/.15:0;
  $('#flash').style.opacity=Math.max(r.flash||0,tr*.6);$('#scan').style.opacity=r.scan||0;$('#ui').innerHTML=r.ui||'';
