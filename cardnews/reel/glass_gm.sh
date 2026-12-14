@@ -10,6 +10,6 @@ v trA fc1_ko_mo.mp4 0.6 4.6 $P
 v trB fc1_ko_mo.mp4 4.4 4.6 $P
 v style fc3_ko_mo.mp4 2.6 4.4 $P
 v nav fc8_ko_mo.mp4 0.9 3.0 $P
-v cam et_camera.webm 0 4.4 $Q
-v batt et_battery.webm 1.2 4.4 $Q
+v cam fc7_ko_mo.mp4 2.2 4.4 $P
+v batt fc2_ko_mo.mp4 6.0 4.4 $P
 echo "});" >> $O/counts.js
