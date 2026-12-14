@@ -6,6 +6,6 @@ v(){ mkdir -p $O/$1; find $O/$1 -name '*.jpg' -delete
  n=$(ls $O/$1|wc -l); echo $1 $n; echo -n "\"gm/$1\":$n," >> $O/counts.js; }
 P="scale=1120:1400:flags=lanczos,crop=1080:1400:20:0"
 Q="scale=1080:1080:flags=lanczos,pad=1080:1400:0:160:black"
-v trA fc1_ko_mo.mp4 0.6 4.6 $P; v trB fc1_ko_mo.mp4 4.6 8.6 $P; v style fc3_ko_mo.mp4 2.6 4.4 $P
+v trA fc1_ko_mo.mp4 0.6 8.0 $P; v trB fc1_ko_mo.mp4 8.6 8.6 $P; v style fc3_ko_mo.mp4 2.6 4.4 $P
 v nav fc8_ko_mo.mp4 0.9 6.9 $P; v cam fc7_ko_mo.mp4 1.0 8.2 $P; v batt fc2_ko_mo.mp4 5.0 6.3 $P
 echo "});" >> $O/counts.js
