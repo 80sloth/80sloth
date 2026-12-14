@@ -62,10 +62,17 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0D0D12;font-fam
 #end .bt{top:1335px}
 #end .fol{top:1415px}
 #end .cr{top:1570px}
+#end .co{position:absolute;left:0;right:0;top:185px;text-align:center}
+#end .co small{display:block;font-size:28px;font-weight:700;color:rgba(255,255,255,.6);letter-spacing:.02em}
+#end .co b{display:block;font-family:Anton;font-weight:400;font-size:78px;letter-spacing:.01em;line-height:1.05;margin-top:4px}
+#end .co b i{font-style:normal;color:#FFD25E;margin:0 16px;font-family:Pretendard;font-weight:300}
+#end .co p{font-size:30px;font-weight:800;color:#FFD25E;margin-top:4px}
+#end .lu{top:370px!important}
+#end .lu img{height:228px!important}
 </style></head><body>
 <div id="vp"><div id="scene"></div><svg id="grain" width="1080" height="1400"><filter id="n"><feTurbulence id="tb" type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="1"/></filter><rect width="1080" height="1400" filter="url(#n)"/></svg><div id="scan"></div><div id="ui"></div><div id="flash"></div></div>
 <div id="band"><span class="k"><i></i>WHY NOW · now.whys</span><span class="src" id="src"></span><div class="ti" id="ti"></div><div class="me" id="me"></div></div>
-<div id="end"><div class="tg"><span>저장해 두고 고르는</span></div><h3>한국 출시 <em>라인업</em></h3>
+<div id="end"><div class="tg"><span>🔥 사전예약 몇 시간 만에 품절</span></div><div class="co"><small>Google · Gemini</small><b>SAMSUNG<i>×</i>GENTLE MONSTER</b><p>한국 출시 라인업</p></div>
  <div class="lu"><div><img src="../out/reel/glasssrc/lineup8/1.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/2.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/3.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/4.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/5.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/6.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/7.jpg"></div><div><img src="../out/reel/glasssrc/lineup8/8.jpg"></div></div>
  <div class="fol"><span><i class="av">now.<br>whys</i><u><strong>now.whys</strong><small>지금 뜨는 소식, 가장 먼저</small></u><b>＋ 팔로우</b></span></div>
  <div class="cr" id="cr"></div></div>
@@ -79,7 +86,7 @@ const pick=(...ns)=>ns.find(has)||ns[0];
 function fr(n,l,off=0){const max=CNT[n]||1;const f=Math.max(1,Math.min(max,1+off+Math.floor(l*FPS)));return SRC+n+'/'+String(f).padStart(4,'0')+'.jpg'}
 function img(n,l,o={}){const z=(o.z||1.04)+(o.dz||.04)*l/3;return `<img class="ft" src="${fr(n,l,o.off||0)}" style="transform:scale(${z});transform-origin:${o.org||'50% 50%'};${o.f?'filter:'+o.f:''}">`}
 function cuts(list,lt,o){let a=0;for(const [n,d,off] of list){if(lt<a+d)return img(n,lt-a,{...o,off:off||0});a+=d}const c=list[list.length-1];return img(c[0],lt-a+c[1],{...o,off:c[2]||0})}
-const VD=[3.249,3.031,3.231,3.845,1.183,2.881,2.378];
+const VD=[3.249,3.031,3.231,3.845,1.183,2.881,5.941];
 const digi=(lt)=>`<div class="rec"><i style="opacity:${sn(lt*6)>0?1:.2}"></i>REC</div><div class="bat"><i></i></div><div class="cnr" style="left:40px;top:130px;border-right:0;border-bottom:0"></div><div class="cnr" style="right:40px;top:130px;border-left:0;border-bottom:0"></div><div class="cnr" style="left:40px;bottom:150px;border-right:0;border-top:0"></div><div class="cnr" style="right:40px;bottom:150px;border-left:0;border-top:0"></div><div class="date">'26 12 13</div>`;
 const vhs=(lt)=>`<div class="osd">▶ PLAY</div><div class="osd" style="left:auto;right:54px">SP</div><div class="date" style="color:#fff;text-shadow:2px 2px 0 #000">1993 &nbsp;0${Math.floor(lt)%10}:${String(12+Math.floor(lt*3)%40).padStart(2,'0')}</div>`;
 const pop=(lt,a,d=.3)=>ebk((lt-a)/d);
@@ -112,7 +119,7 @@ window.render=async function(t){
   const ti=$('#ti');ti.innerHTML=s[0];ti.style.transform=`translateX(${(1-eo(lt/.3))*-70}px)`;ti.style.opacity=cl(lt/.12);
   $('#me').innerHTML=s[1];$('#me').style.opacity=cl((lt-.2)/.2);$('#src').textContent=s[2]?'출처: '+s[2]:'';
  } else {
-  const en=$('#end');en.querySelector('h3').style.transform=`scale(${.8+.2*ebk(lt/.4)})`;[...en.querySelectorAll('.lu div')].forEach((e,j)=>{const a=.15+j*.09;e.style.opacity=cl((lt-a)/.12);e.style.transform=`scale(${.85+.15*ebk((lt-a)/.35)})`});
+  const en=$('#end');en.querySelector('.co').style.transform=`scale(${.8+.2*ebk(lt/.4)})`;en.querySelector('.tg').style.transform=`rotate(-2deg) scale(${ebk((lt-.5)/.4)})`;[...en.querySelectorAll('.lu div')].forEach((e,j)=>{const a=.15+j*.09;e.style.opacity=cl((lt-a)/.12);e.style.transform=`scale(${.85+.15*ebk((lt-a)/.35)})`});
   [...en.querySelectorAll('.pts div')].forEach((e,j)=>{const a=.8+j*.18;e.style.opacity=cl((lt-a)/.12);e.style.transform=`translateX(${(1-eo((lt-a)/.35))*-80}px)`});
   
   const fo=en.querySelector('.fol'),fs=1.6,pq=ebk((lt-fs)/.4);fo.style.opacity=cl((lt-fs)/.12);fo.style.transform=`translateY(${(1-pq)*60}px) scale(${(.8+.2*pq)*(1+.04*sn(Math.max(0,lt-fs-.5)*7))})`;
