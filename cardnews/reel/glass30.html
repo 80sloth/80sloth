@@ -90,6 +90,7 @@ function fr(n,l,off=0){const max=CNT[n]||1;const f=Math.max(1,Math.min(max,1+off
 function img(n,l,o={}){const z=(o.z||1.04)+(o.dz||.04)*l/3;return `<img class="ft" src="${fr(n,l,o.off||0)}" style="transform:scale(${z});transform-origin:${o.org||'50% 50%'};${o.f?'filter:'+o.f:''}">`}
 function cuts(list,lt,o){let a=0;for(const [n,d,off] of list){if(lt<a+d)return img(n,lt-a,{...o,off:off||0});a+=d}const c=list[list.length-1];return img(c[0],lt-a+c[1],{...o,off:c[2]||0})}
 const VD=[3.249,3.031,3.294,2.792,1.538,2.881,5.941];
+const PAD=[.8,.75,5,5,5,3];
 const digi=(lt)=>`<div class="rec"><i style="opacity:${sn(lt*6)>0?1:.2}"></i>REC</div><div class="bat"><i></i></div><div class="cnr" style="left:40px;top:130px;border-right:0;border-bottom:0"></div><div class="cnr" style="right:40px;top:130px;border-left:0;border-bottom:0"></div><div class="cnr" style="left:40px;bottom:150px;border-right:0;border-top:0"></div><div class="cnr" style="right:40px;bottom:150px;border-left:0;border-top:0"></div><div class="date">'26 12 13</div>`;
 const vhs=(lt)=>`<div class="osd">▶ PLAY</div><div class="osd" style="left:auto;right:54px">SP</div><div class="date" style="color:#fff;text-shadow:2px 2px 0 #000">1993 &nbsp;0${Math.floor(lt)%10}:${String(12+Math.floor(lt*3)%40).padStart(2,'0')}</div>`;
 const pop=(lt,a,d=.3)=>ebk((lt-a)/d);
@@ -113,7 +114,7 @@ const S=[ // [title, meaning, src, draw]
  ['길 안내도 <em>말로</em>','“어제 갔던 말차 가게로 안내해 줘”','영상: 젠틀몬스터',(lt)=>({html:gv('nav',lt)+tg(60,130,56,'#5BFF8A','🧭 길 안내',.1,lt),ui:''})],
  ['<em>41g</em> · 최대 9시간','일반 안경처럼 <b>가볍게</b>','영상: 젠틀몬스터 · 자료: 비즈워치',(lt)=>({html:gv('batt',lt,{z:1,dz:0})+(lt>.3?`<div class="big" style="top:0px;text-align:right;left:auto;right:60px;font-family:Anton;font-size:150px;line-height:1;color:#FFD25E;transform:scale(${pop(lt,.3)})">41g</div>`:'')+tg(60,200,58,'#fff','🔋 최대 9시간',1.0,lt,'#111',2),ui:''})],
 ];
-const SC=[];let T=0;S.forEach((s,i)=>{const d=VD[i]+(i===0?.8:.75);SC.push({i,t0:T,t1:T+d});T+=d});
+const SC=[];let T=0;S.forEach((s,i)=>{const d=VD[i]+PAD[i];SC.push({i,t0:T,t1:T+d});T+=d});
 SC.push({i:'end',t0:T,t1:T+VD[6]+5});T+=VD[6]+5;window.DURATION=T;window.SCN=SC;
 $('#cr').innerHTML='영상: 젠틀몬스터 공식 홈페이지 (Intelligent Eyewear) · 제품 이미지: 삼성전자 뉴스룸 (원본 그대로 사용)<br>자료: 삼성전자, 구글 코리아 블로그, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
 let cur='';
