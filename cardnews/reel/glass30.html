@@ -79,7 +79,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0D0D12;font-fam
  <div class="lu"><div><img src="../out/reel/glasssrc/sn/gm1.jpg"></div><div><img src="../out/reel/glasssrc/sn/gm2.jpg"></div><div><img src="../out/reel/glasssrc/sn/gm3.jpg"></div><div><img src="../out/reel/glasssrc/sn/gm4.jpg"></div><div><img src="../out/reel/glasssrc/sn/gm5.jpg"></div><div><img src="../out/reel/glasssrc/sn/gm6.jpg"></div><div><img src="../out/reel/glasssrc/sn/gm_logo.jpg"></div><div class="more"><b>＋</b>총 16종</div></div>
  <div class="fol"><span><i class="av">now.<br>whys</i><u><strong>now.whys</strong><small>지금 뜨는 소식, 가장 먼저</small></u><b>＋ 팔로우</b></span></div>
  <div class="cr" id="cr"></div></div>
-<script src="../out/reel/glasssrc/counts.js"></script>
+<script src="../out/reel/glasssrc/counts.js"></script><script src="../out/reel/glasssrc/gm/counts.js"></script>
 <script>
 const SRC='../out/reel/glasssrc/',FPS=30,CNT=window.CNT||{};
 const $=s=>document.querySelector(s);
@@ -104,17 +104,18 @@ const note='<div style="position:absolute;left:40px;bottom:36px;font-size:24px;f
 const SN='../out/reel/glasssrc/sn/';
 const card=(n,lt)=>{const e=eo(lt/.45);return `<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,#2a2a33 0%,#0D0D12 70%)"></div><img src="${SN}${n}.jpg" style="position:absolute;left:0;top:396px;width:1080px;height:608px;opacity:${cl(lt/.2)};transform:translateY(${(1-e)*50}px) scale(${.94+.06*e});box-shadow:0 30px 80px rgba(0,0,0,.6)">`};
 const tg=(l,t,fs,bg,txt,at,lt,col='#111',rot=0)=>lt>at?`<div class="tag" style="left:${l}px;top:${t}px;font-size:${fs}px;background:${bg};color:${col};transform:rotate(${rot}deg) scale(${pop(lt,at)})">${txt}</div>`:'';
+const gv=(n,lt,o={})=>img('gm/'+n,lt,{z:1.02,dz:.03,...o});
 const S=[ // [title, meaning, src, draw]
- ['통역사 없이 <em>45분</em>','안경만 쓰고 <b>한국어 ↔ 영어 인터뷰</b>','구글 코리아 블로그 · 뉴스탭',(lt)=>({html:card('gm_model',lt)+tg(70,150,60,'#fff','🎙 통역사 ✕',.3,lt,'#111',-3)+(lt>1.2?`<div class="big" style="top:1050px;font-family:Anton;font-size:250px;line-height:1;color:#FFD25E;transform:scale(${pop(lt,1.2)})">${String(Math.round(45*eo((lt-1.2)/1.1))).padStart(2,'0')}:00</div>`:''),ui:''})],
- ['삼성 × <em>젠틀몬스터</em>','구글 <b>제미나이</b> 탑재 AI 안경','삼성전자 뉴스룸',(lt)=>({html:card('gm_logo',lt)+tg(90,170,62,'#1428A0','SAMSUNG × GENTLE MONSTER',.4,lt,'#fff',-3)+tg(300,1090,60,'#fff','✦ Gemini 탑재',1.3,lt,'#111',2),ui:''})],
- ['귀로 듣는 <em>실시간 통역</em>','외국어 → <b>한국어 음성</b>으로 바로','구글 코리아 블로그 · 비즈니스포스트',(lt)=>({html:card('gm1',lt)+tg(70,170,58,'#5BFF8A','🌐 실시간 통역',.2,lt)+tg(150,1080,60,'#fff','🗣 외국어 → 🇰🇷 한국어',1.0,lt,'#111',-2)+tg(560,1210,48,'#FFD25E','70개+ 언어',1.8,lt,'#111',3),ui:''})],
- ['보는 그대로 <em>찰칵</em>','폰 없이 <b>사진 · 영상</b> 촬영','삼성전자',(lt)=>({html:card('gm3',lt)+tg(70,170,58,'#fff','📷 보는 그대로 촬영',.2,lt)+tg(300,1090,58,'#FF4B2B','📱 꺼낼 필요 ✕',1.2,lt,'#fff',2),ui:''})],
- ['길 안내도 <em>말로</em>','“근처 카페 가는 길?”','삼성전자',(lt)=>({html:card('gm2',lt)+tg(70,170,56,'#5BFF8A','🧭 길 안내',.15,lt)+tg(170,1090,54,'#fff','“근처 카페 가는 길?”',.5,lt,'#111',-2),ui:''})],
- ['<em>41g</em> · 최대 9시간','일반 안경처럼 <b>가볍게</b>','삼성전자 · 비즈워치',(lt)=>({html:card('gm4',lt)+(lt>.3?`<div class="big" style="top:110px;font-family:Anton;font-size:240px;line-height:1;color:#FFD25E;transform:scale(${pop(lt,.3)})">41g</div>`:'')+tg(330,1090,62,'#fff','🔋 최대 9시간',1.2,lt,'#111',2),ui:''})],
+ ['통역사 없이 <em>45분</em>','안경만 쓰고 <b>한국어 ↔ 영어 인터뷰</b>','구글 코리아 블로그 · 영상: 젠틀몬스터',(lt)=>({html:gv('trA',lt)+tg(60,120,58,'#fff','🎙 통역사 ✕',.3,lt,'#111',-3)+(lt>1.3?`<div class="big" style="top:230px;font-family:Anton;font-size:200px;line-height:1;color:#FFD25E;-webkit-text-stroke:4px #111;transform:scale(${pop(lt,1.3)})">${String(Math.round(45*eo((lt-1.3)/1.1))).padStart(2,'0')}:00</div>`:''),ui:'',flash:lt<.12?.5:0})],
+ ['삼성 × <em>젠틀몬스터</em>','구글 <b>제미나이</b> 탑재 AI 안경','영상: 젠틀몬스터',(lt)=>({html:gv('style',lt)+tg(60,130,58,'#1428A0','SAMSUNG × GENTLE MONSTER',.3,lt,'#fff',-3)+tg(60,240,52,'#fff','✦ Gemini 탑재',1.2,lt,'#111',2),ui:''})],
+ ['귀로 듣는 <em>실시간 통역</em>','외국어 → <b>한국어</b>로 바로','영상: 젠틀몬스터',(lt)=>({html:gv('trB',lt)+tg(60,130,56,'#5BFF8A','🌐 실시간 통역',.2,lt)+tg(560,130,48,'#FFD25E','70개+ 언어',1.2,lt,'#111',3),ui:''})],
+ ['보는 그대로 <em>찰칵</em>','1200만 화소 카메라 · <b>폰 없이 촬영</b>','영상: 젠틀몬스터',(lt)=>({html:gv('cam',lt,{z:1,dz:0})+tg(60,40,58,'#fff','📷 보는 그대로 촬영',.2,lt)+tg(300,1270,56,'#FF4B2B','📱 꺼낼 필요 ✕',1.2,lt,'#fff',2),ui:''})],
+ ['길 안내도 <em>말로</em>','“어제 갔던 말차 가게로 안내해 줘”','영상: 젠틀몬스터',(lt)=>({html:gv('nav',lt)+tg(60,130,56,'#5BFF8A','🧭 길 안내',.1,lt),ui:''})],
+ ['<em>41g</em> · 최대 9시간','일반 안경처럼 <b>가볍게</b>','영상: 젠틀몬스터 · 자료: 비즈워치',(lt)=>({html:gv('batt',lt,{z:1,dz:0})+(lt>.3?`<div class="big" style="top:0px;font-family:Anton;font-size:150px;line-height:1;color:#FFD25E;transform:scale(${pop(lt,.3)})">41g</div>`:'')+tg(330,1270,58,'#fff','🔋 최대 9시간',1.0,lt,'#111',2),ui:''})],
 ];
 const SC=[];let T=0;S.forEach((s,i)=>{const d=VD[i]+(i===0?.8:.75);SC.push({i,t0:T,t1:T+d});T+=d});
 SC.push({i:'end',t0:T,t1:T+VD[6]+5});T+=VD[6]+5;window.DURATION=T;window.SCN=SC;
-$('#cr').innerHTML='제품 이미지: 삼성전자 뉴스룸 (원본 그대로 사용)<br>자료: 삼성전자, 구글 코리아 블로그, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
+$('#cr').innerHTML='영상: 젠틀몬스터 공식 홈페이지 (Intelligent Eyewear) · 제품 이미지: 삼성전자 뉴스룸 (원본 그대로 사용)<br>자료: 삼성전자, 구글 코리아 블로그, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
 let cur='';
 window.render=async function(t){
  const sc=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const lt=t-sc.t0,D=sc.t1-sc.t0;
