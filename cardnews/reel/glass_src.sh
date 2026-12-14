@@ -32,11 +32,17 @@ ex lens rokid 14.2 2.6 833:1080:543:0
 expad conv rokid 313 4 300
 expad tvtr rokid 342 3.5 840
 exg samA 0.5 5
-exg samB 6.4 2.6
+exg samB 6.4 4
 ex phone rokid 354 3 833:1080:620:0
 mkdir -p $O/lineup
 ffmpeg -nostdin -loglevel error -y -i $V/sam_square.jpg -vf "crop=1800:880:150:200,scale=900:-2" -q:v 2 $O/lineup/1.jpg
 ffmpeg -nostdin -loglevel error -y -i $V/sam_blue.jpg -vf "crop=600:300:20:60,scale=900:-2:flags=lanczos" -q:v 2 $O/lineup/2.jpg
 ffmpeg -nostdin -loglevel error -y -ss 4.7 -i $V/samsung.gif -frames:v 1 -vf "crop=560:300:20:20,scale=900:-2:flags=lanczos" -q:v 2 $O/lineup/3.jpg
 ffmpeg -nostdin -loglevel error -y -ss 5.6 -i $V/samsung.gif -frames:v 1 -vf "crop=560:300:20:20,scale=900:-2:flags=lanczos" -q:v 2 $O/lineup/4.jpg
+mkdir -p $O/lineup8; L=$O/lineup8; F="scale=600:-2:flags=lanczos,unsharp=5:5:0.5"
+ffmpeg -nostdin -loglevel error -y -i $V/sam_square.jpg -vf "crop=1800:880:150:200,$F" -q:v 2 $L/1.jpg
+ffmpeg -nostdin -loglevel error -y -i $V/sam_blue.jpg -vf "crop=600:290:20:65,$F" -q:v 2 $L/2.jpg
+i=3; for t in "240:0" "0:134" "480:134" "240:134"; do ffmpeg -nostdin -loglevel error -y -i $V/sam_six.jpg -vf "crop=236:110:${t%:*}+2:${t#*:}+20,$F" -q:v 2 $L/$i.jpg; i=$((i+1)); done
+ffmpeg -nostdin -loglevel error -y -ss 4.7 -i $V/samsung.gif -frames:v 1 -vf "crop=560:280:20:28,$F" -q:v 2 $L/7.jpg
+ffmpeg -nostdin -loglevel error -y -ss 5.6 -i $V/samsung.gif -frames:v 1 -vf "crop=560:280:20:28,$F" -q:v 2 $L/8.jpg
 echo "}" >> $O/counts.js
