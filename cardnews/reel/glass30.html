@@ -89,7 +89,7 @@ const pick=(...ns)=>ns.find(has)||ns[0];
 function fr(n,l,off=0){const max=CNT[n]||1;const f=Math.max(1,Math.min(max,1+off+Math.floor(l*FPS)));return SRC+n+'/'+String(f).padStart(4,'0')+'.jpg'}
 function img(n,l,o={}){const z=(o.z||1.04)+(o.dz||.04)*l/3;return `<img class="ft" src="${fr(n,l,o.off||0)}" style="transform:scale(${z});transform-origin:${o.org||'50% 50%'};${o.f?'filter:'+o.f:''}">`}
 function cuts(list,lt,o){let a=0;for(const [n,d,off] of list){if(lt<a+d)return img(n,lt-a,{...o,off:off||0});a+=d}const c=list[list.length-1];return img(c[0],lt-a+c[1],{...o,off:c[2]||0})}
-const VD=[7.005,2.769,3.294,2.792,1.538,3.237,5.941];
+const VD=[6.539,2.769,3.294,2.792,1.538,3.237,5.941];
 const PAD=[.8,.75,5,5,5,3];
 const digi=(lt)=>`<div class="rec"><i style="opacity:${sn(lt*6)>0?1:.2}"></i>REC</div><div class="bat"><i></i></div><div class="cnr" style="left:40px;top:130px;border-right:0;border-bottom:0"></div><div class="cnr" style="right:40px;top:130px;border-left:0;border-bottom:0"></div><div class="cnr" style="left:40px;bottom:150px;border-right:0;border-top:0"></div><div class="cnr" style="right:40px;bottom:150px;border-left:0;border-top:0"></div><div class="date">'26 12 13</div>`;
 const vhs=(lt)=>`<div class="osd">▶ PLAY</div><div class="osd" style="left:auto;right:54px">SP</div><div class="date" style="color:#fff;text-shadow:2px 2px 0 #000">1993 &nbsp;0${Math.floor(lt)%10}:${String(12+Math.floor(lt*3)%40).padStart(2,'0')}</div>`;
@@ -107,7 +107,7 @@ const card=(n,lt)=>{const e=eo(lt/.45);return `<div style="position:absolute;ins
 const tg=(l,t,fs,bg,txt,at,lt,col='#111',rot=0)=>lt>at?`<div class="tag" style="left:${l}px;top:${t}px;font-size:${fs}px;background:${bg};color:${col};transform:rotate(${rot}deg) scale(${pop(lt,at)})">${txt}</div>`:'';
 const gv=(n,lt,o={})=>img('gm/'+n,lt,{z:1.02,dz:.03,...o});
 const S=[ // [title, meaning, src, draw]
- ['외국어 울렁증, <em>안경</em>이 끝냄','<b>삼성 × 젠틀몬스터</b> AI 안경 · 끝에 <b>한국 출시 디자인</b>','영상: 젠틀몬스터',(lt)=>({html:gv('trA',lt)+tg(60,120,58,'#fff','😰 외국어 울렁증',.2,lt,'#111',-3)+tg(60,230,58,'#2BD46B','👓 안경 하나로 해결',1.1,lt,'#111',2)+tg(60,340,54,'#111','SAMSUNG × GENTLE MONSTER',2.0,lt,'#fff',-1)+(lt>3.9?`<div class="tag" style="left:60px;right:60px;top:470px;font-size:56px;background:#FFD25E;color:#111;text-align:center;transform:scale(${pop(lt,3.9)})">👀 끝까지 보면<br>한국 출시 디자인 공개</div>`:''),ui:'',flash:lt<.12?.5:0})],
+ ['외국어 울렁증, <em>안경</em>이 끝냄','<b>삼성 × 젠틀몬스터</b> AI 안경 성능 + <b>한국 출시 디자인</b>','영상: 젠틀몬스터',(lt)=>({html:gv('trA',lt)+tg(60,120,58,'#fff','😰 외국어 울렁증',.2,lt,'#111',-3)+tg(60,230,58,'#2BD46B','👓 안경 하나로 해결',1.1,lt,'#111',2)+tg(60,340,54,'#111','SAMSUNG × GENTLE MONSTER',2.0,lt,'#fff',-1)+(lt>3.4?`<div class="tag" style="left:60px;right:60px;top:470px;font-size:56px;background:#FFD25E;color:#111;text-align:center;transform:scale(${pop(lt,3.4)})">👀 AI 안경 성능과<br>한국 출시 디자인 공개</div>`:''),ui:'',flash:lt<.12?.5:0})],
  ['삼성 × <em>젠틀몬스터</em>','구글 <b>제미나이</b> 탑재 AI 안경','영상: 젠틀몬스터',(lt)=>({html:gv('style',lt)+tg(60,130,58,'#1428A0','SAMSUNG × GENTLE MONSTER',.3,lt,'#fff',-3)+tg(60,240,52,'#fff','✦ Gemini 탑재',1.2,lt,'#111',2),ui:''})],
  ['귀로 듣는 <em>실시간 통역</em>','외국어 → <b>한국어</b>로 바로','영상: 젠틀몬스터',(lt)=>({html:gv('trB',lt)+tg(60,130,56,'#5BFF8A','🌐 실시간 통역',.2,lt)+tg(560,130,48,'#FFD25E','70개+ 언어',1.2,lt,'#111',3),ui:''})],
  ['보는 그대로 <em>찰칵</em>','1200만 화소 카메라 · <b>폰 없이 촬영</b>','영상: 젠틀몬스터',(lt)=>({html:gv('cam',lt,{z:1,dz:0})+tg(60,40,58,'#fff','📷 보는 그대로 촬영',.2,lt)+tg(60,150,56,'#FF4B2B','📱 꺼낼 필요 ✕',1.2,lt,'#fff',2),ui:''})],
