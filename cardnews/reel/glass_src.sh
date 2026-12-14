@@ -6,6 +6,13 @@ ex(){ mkdir -p $O/$1; find $O/$1 -name '*.jpg' -delete
 exf(){ mkdir -p $O/$1; find $O/$1 -name '*.jpg' -delete
  ffmpeg -nostdin -loglevel error -y -ss $3 -t $4 -i $V/$2.webm -filter_complex "fps=30,split=3[a][b][c];[b]crop=$5,gblur=sigma=25[fb];[c]crop=$6,gblur=sigma=25[fc];[a][fb]overlay=$7[a1];[a1][fc]overlay=$8,split[m][n];[m]crop=833:1080:540:0,scale=1080:1400,boxblur=40:2,eq=brightness=-0.2[bg];[n]crop=1080:1080:$9:0[fg];[bg][fg]overlay=0:160,unsharp=5:5:0.4,eq=saturation=1.08" -q:v 3 $O/$1/%04d.jpg
  n=$(ls $O/$1|wc -l); echo $1 $n; echo -n "\"$1\":$n," >> $O/counts.js; }
+expad(){ mkdir -p $O/$1; find $O/$1 -name '*.jpg' -delete
+ ffmpeg -nostdin -loglevel error -y -ss $3 -t $4 -i $V/$2.webm -filter_complex "fps=30,split[m][n];[m]crop=833:1080:540:0,scale=1080:1400,boxblur=40:2,eq=brightness=-0.2[bg];[n]crop=1080:1080:$5:0[fg];[bg][fg]overlay=0:160,unsharp=5:5:0.4,eq=saturation=1.08" -q:v 3 $O/$1/%04d.jpg
+ n=$(ls $O/$1|wc -l); echo $1 $n; echo -n "\"$1\":$n," >> $O/counts.js; }
+# Samsung official promo GIF (사진·영상=삼성전자, via 비즈워치)
+exg(){ mkdir -p $O/$1; find $O/$1 -name '*.jpg' -delete
+ ffmpeg -nostdin -loglevel error -y -i $V/samsung.gif -ss $2 -t $3 -filter_complex "fps=30,scale=1080:-2:flags=lanczos,split[m][n];[m]scale=1080:1400:force_original_aspect_ratio=increase,crop=1080:1400,boxblur=30:2,eq=brightness=-0.25[bg];[bg][n]overlay=0:(H-h)/2,unsharp=5:5:0.6" -q:v 3 $O/$1/%04d.jpg
+ n=$(ls $O/$1|wc -l); echo $1 $n; echo -n "\"$1\":$n," >> $O/counts.js; }
 ex side rokid 0 1.5 833:1080:300:0
 ex povcar rokid 97.5 3.5 833:1080:540:0
 ex hold rokid 124.5 3.5 833:1080:543:0
@@ -22,7 +29,14 @@ ex talk rokid 28.6 2.4 833:1080:543:0
 ex talk2 rokid 69 2.5 833:1080:543:0
 ex game rokid 442.6 3.4 833:1080:543:0
 ex lens rokid 14.2 2.6 833:1080:543:0
-exf conv rokid 313 4 360:300:850:50 340:95:870:495 850:50 870:495 300
-exf tvtr rokid 342 3.5 380:420:1290:0 10:10:0:0 1290:0 0:0 840
+expad conv rokid 313 4 300
+expad tvtr rokid 342 3.5 840
+exg samA 0.5 5
+exg samB 6.4 2.6
 ex phone rokid 354 3 833:1080:620:0
+mkdir -p $O/lineup
+ffmpeg -nostdin -loglevel error -y -i $V/sam_square.jpg -vf "crop=1800:880:150:200,scale=900:-2" -q:v 2 $O/lineup/1.jpg
+ffmpeg -nostdin -loglevel error -y -i $V/sam_blue.jpg -vf "crop=600:300:20:60,scale=900:-2:flags=lanczos" -q:v 2 $O/lineup/2.jpg
+ffmpeg -nostdin -loglevel error -y -ss 4.7 -i $V/samsung.gif -frames:v 1 -vf "crop=560:300:20:20,scale=900:-2:flags=lanczos" -q:v 2 $O/lineup/3.jpg
+ffmpeg -nostdin -loglevel error -y -ss 5.6 -i $V/samsung.gif -frames:v 1 -vf "crop=560:300:20:20,scale=900:-2:flags=lanczos" -q:v 2 $O/lineup/4.jpg
 echo "}" >> $O/counts.js
