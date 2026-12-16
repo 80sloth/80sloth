@@ -116,7 +116,7 @@ const S=[ // [title, meaning, src, draw]
 ];
 const SC=[];let T=0;S.forEach((s,i)=>{const d=VD[i]+PAD[i];SC.push({i,t0:T,t1:T+d});T+=d});
 SC.push({i:'end',t0:T,t1:T+VD[6]+1.0});T+=VD[6]+1.0;window.DURATION=T;window.SCN=SC;
-$('#cr').innerHTML='영상: 젠틀몬스터 공식 홈페이지 (Intelligent Eyewear, 사용 허락) · 제품 이미지: 삼성전자 뉴스룸 (원본 그대로 사용)<br>자료: 삼성전자, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
+$('#cr').innerHTML='영상: 젠틀몬스터 공식 홈페이지 (Intelligent Eyewear) · 제품 이미지: 삼성전자 뉴스룸<br>자료: 삼성전자, 뉴스탭, 비즈워치, 비즈니스포스트, 금강일보';
 let cur='';
 window.render=async function(t){
  const sc=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const lt=t-sc.t0,D=sc.t1-sc.t0;
