@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>연말 팝업 지도 릴스</title>
+<style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#EDEAE3;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+#map{position:absolute;inset:0}
+.lb{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;paint-order:stroke;-webkit-text-stroke:7px #fff;color:#4A4A52;font-weight:700;letter-spacing:-.03em}
+.lb span{-webkit-text-stroke:0;position:relative}
+.gu{font-size:30px;color:#6B6880;font-weight:760}
+.dg{font-size:23px;color:#7A7884;font-weight:620}
+.riv{font-size:30px;color:#4B86C8;font-weight:760;letter-spacing:.4em;-webkit-text-stroke:0}
+.pin{position:absolute;width:0;height:0}
+.pin .b{position:absolute;left:-34px;top:-86px;width:68px;height:86px;transform-origin:50% 100%}
+.pin svg{width:68px;height:86px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))}
+.pin .t{position:absolute;left:50%;top:-150px;transform:translateX(-50%);background:#fff;border-radius:40px;padding:10px 22px;font-size:32px;font-weight:840;letter-spacing:-.04em;color:#17171C;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.pin .t b{color:#FF4B2B;margin-left:8px}
+.pin .ring{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;border:5px solid #FF4B2B}
+#speed{position:absolute;inset:0;pointer-events:none}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 34%,rgba(0,0,0,0) 55%,rgba(20,18,30,.22) 100%)}
+#top{position:absolute;left:60px;right:60px;top:150px}
+#top .kick{display:inline-flex;align-items:center;gap:12px;background:#17171C;color:#fff;font-size:28px;font-weight:760;padding:10px 20px;border-radius:40px;letter-spacing:-.02em}
+#top .kick i{width:12px;height:12px;border-radius:50%;background:#FF4B2B}
+#top h1{margin-top:20px;font-size:96px;line-height:1.04;font-weight:880;letter-spacing:-.06em;color:#17171C;paint-order:stroke;-webkit-text-stroke:16px #F6F3ED}
+#top h1 em{font-style:normal;color:#FF4B2B}
+#zone{position:absolute;left:60px;top:150px;display:flex;align-items:center;gap:16px;background:#17171C;color:#fff;border-radius:60px;padding:16px 30px 16px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#zone .n{font-family:"Anton";font-size:40px;color:#FF4B2B;line-height:1}
+#zone b{font-size:46px;font-weight:860;letter-spacing:-.05em;line-height:1.1}
+#zone small{font-size:30px;font-weight:600;color:#BDBAC8;letter-spacing:-.03em}
+#sheet{position:absolute;left:0;right:0;top:1040px;height:900px;background:#fff;border-radius:40px 40px 0 0;box-shadow:0 -14px 40px rgba(0,0,0,.16);padding:22px 50px 0}
+#sheet .hd{width:84px;height:9px;border-radius:9px;background:#D9D7DE;margin:0 auto 22px}
+#sheet .st{font-size:27px;font-weight:700;color:#8A8796;letter-spacing:-.02em;margin-bottom:8px}
+.cd{display:flex;gap:28px;padding:22px 0;border-top:2px solid #EFEDF2;align-items:flex-start}
+.cd:first-of-type{border-top:0}
+.cd img{width:164px;height:164px;border-radius:18px;object-fit:cover;flex:none}
+.cd .dt{font-family:"Anton";font-size:34px;color:#FF4B2B;line-height:1}
+.cd .nm{font-size:44px;font-weight:860;letter-spacing:-.05em;color:#17171C;line-height:1.15;margin-top:8px}
+.cd .wh{font-size:27px;color:#7A7884;letter-spacing:-.03em;margin-top:6px}
+.cd .tg{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.cd .tg span{font-size:24px;font-weight:740;padding:6px 16px;border-radius:30px;background:#F1EFF4;color:#55525F;letter-spacing:-.02em}
+.cd .tg .ok{background:#E3F6EA;color:#13834A}
+.cd .tg .ry{background:#FFE9E4;color:#E0381A}
+.cd .tg .nw{background:#FFF2CC;color:#8A6200}
+#outro{position:absolute;left:50px;right:50px;top:980px;background:#17171C;color:#fff;border-radius:36px;padding:44px 48px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+#outro .k{font-size:28px;font-weight:700;color:#FF8A70;letter-spacing:-.02em}
+#outro h2{font-size:64px;font-weight:880;letter-spacing:-.055em;line-height:1.1;margin-top:10px}
+#outro .rw{display:grid;grid-template-columns:130px 1fr;gap:0 20px;align-items:baseline;padding:16px 0;border-top:2px solid #2E2D38;font-size:31px;font-weight:700;letter-spacing:-.04em}
+#outro .rw:first-of-type{margin-top:22px}
+#outro .rw b{font-family:"Anton";font-size:40px;font-weight:400;color:#FF4B2B}
+#outro .cta{margin-top:26px;background:#FF4B2B;border-radius:24px;padding:24px 30px;font-size:38px;font-weight:860;letter-spacing:-.05em;line-height:1.25}
+#outro .cta small{display:block;font-size:26px;font-weight:600;opacity:.9;margin-top:4px}
+#credit{position:absolute;right:60px;top:110px;font-size:18px;color:#9C99A6;letter-spacing:-.01em}
+</style></head>
+<body><div id="stage">
+<svg id="map" width="1080" height="1920" viewBox="0 0 1080 1920"><defs></defs><rect width="1080" height="1920" fill="#EAE7E0"/><g id="cam"></g></svg>
+<canvas id="speed" width="1080" height="1920"></canvas>
+<div id="vig"></div>
+<div id="labels"></div>
+<div id="pins"></div>
+<div id="top"><span class="kick"><i></i>12월 서울 · 연말 팝업 11곳</span><h1>연말 팝업<br><em>지도</em> 한 번에</h1></div>
+<div id="zone"><span class="n">01</span><b>성수</b><small>3곳</small></div>
+<div id="sheet"><div class="hd"></div><div class="st"></div><div id="cards"></div></div>
+<div id="outro"><div class="k">놓치기 전에 저장</div><h2>날짜만 기억하세요</h2>
+  <div class="rw"><b>12.11</b><span>광화문 마켓 · 서울빛초롱 개막</span></div>
+  <div class="rw"><b>12.17</b><span>해리포터 특별전 개막</span></div>
+  <div class="rw"><b>12.31</b><span>끝: 샤넬 · 더현대 빌리지 · 신세계 마켓</span></div>
+  <div class="rw"><b>1.3</b><span>끝: 롯데타운 크리스마스 마켓</span></div>
+  <div class="rw"><b>1.10</b><span>끝: 광화문 마켓 · 치이카와 클리닉</span></div>
+  <div class="cta">이번 연말, 누구랑 갈래?<small>같이 갈 사람한테 보내서 코스 정하기</small></div></div>
+<div id="credit">지도: 통계청 행정구역 경계 · 사진: 각 브랜드·언론 제공</div>
+</div>
+<script src="popmap_geo.js"></script>
+<script>
+const GEO = window.GEO;
+const W = 1080, FY = 600; // camera focus y on screen
+const $ = (s) => document.querySelector(s);
+const ZONES = [
+  { k: 'seongsu', name: '성수', z: 3.4, spots: [
+    ['hp', '12.17 ~ 27.6.20', '해리포터 호그와트 특별전', '더서울라이티움 · 10:00~19:00', [['ry', '예매'], ['', '성인 35,000원']]],
+    ['chanel', '~ 12.31', '샤넬 홀리데이 팝업', '성수이로7가길 9 · 11:00~20:00', [['ok', '현장 등록 가능'], ['', '카톡 채널 예약']]],
+    ['skt', '~ 1.24', 'SKT 화이트 보물트리', 'T팩토리 성수 야외 마당', [['ok', '무료 · 바로 입장']]]] },
+  { k: 'jamsil', name: '잠실', z: 3.2, spots: [
+    ['market', '~ 1.3', '롯데타운 크리스마스 마켓', '월드파크 · 11:30~22:00', [['ok', '무료 · 현장 대기'], ['', '패스트패스 15,000원']]]] },
+  { k: 'yeouido', name: '여의도', z: 3.4, spots: [
+    ['hvil', '~ 12.31', '더현대 크리스마스 빌리지', '더현대 서울 5층 · 1980년대 뉴욕 거리', [['ry', '앱 예약'], ['ok', '현장 웨이팅']]],
+    ['chii', '~ 1.10', '치이카와 클리닉', '더현대 서울 5층 웨이브 서울', [['ry', '100% 사전예약'], ['', '팝콘D플레이']]]] },
+  { k: 'myeong', name: '명동', z: 4.2, spots: [
+    ['ssg', '~ 1.31', '신세계스퀘어 크리스마스 영상', '신세계 본점 외벽 · 매일 17:00~24:00', [['ok', '무료'], ['', '홀리데이 마켓 ~12.31']]],
+    ['lotl', '12.1 ~', '롯데타운 라이트', '롯데백화점 본점 영플라자 외벽', [['ok', '무료'], ['nw', '올해 처음']]]] },
+  { k: 'gwang', name: '광화문', z: 4.0, spots: [
+    ['gwm', '12.11 ~ 1.10', '광화문 마켓', '광화문광장 남측 · 세종로공원', [['ok', '무료'], ['nw', '12.11 개막']]],
+    ['lantern', '12.11 ~ 1.31', '서울빛초롱축제', '청계광장 ~ 삼일교', [['ok', '무료'], ['nw', '역대 최장 52일']]]] },
+];
+const PINLBL = { seongsu: ['성수', 3], jamsil: ['잠실', 1], yeouido: ['여의도', 2], myeong: ['명동', 2], gwang: ['광화문', 2] }, WIDE = { gwang: ['광화문·명동', 4] };
+
+/* ---------- build map ---------- */
+const NS = 'http://www.w3.org/2000/svg';
+const cam = $('#cam');
+const add = (tag, attrs, parent = cam) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+add('path', { d: GEO.gu.join(''), fill: '#F7F5F0' });
+add('path', { d: GEO.park, fill: '#CDE6BF' });
+add('path', { d: GEO.gu.join(''), fill: 'none', stroke: '#F7F5F0', 'stroke-width': 0, opacity: 0 });
+add('path', { d: GEO.dong.join(''), fill: 'none', stroke: '#DAD3C6', 'stroke-width': 7, 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round' });
+add('path', { d: GEO.dong.join(''), fill: 'none', stroke: '#FFFFFF', 'stroke-width': 4, 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round' });
+add('path', { d: GEO.river, fill: '#A9D2F3' });
+add('path', { d: GEO.river, fill: 'none', stroke: '#8EC0EA', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke' });
+add('path', { d: GEO.gu.join(''), fill: 'none', stroke: '#B7AFD0', 'stroke-width': 2.5, 'stroke-dasharray': '10 7', 'vector-effect': 'non-scaling-stroke' });
+
+const labels = $('#labels');
+const mk = (cls, txt) => { const e = document.createElement('div'); e.className = 'lb ' + cls; e.textContent = txt; labels.appendChild(e); return e; };
+const guL = GEO.gul.map(([n, x, y]) => ({ e: mk('gu', n), x, y }));
+const dgL = GEO.dongl.filter((d) => d[3] > 14).map(([n, x, y, s]) => ({ e: mk('dg', n), x, y, s }));
+const rivL = [{ e: mk('riv', '한강'), x: 170, y: 92 }, { e: mk('riv', '한강'), x: -300, y: 40 }];
+const pinsEl = $('#pins');
+const PINS = Object.entries(GEO.pins).map(([k, [x, y]]) => {
+  const e = document.createElement('div'); e.className = 'pin';
+  e.innerHTML = `<div class="ring"></div><div class="b"><svg viewBox="0 0 68 86"><path d="M34 84C20 66 4 52 4 32a30 30 0 0 1 60 0c0 20-16 34-30 52z" fill="#FF4B2B" stroke="#fff" stroke-width="4"/><circle cx="34" cy="32" r="11" fill="#fff"/></svg></div><div class="t">${PINLBL[k][0]}<b>${PINLBL[k][1]}</b></div>`;
+  pinsEl.appendChild(e); return { k, x, y, e, ring: e.querySelector('.ring'), b: e.querySelector('.b'), t: e.querySelector('.t') };
+});
+
+/* ---------- timeline ---------- */
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const eOut = (t) => 1 - Math.pow(1 - t, 3);
+const back = (t) => { const c = 1.9; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+function zoomInterp(p0, p1) { // van Wijk & Nuij smooth zoom (same math as d3.interpolateZoom)
+  const rho = 1.42, r2 = rho * rho, r4 = r2 * r2;
+  const [ux0, uy0, w0] = p0, [ux1, uy1, w1] = p1, dx = ux1 - ux0, dy = uy1 - uy0, d2 = dx * dx + dy * dy;
+  if (d2 < 1e-6) { const S = Math.log(w1 / w0) / rho; return (t) => [ux0 + t * dx, uy0 + t * dy, w0 * Math.exp(rho * t * S)]; }
+  const d1 = Math.sqrt(d2), b0 = (w1 * w1 - w0 * w0 + r4 * d2) / (2 * w0 * r2 * d1), b1 = (w1 * w1 - w0 * w0 - r4 * d2) / (2 * w1 * r2 * d1);
+  const rr0 = Math.log(Math.sqrt(b0 * b0 + 1) - b0), rr1 = Math.log(Math.sqrt(b1 * b1 + 1) - b1), S = (rr1 - rr0) / rho;
+  return (t) => { const s = t * S, c0 = Math.cosh(rr0), u = w0 / (r2 * d1) * (c0 * Math.tanh(rho * s + rr0) - Math.sinh(rr0)); return [ux0 + u * dx, uy0 + u * dy, w0 * c0 / Math.cosh(rho * s + rr0)]; };
+}
+const OVER = { x: 30, y: -640, z: 0.64 }, OVEND = { x: 30, y: 70, z: 0.6 };
+const FLY = 1.35, CARD = 1.45, INTRO = 3.2;
+const segs = []; let t0 = INTRO, prev = { x: OVER.x, y: OVER.y, z: OVER.z * 1.06 };
+ZONES.forEach((zn, i) => {
+  const [px, py] = GEO.pins[zn.k];
+  const to = { x: px, y: py, z: zn.z };
+  const hold = 0.6 + zn.spots.length * CARD + 0.35;
+  segs.push({ i, zn, from: prev, to, a: t0, b: t0 + FLY, end: t0 + FLY + hold, f: zoomInterp([prev.x, prev.y, W / prev.z], [to.x, to.y, W / to.z]) });
+  prev = { x: px, y: py, z: zn.z * 1.05 }; t0 += FLY + hold;
+});
+const OUT_A = t0, OUT_B = t0 + FLY, END = OUT_B + 4.2;
+const outF = zoomInterp([prev.x, prev.y, W / prev.z], [OVEND.x, OVEND.y, W / OVEND.z]);
+window.DURATION = END;
+
+function camAt(t) {
+  if (t < INTRO) { const e = ease(clamp(t / INTRO)); return { x: OVER.x, y: OVER.y, z: OVER.z * (1 + 0.06 * e), mode: 'intro' }; }
+  for (const s of segs) {
+    if (t < s.b) { const [x, y, w] = s.f(ease(clamp((t - s.a) / FLY))); return { x, y, z: W / w, mode: 'fly', s }; }
+    if (t < s.end) { const h = t - s.b; const punch = 1 + 0.05 * Math.sin(Math.min(h / 0.45, 1) * Math.PI) * Math.exp(-h * 2); const drift = 1 + 0.05 * ease(clamp(h / (s.end - s.b))); return { x: s.to.x, y: s.to.y, z: s.to.z * drift * punch, mode: 'hold', s, h }; }
+  }
+  if (t < OUT_B) { const [x, y, w] = outF(ease(clamp((t - OUT_A) / FLY))); return { x, y, z: W / w, mode: 'out' }; }
+  return { x: OVEND.x, y: OVEND.y, z: OVEND.z * (1 + 0.03 * clamp((t - OUT_B) / 4)), mode: 'end' };
+}
+const sp = $('#speed'), sx = sp.getContext('2d');
+let lastCards = -1;
+window.render = function (t) {
+  const c = camAt(t), c2 = camAt(Math.max(0, t - 1 / 30));
+  const tx = W / 2 - c.x * c.z, ty = FY - c.y * c.z;
+  cam.setAttribute('transform', `translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${c.z.toFixed(4)})`);
+  const proj = (x, y) => [x * c.z + tx, y * c.z + ty];
+  // motion blur + speed lines while flying
+  const vz = Math.abs(Math.log(c.z / c2.z)) * 30, vxy = Math.hypot((c.x - c2.x) * c.z, (c.y - c2.y) * c.z);
+  const speed = clamp(vz * 0.9 + vxy / 900, 0, 3);
+  $('#map').style.filter = speed > 0.15 ? `blur(${(speed * 2.2).toFixed(2)}px)` : 'none';
+  labels.style.filter = $('#map').style.filter;
+  sx.clearRect(0, 0, 1080, 1920);
+  if (speed > 0.25) {
+    const inward = c.z > c2.z; sx.save(); sx.translate(540, FY);
+    for (let i = 0; i < 70; i++) {
+      const a = i * 2.39996 + t * 0.3, r0 = 260 + ((i * 97) % 300), len = 90 + speed * 160 * ((i * 53) % 7) / 7;
+      sx.strokeStyle = `rgba(40,38,60,${clamp((speed - 0.25) * 0.28, 0, 0.42)})`; sx.lineWidth = 2 + (i % 3);
+      sx.beginPath(); const rr = inward ? r0 + ((t * 2400 + i * 40) % 500) : r0 + 500 - ((t * 2400 + i * 40) % 500);
+      sx.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); sx.lineTo(Math.cos(a) * (rr + len), Math.sin(a) * (rr + len)); sx.stroke();
+    }
+    sx.restore();
+  }
+  // labels
+  const guO = clamp((2.0 - c.z) / 0.8), dgO = clamp((c.z - 2.2) / 0.8);
+  guL.forEach((l) => { const [x, y] = proj(l.x, l.y); l.e.style.left = x + 'px'; l.e.style.top = y + 'px'; l.e.style.opacity = guO; });
+  dgL.forEach((l) => { const [x, y] = proj(l.x, l.y); const on = x > -80 && x < 1160 && y > 330 && y < 1060; l.e.style.display = on && dgO > 0 && l.s * c.z > 120 ? '' : 'none'; l.e.style.left = x + 'px'; l.e.style.top = y + 'px'; l.e.style.opacity = dgO * 0.95; });
+  rivL.forEach((l) => { const [x, y] = proj(l.x, l.y); l.e.style.left = x + 'px'; l.e.style.top = y + 'px'; l.e.style.opacity = clamp(1.2 - Math.abs(c.z - 1.6) / 1.6, 0.35, 1); l.e.style.fontSize = (22 + 10 * Math.min(c.z, 2)) + 'px'; });
+  // pins
+  const active = c.s ? c.s.zn.k : null;
+  PINS.forEach((p, i) => {
+    const [x, y] = proj(p.x, p.y); p.e.style.left = x + 'px'; p.e.style.top = y + 'px';
+    const drop = clamp((t - 0.5 - i * 0.18) / 0.5);
+    const isA = p.k === active && (c.mode === 'hold' || (c.mode === 'fly' && t > c.s.b - 0.25));
+    const sc = (drop < 1 ? back(drop) : 1) * (isA ? 1.25 : (active && c.mode === 'hold' ? 0.8 : 1));
+    p.b.style.transform = `translateY(${(1 - eOut(drop)) * -120}px) scale(${sc})`;
+    p.b.style.opacity = drop > 0 ? 1 : 0;
+    const wide = c.mode === 'intro' || c.mode === 'end' || c.mode === 'out';
+    const showT = wide ? (p.k === 'myeong' ? 0 : drop) : (isA ? 1 : 0);
+    const L = wide && WIDE[p.k] ? WIDE[p.k] : PINLBL[p.k]; p.t.innerHTML = `${L[0]}<b>${L[1]}</b>`;
+    p.t.style.opacity = showT; p.t.style.top = (isA ? -170 : -150) + 'px';
+    const rp = c.mode === 'hold' && isA ? (c.h % 1.2) / 1.2 : (c.mode === 'end' ? ((t - OUT_B + i * 0.2) % 1.4) / 1.4 : -1);
+    p.ring.style.opacity = rp >= 0 ? (1 - rp) * 0.9 : 0; p.ring.style.transform = `scale(${0.3 + rp * 1.6})`;
+  });
+  // title (intro only)
+  const ti = clamp(t / 0.6), to = clamp((t - (INTRO - 0.2)) / 0.4);
+  $('#top').style.opacity = ti * (1 - to); $('#top').style.transform = `translateY(${(1 - eOut(ti)) * -40 - eOut(to) * 60}px)`;
+  // zone chip + sheet
+  const zEl = $('#zone'), sh = $('#sheet');
+  if (c.s && (c.mode === 'hold' || t > c.s.b - 0.2)) {
+    const s = c.s, h = t - s.b, out = clamp((t - (s.end - 0.3)) / 0.3);
+    zEl.querySelector('.n').textContent = String(s.i + 1).padStart(2, '0'); zEl.querySelector('b').textContent = s.zn.name; zEl.querySelector('small').textContent = s.zn.spots.length + '곳';
+    const zi = eOut(clamp((h + 0.2) / 0.4)); zEl.style.opacity = zi * (1 - out); zEl.style.transform = `translateX(${(1 - zi) * -80}px)`;
+    if (lastCards !== s.i) { lastCards = s.i; $('#cards').innerHTML = s.zn.spots.map(([img, dt, nm, wh, tg]) => `<div class="cd"><img src="../photos/popmap/${img}.jpg"><div><div class="dt">${dt}</div><div class="nm">${nm}</div><div class="wh">${wh}</div><div class="tg">${tg.map(([k, v]) => `<span class="${k}">${v}</span>`).join('')}</div></div></div>`).join(''); sh.querySelector('.st').textContent = `${s.zn.name} 연말 팝업 ${s.zn.spots.length}곳`; }
+    const si = eOut(clamp((h - 0.15) / 0.45)); const base = (3 - s.zn.spots.length) * 205; sh.style.transform = `translateY(${base + (1 - si) * 900 + eOut(out) * 900}px)`;
+    [...$('#cards').children].forEach((cd, j) => { const a = eOut(clamp((h - 0.35 - j * CARD) / 0.4)); cd.style.opacity = a; cd.style.transform = `translateY(${(1 - a) * 60}px)`; });
+  } else { zEl.style.opacity = 0; sh.style.transform = 'translateY(900px)'; }
+  // outro
+  const oi = eOut(clamp((t - OUT_B + 0.1) / 0.5)), ol = $('#outro');
+  ol.style.opacity = oi; ol.style.transform = `translateY(${(1 - oi) * 120}px)`;
+  [...ol.querySelectorAll('.rw,.cta')].forEach((r, j) => { const a = eOut(clamp((t - OUT_B - 0.2 - j * 0.22) / 0.35)); r.style.opacity = a; r.style.transform = `translateX(${(1 - a) * 40}px)`; });
+  $('#credit').style.opacity = c.mode === 'end' ? oi : 0;
+};
+window.render(0);
+</script>
+</body></html>
