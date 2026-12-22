@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:transparent}
+.band{position:absolute;top:0;left:0;right:0;height:470px;background:#111}
+.tg{position:absolute;top:110px;left:0;right:0;text-align:center}
+.tg span{display:inline-block;background:#FFD25E;color:#111;font-weight:850;font-size:42px;padding:10px 30px;border-radius:40px}
+.h{position:absolute;top:190px;left:40px;right:40px;text-align:center;font-size:82px;font-weight:900;line-height:1.15;letter-spacing:-3px;color:#fff}
+.h em{color:#FFD25E;font-style:normal}
+.u{position:absolute;top:494px;left:0;right:0;text-align:center}
+.u span{display:inline-block;background:#000a;color:#fff;font-size:34px;font-weight:700;padding:8px 22px;border-radius:30px}
+</style></head><body><div class="band"></div><div class="tg" id="t"></div><div class="h" id="h"></div><div class="u" id="u"></div>
+<script>const q=new URLSearchParams(location.search);if(q.get('t'))t.innerHTML='<span>'+q.get('t')+'</span>';h.innerHTML=q.get('h')||'';if(q.get('u'))u.innerHTML='<span>'+q.get('u')+'</span>'</script></body></html>
