@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:J;src:url(fonts/jua-korean-400-normal.woff2)}@font-face{font-family:J;src:url(fonts/jua-latin-400-normal.woff2)}
+@font-face{font-family:G;font-weight:700;src:url(fonts/gaegu-korean-700-normal.woff2)}@font-face{font-family:G;font-weight:700;src:url(fonts/gaegu-latin-700-normal.woff2)}
+@font-face{font-family:B;font-weight:700;src:url(fonts/gowun-batang-korean-700-normal.woff2)}@font-face{font-family:B;font-weight:700;src:url(fonts/gowun-batang-latin-700-normal.woff2)}
+@font-face{font-family:P;src:url("file:///home/user/80sloth/cardnews/fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.blk{position:absolute;left:0;right:0;text-align:center}
+.lab{display:inline-block;background:#111;color:#fff;font-family:P;font-weight:700;font-size:44px;padding:10px 26px;margin-bottom:26px}
+.h{font-family:J;font-size:122px;line-height:1.16;letter-spacing:-2px;color:#fff;text-shadow:0 0 18px #0009,0 4px 10px #000a}
+.h .y{color:#FFF0A0}.h em{font-style:normal;color:#FFE45C}
+.hand{font-family:G;font-weight:700;font-size:70px;color:#FFC2E2;margin-top:28px;-webkit-text-stroke:5px #3a1028;paint-order:stroke fill;text-shadow:0 3px 10px #0008}
+.en{display:inline-block;margin-top:34px;background:#FFF3A6;color:#111;font-family:B;font-weight:700;font-size:44px;padding:10px 26px}
+.sub{font-family:J;font-size:58px;color:#FFE45C;text-shadow:0 2px 10px #000c,0 0 4px #000}
+.sen{font-family:P;font-weight:600;font-size:34px;color:#fff;text-shadow:0 2px 8px #000c;margin-top:6px}
+.sp{position:absolute;color:#fff;font-size:90px;text-shadow:0 0 20px #fff8}
+.stk{position:absolute;font-size:170px;filter:drop-shadow(0 0 0 #fff) drop-shadow(6px 6px 0 #fff) drop-shadow(-6px -6px 0 #fff) drop-shadow(6px -6px 0 #fff) drop-shadow(-6px 6px 0 #fff) drop-shadow(0 10px 18px #0007)}
+.fb{position:absolute;left:150px;right:150px;height:118px;background:#123f2c;border-radius:70px;display:flex;align-items:center;padding:0 22px;gap:22px;box-shadow:0 8px 24px #0006}
+.lg{width:84px;height:84px;border-radius:50%;background:#fff;color:#123f2c;font-family:B;font-weight:700;font-size:24px;line-height:.95;display:flex;align-items:center;justify-content:center;text-align:center}
+.fb .id{flex:1;color:#fff;font-family:P;font-weight:800;font-size:44px}.fb .bt{background:#FFD84D;color:#111;font-family:P;font-weight:800;font-size:40px;padding:16px 30px;border-radius:50px}
+.sh{position:absolute;left:0;right:0;text-align:center;font-family:J;font-size:54px;color:#fff;text-shadow:0 2px 10px #000c}
+.tb{display:inline-grid;grid-template-columns:auto auto;gap:22px 60px;text-align:left;font-family:J;font-size:62px;color:#fff;text-shadow:0 2px 10px #000c}.tb .k{color:#FFE45C}
+</style></head><body><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search),g=k=>q.get(k)||'';let H='';
+const tp=+(q.get('top')||360),bt=+(q.get('bt')||1240);
+H+=`<div class="blk" style="top:${tp}px">`+(g('l')?`<div><span class="lab">${g('l')}</span></div>`:'')+(g('h')?`<div class="h">${g('h')}</div>`:'')+(g('hand')?`<div class="hand">${g('hand')}</div>`:'')+(g('en')?`<div><span class="en">${g('en')}</span></div>`:'')+(g('tb')?`<div class="tb">${g('tb')}</div>`:'')+`</div>`;
+if(g('sub'))H+=`<div class="blk" style="top:${bt}px"><div class="sub">${g('sub')}</div>${g('sen')?`<div class="sen">${g('sen')}</div>`:''}</div>`;
+if(g('sp'))H+=`<div class="sp" style="${g('sp')}">✦</div>`;
+if(g('stk'))g('stk').split('|').forEach(s=>{const [e,x,y,r]=s.split(',');H+=`<div class="stk" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)">${e}</div>`});
+if(g('fb'))H+=`<div class="fb" style="top:${g('fb')}px"><div class="lg">now.<br>whys</div><div class="id">@now.whys</div><div class="bt">팔로우 +</div></div>`;
+if(g('sh'))H+=`<div class="sh" style="top:${+g('fb')+150}px">${g('sh')}</div>`;
+root.innerHTML=H;
+</script></body></html>

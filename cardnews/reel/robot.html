@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>로봇 TOP5 릴스</title>
+<style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0C0E13;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;color:#fff}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#1A1E28 0%,#0C0E13 70%)}
+.sc{position:absolute;inset:0;opacity:0}
+y,.y{color:#FFD43B;font-style:normal}
+r,.r{color:#FF4040;font-style:normal}
+/* hook */
+#hook img{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+#hook .shade{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 70%,rgba(0,0,0,.97) 80%,#000)}
+#hook .tag{position:absolute;left:60px;top:150px;font-size:32px;font-weight:700;letter-spacing:-.02em;color:#fff;background:rgba(0,0,0,.45);padding:10px 22px;border-radius:40px}
+#hook .tag i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#FF4040;margin-right:12px;vertical-align:2px}
+#hook .big{position:absolute;left:0;right:0;top:1130px;text-align:center}
+#hook .big .l1{font-size:92px;font-weight:880;letter-spacing:-.05em;line-height:1.05}
+#hook .big .l2{font-size:140px;font-weight:920;letter-spacing:-.06em;line-height:1.02;color:#FFD43B;margin-top:6px}
+#hook .pill{position:absolute;left:50%;top:1500px;font-size:52px!important;transform:translateX(-50%);background:#FF2E2E;color:#fff;font-size:58px;font-weight:860;letter-spacing:-.045em;padding:20px 46px;border-radius:70px;white-space:nowrap;box-shadow:0 14px 40px rgba(255,46,46,.4)}
+#hook .stamp{position:absolute;right:70px;top:900px;border:12px solid #FF2E2E;color:#FF2E2E;font-size:120px;font-weight:920;letter-spacing:-.04em;padding:6px 34px 14px;border-radius:26px;background:rgba(255,255,255,.92);transform-origin:50% 50%}
+/* chapter pages */
+.hd{position:absolute;left:70px;right:70px;top:150px}
+.hd .no{display:inline-flex;align-items:center;justify-content:center;width:92px;height:92px;border-radius:50%;background:#FF4040;font-family:"Anton";font-size:58px;color:#fff;vertical-align:middle}
+.hd .ti{display:inline-block;vertical-align:middle;margin-left:22px;font-size:82px;font-weight:900;letter-spacing:-.055em}
+.card{position:absolute;left:40px;top:330px;width:1000px;height:563px;border-radius:30px;overflow:hidden;background:#000;box-shadow:0 0 0 6px rgba(255,255,255,.95),0 30px 70px rgba(0,0,0,.6)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .cr{position:absolute;right:16px;bottom:12px;font-size:20px;font-weight:600;color:rgba(255,255,255,.85);background:rgba(0,0,0,.45);padding:5px 12px;border-radius:12px}
+.lbl{position:absolute;left:40px;top:930px;background:#fff;color:#111;font-size:34px;font-weight:820;letter-spacing:-.035em;padding:12px 26px;border-radius:14px}
+.cap{position:absolute;left:70px;right:70px;top:1040px;font-size:62px;font-weight:840;line-height:1.3;letter-spacing:-.05em}
+.cap small{display:block;margin-top:20px;font-size:34px;font-weight:600;color:#A8AEBC;letter-spacing:-.03em;line-height:1.4}
+/* intro (vance) */
+#s1 .card{top:420px}
+#s1 .lbl{top:1020px}
+#s1 .cap{top:1130px}
+/* chart */
+#s3 .big{position:absolute;left:70px;top:290px;font-family:"Anton";font-size:200px;color:#FF4040;line-height:1;letter-spacing:.01em}
+#s3 .bigs{position:absolute;left:76px;top:510px;font-size:40px;font-weight:760;letter-spacing:-.04em;color:#fff}
+#s3 .bigs b{color:#FFD43B}
+#s3 svg{position:absolute;left:40px;top:600px}
+#s3 .stats{position:absolute;left:60px;right:60px;top:1250px}
+.st{display:flex;align-items:center;justify-content:space-between;background:#1B1F29;border-radius:24px;padding:28px 36px;margin-bottom:22px;border:2px solid #2A303C}
+.st .k{font-size:38px;font-weight:700;color:#C8CDD8;letter-spacing:-.04em}
+.st .k small{display:block;font-size:26px;color:#7F8796;font-weight:600;margin-top:6px}
+.st .v{font-size:66px;font-weight:900;letter-spacing:-.05em;color:#FFD43B;white-space:nowrap}
+.src{position:absolute;left:70px;right:70px;bottom:120px;font-size:24px;color:#7F8796;font-weight:560;letter-spacing:-.02em}
+/* key diagram */
+.kd{position:absolute;left:60px;right:60px;top:1030px;display:flex;align-items:center;justify-content:space-between}
+.kb{width:330px;height:170px;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:44px;font-weight:880;letter-spacing:-.05em}
+.kb small{font-size:26px;font-weight:600;margin-top:6px;opacity:.8}
+.kb.pub{background:#243049;border:3px solid #5C7CC0}
+.kb.pri{background:#3A1E22;border:3px solid #FF4040}
+.ka{flex:1;text-align:center;font-size:28px;font-weight:760;color:#FFD43B;letter-spacing:-.03em;position:relative}
+.ka:after{content:"";display:block;height:6px;margin:12px 20px 0;background:linear-gradient(90deg,#FFD43B,#FF4040);border-radius:3px}
+#s4 .cap{top:1290px}
+/* summary */
+#s6 .h1{position:absolute;left:70px;top:150px;font-size:40px;font-weight:760;color:#FFD43B;letter-spacing:-.03em}
+#s6 .h2{position:absolute;left:70px;top:210px;font-size:84px;font-weight:920;letter-spacing:-.06em;line-height:1.1}
+#s6 .rows{position:absolute;left:60px;right:60px;top:440px}
+.rw{display:flex;align-items:center;border-bottom:2px solid #262B36;padding:26px 10px}
+.rw .d{width:200px;font-size:34px;font-weight:760;color:#8C94A4;letter-spacing:-.03em}
+.rw .n{width:330px;font-size:60px;font-weight:920;letter-spacing:-.05em;color:#FFD43B;white-space:nowrap}
+.rw .t{flex:1;font-size:34px;font-weight:680;letter-spacing:-.04em;color:#E6E9EF;line-height:1.3}
+.cta{position:absolute;left:60px;right:60px;top:1330px;background:#fff;color:#111;border-radius:34px;padding:50px 40px 44px;text-align:center}
+.cta .q{font-size:64px;font-weight:920;letter-spacing:-.055em;line-height:1.2}
+.cta .q .y{color:#E5A800}
+.cta .bt{display:flex;gap:20px;justify-content:center;margin-top:34px}
+.cta .bt div{font-size:34px;font-weight:800;letter-spacing:-.04em;padding:18px 30px;border-radius:50px;background:#111;color:#fff}
+.cta .bt div+div{background:#FF4040}
+#s6 .src{bottom:90px}
+#prog{position:absolute;left:40px;right:40px;top:60px;display:flex;gap:10px;opacity:0}
+#prog div{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden}
+#prog div i{display:block;height:100%;width:0;background:#fff}
+#brand{position:absolute;right:46px;top:86px;font-size:24px;font-weight:800;letter-spacing:.12em;color:rgba(255,255,255,.55)}
+
+.hd .no{width:auto;height:auto;border-radius:22px;padding:4px 26px 10px;font-size:84px}
+.hd .no small{font-family:"Pretendard";font-size:46px;font-weight:900;margin-left:4px}
+#prog{display:flex;gap:12px;top:56px}
+#prog div{height:auto;background:none;overflow:visible;text-align:center;font-size:26px;font-weight:800;color:rgba(255,255,255,.35);border-radius:30px;padding:8px 0;border:2px solid rgba(255,255,255,.18)}
+#prog div.on{background:#FF4040;color:#fff;border-color:#FF4040}
+#prog div.done{color:rgba(255,255,255,.6);border-color:rgba(255,255,255,.35)}
+#hook .top5{position:absolute;left:60px;top:220px;font-family:"Anton";font-size:64px;color:#FFD43B;letter-spacing:.02em}
+#hook .top5 span{font-family:"Pretendard";font-size:38px;font-weight:800;color:#fff;margin-left:14px;vertical-align:10px}
+#race{position:absolute;left:60px;right:60px;top:340px;height:560px;opacity:0}
+#race .rr{margin-bottom:40px}
+#race .rl{display:flex;justify-content:space-between;font-size:36px;font-weight:800;letter-spacing:-.04em;margin-bottom:12px}
+#race .rl b{font-family:"Anton";font-weight:400;font-size:46px;letter-spacing:.02em}
+#race .bar{height:58px;border-radius:14px;background:#262B36;overflow:hidden}
+#race .bar i{display:block;height:100%;width:0;border-radius:14px}
+#race .diff{position:absolute;right:0;top:-8px;font-family:"Anton";font-size:0}
+</style></head><body><div id="stage">
+<div class="sc" id="hook">
+  <img id="hv"><div class="shade"></div>
+  <div class="tag"><i></i>실제 영상 · 중국 휴머노이드 로봇</div>
+  <div class="top5">TOP 5<span>로봇이 인간을 넘은 순간</span></div>
+  <div class="stamp">실화</div>
+  <div class="big"><div class="l1">인간 세계기록을</div><div class="l2">깬 로봇 등장</div></div>
+  <div class="pill">몇 분 차이? 1위에서 공개</div>
+</div>
+<div class="sc" id="r5">
+  <div class="hd"><span class="no">5<small>위</small></span><span class="ti">춤도 사람처럼</span></div>
+  <div class="card"><img id="v5"><div class="cr">영상: China News Service (CC BY 3.0)</div></div>
+  <div class="lbl">엔진AI 휴머노이드 · 2025년 3월 공개</div>
+  <div class="cap">영화 ‘쿵푸허슬’ 도끼파 춤을<br><y>사람 댄서와 똑같이</y><small>중국 선전 로봇기업 엔진AI 시연 영상</small></div>
+</div>
+<div class="sc" id="r4">
+  <div class="hd"><span class="no">4<small>위</small></span><span class="ti">가격이 내려왔다</span></div>
+  <div class="card"><img id="v4"><div class="cr">영상: China News Service (CC BY 3.0)</div></div>
+  <div class="lbl">중국 지난 로봇 매장 진열 모습</div>
+  <div class="cap">휴머노이드 가격<br><y>2천만 원대</y>부터<small>유니트리 G1 약 1만 6천 달러부터 · 사양·환율에 따라 다름</small></div>
+</div>
+<div class="sc" id="r3">
+  <div class="hd"><span class="no">3<small>위</small></span><span class="ti">자동차처럼 판다</span></div>
+  <div class="card"><img id="v3"><div class="cr">영상: China News Service (CC BY 3.0)</div></div>
+  <div class="lbl">‘로봇 6S 센터’ · 중국 지난, 2025년 12월</div>
+  <div class="cap">자동차 대리점처럼<br><y>로봇 전문 매장</y> 등장<small>보고, 체험하고, 사는 곳 · 중국신문사 현장 취재</small></div>
+</div>
+<div class="sc" id="r2">
+  <div class="hd"><span class="no">2<small>위</small></span><span class="ti">주식시장도 열광</span></div>
+  <div class="card"><img id="v2"><div class="cr">영상: China News Service (CC BY 3.0) · 자료화면</div></div>
+  <div class="lbl">로봇 매장 시연 모습</div>
+  <div class="cap">유니트리 상장 첫날<br>시초가 <y>공모가의 7배</y><small>2026년 8월 19일 상하이 · 청약 경쟁률 8,000배 이상</small></div>
+</div>
+<div class="sc" id="r1">
+  <div class="hd"><span class="no">1<small>위</small></span><span class="ti">마라톤 세계기록</span></div>
+  <div class="card"><img id="v1"><div class="cr">영상: China News Service (CC BY 3.0) · 자료화면</div></div>
+  <div id="race">
+    <div class="rr" id="rr0"><div class="rl"><span>로봇 우승 (2026)</span><b style="color:#FFD43B">50:26</b></div><div class="bar"><i style="background:#FFD43B"></i></div></div>
+    <div class="rr" id="rr1"><div class="rl"><span>인간 세계기록</span><b>57:20</b></div><div class="bar"><i style="background:#fff"></i></div></div>
+    <div class="rr" id="rr2"><div class="rl"><span>로봇 우승 (2025)</span><b style="color:#8C94A4">2:40:42</b></div><div class="bar"><i style="background:#5A6272"></i></div></div>
+  </div>
+  <div class="lbl" id="l1">자료화면 · 엔진AI 로봇 달리기 시연</div>
+  <div class="cap" id="c1a">베이징 하프마라톤 21km<br>로봇 우승 기록 <y>50분 26초</y><small>2026년 4월 19일 · 사람과 별도 코스, 자율주행 부문</small></div>
+  <div class="cap" id="c1b">인간 세계기록보다<br><y>6분 54초</y> 빨랐다<small>1년 전 우승 로봇은 2시간 40분 · 결승 직전 난간 충돌만 없었으면 더 빨랐다고</small></div>
+</div>
+<div class="sc" id="s6">
+  <div class="h1">저장해두고 보는</div>
+  <div class="h2">로봇이 인간을 넘은<br>순간 TOP 5</div>
+  <div class="rows">
+    <div class="rw"><div class="d">5위</div><div class="n">도끼파 춤</div><div class="t">사람 댄서와 똑같이 재현</div></div>
+    <div class="rw"><div class="d">4위</div><div class="n">2천만 원대</div><div class="t">휴머노이드 시작 가격</div></div>
+    <div class="rw"><div class="d">3위</div><div class="n">로봇 매장</div><div class="t">자동차처럼 보고 사는 곳</div></div>
+    <div class="rw"><div class="d">2위</div><div class="n">7배</div><div class="t">유니트리 상장 첫날 시초가</div></div>
+    <div class="rw"><div class="d">1위</div><div class="n">50분 26초</div><div class="t">하프마라톤, 인간 기록 경신</div></div>
+  </div>
+  <div class="cta"><div class="q">다음에 로봇한테<br><span class="y">넘어갈 일</span>은 뭘까?</div>
+    <div class="bt"><div>로봇 좋아하는 친구에게 공유</div><div>저장</div></div></div>
+  <div class="src">자료: AP·SCMP·헤럴드경제 등 보도 · 영상: China News Service (CC BY 3.0)</div>
+</div>
+<div id="prog"><div>5위</div><div>4위</div><div>3위</div><div>2위</div><div>1위 ?</div></div>
+<div id="brand">TREND BRIEF</div>
+</div>
+<script>
+const SRC='../out/reel/rsrc/',FPS=30;
+const SEQ={hook:[['h1',54],['h2',78],['h3',28]],r5:[['r5',147]],r4:[['r4a',108],['r4b',54]],r3:[['r3a',97],['r3b',78]],r2:[['r2',186]],r1:[['r1a',72],['r1b',64],['r1c',58]]};
+const IMG={hook:'hv',r5:'v5',r4:'v4',r3:'v3',r2:'v2',r1:'v1'};
+const T={hook:[0,5.2],r5:[5.2,10.0],r4:[10.0,15.3],r3:[15.3,20.5],r2:[20.5,26.6],r1:[26.6,40.4],s6:[40.4,47.6]};
+window.DURATION=47.6;
+const $=s=>document.querySelector(s);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+const eb=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ramp=(t,a,d)=>eo((t-a)/d);
+function frameOf(seq,lt){let f=Math.floor(lt*FPS+1e-6);for(const[n,c]of seq){if(f<c)return SRC+n+'/'+String(f+1).padStart(4,'0')+'.jpg';f-=c}const[n,c]=seq[seq.length-1];return SRC+n+'/'+String(c).padStart(4,'0')+'.jpg'}
+async function setImg(el,src){if(el.getAttribute('src')!==src){el.setAttribute('src',src);try{await el.decode()}catch(e){}}}
+function fadeUp(el,t,a,d=.35,dist=40){const p=ramp(t,a,d);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dist}px)`}
+function win(el,t,a,b,d=.3,dist=40){const pin=ramp(t,a,d),pout=cl((t-(b-.2))/.2);el.style.opacity=pin*(1-pout);el.style.transform=`translateY(${(1-pin)*dist-pout*20}px)`}
+function chapterIn(id,lt){const hd=$(id+' .hd');const ph=eo(lt/.3);hd.style.opacity=ph;hd.style.transform=`translateX(${(1-ph)*-60}px)`;
+  const no=$(id+' .no');const pn=eb((lt-.02)/.35);no.style.transform=`scale(${.2+.8*pn}) rotate(${(1-pn)*-20}deg)`;
+  const c=$(id+' .card');const p=eo((lt-.08)/.4);c.style.opacity=p;c.style.transform=`translateY(${(1-p)*80}px)`;}
+window.render=async function(t){
+  const P=[];
+  for(const[k,[a,b]]of Object.entries(T)){const el=$('#'+k);const on=t>=a&&t<b;el.style.opacity=on?1:0;el.style.display=on?'block':'none';
+    if(on&&SEQ[k])P.push(setImg($('#'+IMG[k]),frameOf(SEQ[k],t-a)));}
+  const ranks=['r5','r4','r3','r2','r1'];
+  $('#prog').style.opacity=t>=T.r5[0]&&t<T.s6[0]?1:0;$('#brand').style.opacity=t>=T.s6[0]?1:0;
+  document.querySelectorAll('#prog div').forEach((e,i)=>{const[a,b]=T[ranks[i]];e.className=t>=a&&t<b?'on':t>=b?'done':'';if(i==4)e.textContent=t>=a?'1위':'1위 ?'});
+  if(t<T.hook[1]){
+    const cuts=[0,1.8,4.4];let c0=0;for(const c of cuts)if(t>=c)c0=c;const cut=t-c0;
+    $('#hv').style.transform=`scale(${1.12-0.06*eo(cut/2)})`;$('#hv').style.filter=`brightness(${1+Math.max(0,1-cut/.12)*0.8})`;
+    const l1=$('#hook .l1'),l2=$('#hook .l2');
+    const p1=ramp(t,0,.18);l1.style.opacity=p1;l1.style.transform=`scale(${1.4-.4*p1})`;
+    const p2=eb((t-.15)/.3);l2.style.opacity=cl((t-.15)/.1);l2.style.transform=`scale(${2.2-1.2*p2})`;
+    const t5=$('#hook .top5');t5.style.opacity=ramp(t,.6,.25);t5.style.transform=`translateX(${(1-ramp(t,.6,.3))*-80}px)`;
+    const ps=eb((t-1.15)/.28);const st=$('#hook .stamp');st.style.opacity=cl((t-1.15)/.06);st.style.transform=`rotate(-12deg) scale(${3-2*ps})`;
+    const pp=eb((t-1.9)/.3);const pl=$('#hook .pill');pl.style.opacity=cl((t-1.9)/.1);pl.style.transform=`translateX(-50%) scale(${(.6+.4*pp)*(1+.04*Math.sin(Math.max(0,t-2.3)*8))})`;
+    $('#hook .tag').style.opacity=ramp(t,.05,.25);
+    const sh=t>1.35?Math.max(0,1-(t-1.35)/.25):0;$('#stage').style.transform=`translate(${Math.sin(t*90)*14*sh}px,${Math.cos(t*77)*10*sh}px)`;
+    $('#hook').style.opacity=1-cl((t-4.95)/.25);
+  } else $('#stage').style.transform='';
+  for(const k of ['r5','r4','r3','r2']){const[a,b]=T[k];if(t>=a&&t<b){const lt=t-a;chapterIn('#'+k,lt);fadeUp($('#'+k+' .lbl'),lt,.3);fadeUp($('#'+k+' .cap'),lt,.45);}}
+  if(t>=T.r1[0]&&t<T.r1[1]){const lt=t-T.r1[0];chapterIn('#r1',lt);
+    const sw=cl((lt-6.2)/.35);const c=$('#r1 .card');c.style.opacity=(+c.style.opacity)*(1-sw);
+    const L=$('#l1');L.style.opacity=ramp(lt,.3,.35)*(1-sw);
+    const R=$('#race');R.style.opacity=sw;R.style.transform=`translateY(${(1-sw)*60}px)`;
+    const W=[50.43/160.7,57.33/160.7,1],A=[6.5,7.3,9.4];
+    W.forEach((w,i)=>{const p=eo((lt-A[i])/.9);$('#rr'+i).style.opacity=cl((lt-A[i]+.15)/.2);$('#rr'+i+' i').style.width=(w*100*p)+'%'});
+    win($('#c1a'),lt,.45,6.3);win($('#c1b'),lt,6.4,99);}
+  if(t>=T.s6[0]){const lt=t-T.s6[0];
+    fadeUp($('#s6 .h1'),lt,0);fadeUp($('#s6 .h2'),lt,.12,.4,60);
+    document.querySelectorAll('#s6 .rw').forEach((e,i)=>{const a=.5+i*.3;const p=eo((lt-a)/.35);e.style.opacity=p;e.style.transform=`translateX(${(1-p)*-80}px)`});
+    const cta=$('#s6 .cta');const pc=eb((lt-2.6)/.4);cta.style.opacity=cl((lt-2.6)/.15);cta.style.transform=`translateY(${(1-pc)*80}px) scale(${.92+.08*pc})`;
+    $('#s6 .src').style.opacity=ramp(lt,3,.4);}
+  await Promise.all(P);
+};
+</script></body></html>

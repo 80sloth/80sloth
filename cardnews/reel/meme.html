@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>2026 밈 결산 릴스</title>
+<style>
+@font-face{font-family:"Pretendard";src:url("../fonts/PretendardVariable.woff2") format("woff2-variations");font-weight:45 920;font-display:block}
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.woff2") format("woff2");font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0D0D12;font-family:"Pretendard",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;color:#fff}
+#st{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0;overflow:hidden;opacity:0}
+.bg img{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 45%}
+.bg .tint{position:absolute;inset:0}
+#shade{position:absolute;inset:0;background:linear-gradient(rgba(8,8,14,.78) 0%,rgba(8,8,14,.35) 24%,rgba(8,8,14,.15) 45%,rgba(8,8,14,.55) 72%,rgba(8,8,14,.9) 100%)}
+#grain{position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+/* header */
+#hd{position:absolute;left:60px;right:60px;top:120px;display:flex;justify-content:space-between;align-items:center;opacity:0}
+#hd .k{display:inline-flex;align-items:center;gap:12px;background:rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.2);padding:10px 22px;border-radius:40px;font-size:28px;font-weight:780;letter-spacing:-.02em}
+#hd .k i{width:13px;height:13px;border-radius:50%;background:#FF4B2B}
+#hd .n{font-family:"Anton";font-size:46px;letter-spacing:.02em}
+#hd .n small{font-size:28px;opacity:.6}
+#rail{position:absolute;left:60px;right:60px;top:206px;height:64px;opacity:0}
+#rail .ln{position:absolute;left:0;right:0;top:31px;height:3px;background:rgba(255,255,255,.25)}
+#rail .fl{position:absolute;left:0;top:31px;height:3px;background:#FFD25E;width:0}
+#rail span{position:absolute;top:0;width:60px;margin-left:-30px;text-align:center;font-family:"Anton";font-size:26px;line-height:64px;color:rgba(255,255,255,.45)}
+#rail span.on{color:#111}
+#rail .dot{position:absolute;top:6px;width:78px;height:52px;margin-left:-39px;border-radius:26px;background:#FFD25E;box-shadow:0 6px 20px rgba(255,210,94,.5)}
+/* big month */
+#mo{position:absolute;left:44px;top:300px;font-family:"Anton";font-size:330px;line-height:1;color:transparent;-webkit-text-stroke:4px rgba(255,255,255,.75);letter-spacing:-.01em;white-space:nowrap;opacity:0}
+#mo small{font-size:96px;-webkit-text-stroke:3px rgba(255,255,255,.75);margin-left:18px;vertical-align:top;position:relative;top:40px}
+/* card */
+.cd{position:absolute;left:70px;top:690px;width:940px;padding:52px 56px 54px;border-radius:52px;background:#FFFDF7;color:#121218;box-shadow:0 40px 90px rgba(0,0,0,.55);transform-origin:50% 60%;opacity:0}
+.cd .ix{display:flex;align-items:center;gap:14px;font-size:30px;font-weight:800;color:#8A8794;letter-spacing:-.02em}
+.cd .ix b{font-family:"Anton";font-weight:400;font-size:40px;color:#FF4B2B;letter-spacing:.01em}
+.cd h2{margin-top:18px;font-size:148px;line-height:1.02;font-weight:920;letter-spacing:-.07em;white-space:nowrap}
+.cd h2.s{font-size:118px}
+.cd h2.xs{font-size:92px;white-space:normal}
+.cd p{margin-top:22px;font-size:46px;font-weight:800;letter-spacing:-.05em;line-height:1.25;color:#2A2A33}
+.cd .ch{display:inline-block;margin-top:30px;background:#FF4B2B;color:#fff;font-size:36px;font-weight:860;letter-spacing:-.04em;padding:13px 26px;border-radius:40px}
+.cd .stk{position:absolute;right:-26px;top:-46px;transform:rotate(9deg);background:#FFD25E;color:#111;font-size:34px;font-weight:900;letter-spacing:-.04em;padding:14px 24px;border-radius:18px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+#streak{position:absolute;left:0;top:600px;width:1080px;height:760px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.9) 50%,rgba(255,255,255,0));opacity:0;mix-blend-mode:screen}
+/* hook */
+#hook{position:absolute;inset:0;opacity:0}
+#hook .y{position:absolute;left:52px;top:290px;font-family:"Anton";font-size:300px;line-height:1;color:#FFD25E;letter-spacing:-.01em;text-shadow:0 10px 40px rgba(0,0,0,.5)}
+#hook .t1{position:absolute;left:60px;top:620px;font-size:118px;font-weight:920;letter-spacing:-.07em;line-height:1.05;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#hook .t1 em{font-style:normal;background:#FF4B2B;padding:0 18px;border-radius:18px}
+#hook .slot{position:absolute;left:60px;right:60px;top:900px;height:200px;border-radius:40px;background:#FFFDF7;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#hook .slot div{position:absolute;left:0;right:0;height:200px;line-height:200px;text-align:center;font-size:108px;font-weight:920;color:#121218;letter-spacing:-.07em}
+#hook .q{position:absolute;left:60px;top:1150px;font-size:64px;font-weight:880;letter-spacing:-.05em;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+#hook .q b{color:#FFD25E}
+/* outro */
+#out{position:absolute;inset:0;opacity:0}
+#out .k{position:absolute;left:60px;top:470px;font-size:52px;font-weight:860;letter-spacing:-.05em}
+#out .big{position:absolute;left:44px;top:540px;font-family:"Anton";font-size:420px;line-height:1;color:#FFD25E;text-shadow:0 10px 40px rgba(0,0,0,.4)}
+#out .big small{font-family:"Pretendard";font-weight:920;font-size:170px;letter-spacing:-.06em;color:#fff;margin-left:10px}
+#out .s{position:absolute;left:60px;right:60px;top:1000px;font-size:58px;font-weight:880;letter-spacing:-.055em;line-height:1.25}
+#out .s em{font-style:normal;color:#0D0D12;background:#FFD25E;padding:0 12px;border-radius:12px}
+#out .bars{position:absolute;left:60px;right:60px;top:1290px;height:220px;display:flex;align-items:flex-end;gap:40px}
+#out .bars em{position:absolute;left:0;right:0;top:-58px;text-align:center;font-style:normal;font-size:44px;font-weight:900;letter-spacing:-.04em}
+#out .h{position:absolute;left:60px;top:1580px;font-size:24px;color:rgba(255,255,255,.55)}
+#out .bars i{flex:1;background:#FF4B2B;border-radius:12px 12px 0 0;position:relative}
+#out .bars i span{position:absolute;left:0;right:0;bottom:-50px;text-align:center;font-size:32px;font-weight:760;color:rgba(255,255,255,.75);font-style:normal}
+/* end */
+#end{position:absolute;inset:0;opacity:0}
+#end .bgc{position:absolute;inset:0;background:rgba(10,10,16,.82);backdrop-filter:blur(10px)}
+#end .tag{position:absolute;left:0;right:0;top:250px;text-align:center}
+#end .tag span{display:inline-block;background:#FF4B2B;font-size:32px;font-weight:860;padding:10px 26px;border-radius:40px;letter-spacing:-.03em}
+#end h3{position:absolute;left:0;right:0;top:320px;text-align:center;font-size:92px;font-weight:920;letter-spacing:-.065em}
+#end h3 em{font-style:normal;color:#FFD25E}
+#end .grid{position:absolute;left:70px;right:70px;top:470px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#end .grid div{background:#FFFDF7;color:#121218;border-radius:22px;padding:20px 24px;font-size:40px;font-weight:880;letter-spacing:-.055em;display:flex;align-items:center;gap:16px;white-space:nowrap}
+#end .grid b{font-family:"Anton";font-weight:400;font-size:28px;color:#fff;background:#121218;border-radius:10px;padding:4px 10px;letter-spacing:.02em}
+#end .q{position:absolute;left:70px;right:70px;top:1140px;text-align:center;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:22px;padding:22px;font-size:46px;font-weight:860;letter-spacing:-.05em}
+#end .q em{font-style:normal;color:#FFD25E}
+#end .bt{position:absolute;left:0;right:0;top:1290px;display:flex;justify-content:center;gap:18px}
+#end .bt div{font-size:32px;font-weight:800;padding:16px 28px;border-radius:50px;background:#fff;color:#111}
+#end .bt div+div{background:#FF3B3B;color:#fff}
+#end .fol{position:absolute;left:0;right:0;top:1400px;text-align:center;opacity:0}
+#end .fol span{display:inline-flex;align-items:center;gap:18px;background:#fff;color:#111;font-size:40px;font-weight:860;letter-spacing:-.04em;padding:14px 14px 14px 18px;border-radius:60px;box-shadow:0 12px 36px rgba(0,0,0,.5)}
+#end .fol .av{font-style:normal;width:84px;height:84px;border-radius:50%;background:#1F3B2C;color:#EADFC4;font-family:Georgia,serif;font-weight:700;font-size:23px;line-height:.92;display:flex;align-items:center;justify-content:center;text-align:left;letter-spacing:-.03em;box-shadow:0 0 0 4px #fff,0 0 0 7px #1F3B2C}
+#end .fol u{text-decoration:none;display:flex;flex-direction:column;text-align:left;line-height:1.1}
+#end .fol strong{font-size:40px;font-weight:880}
+#end .fol small{font-size:24px;font-weight:700;color:#555}
+#end .fol b{background:#FF3B3B;color:#fff;padding:12px 26px;border-radius:50px;font-size:42px}
+#end .src{position:absolute;left:70px;right:70px;top:1560px;font-size:22px;color:rgba(255,255,255,.55);text-align:center;line-height:1.5}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head><body>
+<div id="st">
+  <div id="bgs"></div><div id="shade"></div><div id="grain"></div>
+  <div id="hook"><div class="y">2026</div><div class="t1">올해 한국 휩쓴<br><em>밈 10개</em></div><div class="slot" id="slot"></div><div class="q">몇 개나 알아? <b>👀</b></div></div>
+  <div id="hd"><span class="k"><i></i>2026 MEME RECAP · now.whys</span><span class="n" id="cnt">01<small>/10</small></span></div>
+  <div id="rail"><div class="ln"></div><div class="fl" id="fl"></div><div class="dot" id="dot"></div></div>
+  <div id="mo"></div>
+  <div id="cards"></div>
+  <div id="streak"></div>
+  <div id="out"><div class="k">올해 밈의 공통점?</div><div class="big">2<small>주</small></div>
+    <div class="s">두쫀쿠도 <em>2주 만에</em> 식었다<br>밈 수명은 점점 짧아지는 중</div>
+    <div class="bars" id="bars"></div><div class="h">관심이 식기까지 걸린 시간 (이투데이 보도 기준)</div></div>
+  <div id="end"><div class="bgc"></div><div class="tag"><span>저장해 두고 보는</span></div><h3><em>2026</em> 밈 결산</h3><div class="grid" id="grid"></div>
+    <div class="q">10개 중 몇 개 알았어? <em>댓글로 👇</em></div>
+    <div class="bt"><div>친구에게 공유</div><div>저장</div></div>
+    <div class="fol"><span><i class="av">now.<br>whys</i><u><strong>now.whys</strong><small>지금 뜨는 소식, 가장 먼저</small></u><b>＋ 팔로우</b></span></div>
+    <div class="src">영상: Wikimedia Commons (CC BY·CC BY-SA, 작가 표기는 캡션), NASA (Public domain)<br>밈 시기는 2026년 커뮤니티·보도 기준</div></div>
+  <div id="flash"></div>
+</div>
+<script>
+const SRC='../out/reel/memesrc/',FPS=30;
+const $=s=>document.querySelector(s);
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},
+ ebk=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const MONTHS=['J','F','M','A','M','J','J','A','S','O','N','D'];
+// cards: month index (0-based), month label, name, size class, meaning, chip, sticker, bg clip
+const C=[
+ [0,'JAN','두쫀쿠','','두바이 쫀득쿠키 오픈런','줄 서서 사는 쿠키','🍪 디저트','cookie'],
+ [2,'MAR','상하이 버터떡','s','‘넥스트 두쫀쿠’ 바통 터치','디저트 유행, 점점 짧게','🧈 디저트','mochi'],
+ [5,'JUN','거제 야호~','s','리센느 유행어 “거제 안녕~”','리센느 빵 60만 개','🎤 유행어','geoje'],
+ [6,'JUL','야르!','','기분 좋을 때 감탄사','꺄르 → 할렐야루까지','✨ 감탄사','street'],
+ [7,'AUG','삐바삐','','삐에로 바이 삐에로','삐에로 남친 고민글에서 시작','🤡 커뮤니티','oreo'],
+ [8,'SEP','가로등 신사','s','롯데월드 퍼레이드 캐릭터','‘인외’ 캐릭터 앓이','🎡 놀이공원','city'],
+ [9,'OCT','늙크크 vs 영크크','xs','세대 감성 구분법','‘밤티’·‘느좋’과 함께','👵 세대','old'],
+ [9,'OCT','느리구나,<br>쓰러지는 것조차','xs','블리치 대사 × 소방관 유튜버','화재 대피 영상 제목으로 부활','🔥 명대사','slow'],
+ [10,'NOV','이모찌','','“안냥~ 이거 내 이모찌야”','포즈 + 자기소개 밈','📱 숏폼','phone'],
+ [10,'NOV','모깅','','압도하다 (mogging)','콜린스 올해의 단어 · 사용량 210%↑','📖 올해의 단어','sky'],
+];
+const VD=[3.214,4.311,2.178,2.745,1.717,2.936,2.855,3.740,4.431,1.319,3.763,3.985,5.444];
+const SC=[];let t=0;
+SC.push({id:'hook',t0:0,t1:3.9});t=3.9;
+C.forEach((c,i)=>{const d=Math.max(2.4,VD[i+1]+0.6);SC.push({id:'c'+i,i,t0:t,t1:t+d});t+=d;});
+SC.push({id:'out',t0:t,t1:t+Math.max(4.4,VD[11]+.7)});t=SC[SC.length-1].t1;
+SC.push({id:'end',t0:t,t1:t+VD[12]+1.3});t=SC[SC.length-1].t1;
+window.DURATION=t;window.SCN=SC;
+// background clips
+const BGN={hook:['seoul',140],out:['globe',150],end:['globe2',220]};
+C.forEach((c,i)=>BGN['c'+i]=[c[7],Math.ceil((SC[i+1].t1-SC[i+1].t0+.5)*FPS)]);
+const bgs=$('#bgs'),BG={};
+for(const k in BGN){const d=document.createElement('div');d.className='bg';d.innerHTML='<img><div class="tint"></div>';bgs.appendChild(d);BG[k]=d;}
+// rail
+const rail=$('#rail');MONTHS.forEach((m,i)=>{const s=document.createElement('span');s.textContent=m;s.style.left=(i/11*100)+'%';rail.appendChild(s)});
+// cards
+const cards=$('#cards');
+C.forEach((c,i)=>{const d=document.createElement('div');d.className='cd';d.innerHTML=`<div class="stk">${c[6]}</div><div class="ix"><b>${String(i+1).padStart(2,'0')}</b>2026 · ${c[1]}</div><h2 class="${c[3]}">${c[2]}</h2><p>${c[4]}</p><span class="ch">${c[5]}</span>`;cards.appendChild(d)});
+// slot names
+const slot=$('#slot');const SN=['두쫀쿠','버터떡','거제 야호~','야르!','삐바삐','가로등 신사','영크크','이모찌','모깅','?'];
+SN.forEach(n=>{const d=document.createElement('div');d.textContent=n;slot.appendChild(d)});
+// bars (meme lifetime shrinking)
+const bars=$('#bars');[['크로플 (2020)','5개월',1],['두쫀쿠 (2026)','2주',.093]].forEach(([y,v,h])=>{const i=document.createElement('i');i.dataset.h=h;i.innerHTML=`<em>${v}</em><span>${y}</span>`;bars.appendChild(i)});
+// end grid
+$('#grid').innerHTML=C.map((c,i)=>`<div><b>${String(i+1).padStart(2,'0')}</b>${c[2].replace('<br>',' ').replace(',','').replace('느리구나 쓰러지는 것조차','느리구나…')}</div>`).join('');
+function frame(k,lt){const [n,max]=BGN[k];const f=Math.max(1,Math.min(max,1+Math.floor(lt*FPS)));return SRC+n+'/'+String(f).padStart(4,'0')+'.jpg'}
+window.render=async function(T){
+  const sc=SC.find(s=>T>=s.t0&&T<s.t1)||SC[SC.length-1];const lt=T-sc.t0,D=sc.t1-sc.t0;
+  // backgrounds: current + whip
+  const wait=[];
+  for(const k in BG){const e=BG[k];if(k!==sc.id){e.style.opacity=0;continue}
+    const img=e.querySelector('img');const src=frame(k,lt);if(img.getAttribute('src')!==src){img.src=src;wait.push(img.decode().catch(()=>{}))}
+    const z=1.04+.06*(lt/D);const wx=sc.id[0]==='c'?(1-eo(lt/.35))*260:0;
+    img.style.transform=`translateX(${wx}px) scale(${z})`;img.style.filter=sc.id==='end'?'blur(6px) brightness(.6)':'brightness(.78) saturate(1.1)';e.style.opacity=sc.id[0]==='c'?cl(lt/.12):cl(lt/.2);}
+  // hook
+  const hk=$('#hook');hk.style.opacity=sc.id==='hook'?1:0;
+  if(sc.id==='hook'){
+    const y=hk.querySelector('.y');const p=ebk(lt/.45);y.style.transform=`scale(${1.6-.6*p})`;y.style.transformOrigin='0 50%';y.style.opacity=cl(lt/.1);
+    const t1=hk.querySelector('.t1');t1.style.opacity=cl((lt-.35)/.15);t1.style.transform=`translateY(${(1-eo((lt-.35)/.35))*80}px)`;
+    const sl=hk.querySelector('.slot');sl.style.opacity=cl((lt-.8)/.15);sl.style.transform=`scale(${.85+.15*ebk((lt-.8)/.35)})`;
+    // slot spin: accelerate through names, land on '?'
+    const prog=cl((lt-.9)/2.4),pos=(1-Math.pow(1-prog,2.2))*(SN.length-1);
+    [...sl.children].forEach((d,i)=>{d.style.transform=`translateY(${(i-pos)*200}px)`;d.style.filter=prog<1&&prog>0?`blur(${Math.min(6,Math.abs(Math.sin(pos*Math.PI))*0+ (1-prog)*5)}px)`:'none'});
+    const q=hk.querySelector('.q');q.style.opacity=cl((lt-3.0)/.15);q.style.transform=`scale(${.8+.2*ebk((lt-3)/.3)})`;q.style.transformOrigin='0 50%';
+  }
+  // header/rail/month
+  const inC=sc.id[0]==='c';const hd=$('#hd'),rl=$('#rail'),mo=$('#mo');
+  hd.style.opacity=rl.style.opacity=inC?1:0;mo.style.opacity=inC?1:0;
+  document.querySelectorAll('.cd').forEach(e=>e.style.opacity=0);
+  if(inC){const i=sc.i,c=C[i];const prev=i>0?C[i-1][0]:-1;
+    const mp=eio(lt/.4);const m=prev<0?c[0]:prev+(c[0]-prev)*mp;
+    $('#dot').style.left=(m/11*100)+'%';$('#fl').style.width=(m/11*100)+'%';
+    rl.querySelectorAll('span').forEach((s,j)=>s.className=Math.abs(j-m)<.5?'on':'');
+    $('#cnt').innerHTML=String(i+1).padStart(2,'0')+'<small>/10</small>';
+    mo.innerHTML=String(c[0]+1).padStart(2,'0')+'<small>'+c[1]+'</small>';mo.style.transform=`translateX(${(1-eo(lt/.4))*-300}px)`;mo.style.opacity=cl(lt/.2)*.9;
+    const e=cards.children[i];e.style.opacity=1;
+    const pin=ebk((lt-.05)/.42),out=eio((lt-(D-.22))/.22);
+    const x=(1-pin)*1250-out*1350,r=(1-pin)*14-out*10,s=.9+.1*cl(pin);
+    e.style.transform=`translateX(${x}px) rotate(${r}deg) scale(${s})`;
+    e.style.filter=(pin<.98||out>0)?`blur(${Math.min(14,(1-cl(pin))*14+out*14)}px)`:'none';
+    const st=e.querySelector('.stk');st.style.transform=`rotate(9deg) scale(${ebk((lt-.35)/.3)})`;
+    const ch=e.querySelector('.ch');ch.style.opacity=cl((lt-.55)/.12);ch.style.transform=`translateY(${(1-eo((lt-.55)/.3))*30}px)`;
+    $('#streak').style.opacity=Math.max(0,1-lt/.18)*.55;}
+  else $('#streak').style.opacity=0;
+  // outro
+  const ou=$('#out');ou.style.opacity=sc.id==='out'?1:0;
+  if(sc.id==='out'){ou.querySelector('.k').style.opacity=cl(lt/.2);const b=ou.querySelector('.big');b.style.transform=`scale(${1.5-.5*ebk((lt-.15)/.45)})`;b.style.transformOrigin='0 60%';b.style.opacity=cl((lt-.15)/.1);
+    ou.querySelector('.s').style.opacity=cl((lt-.8)/.2);
+    [...bars.children].forEach((e,j)=>{const p=eo((lt-1.4-j*.18)/.5);e.style.height=(+e.dataset.h*220*p)+'px';e.style.background=j===1?'#FFD25E':'#FF4B2B';e.querySelector('em').style.opacity=cl((lt-1.6-j*.18)/.2)});}
+  // end
+  const en=$('#end');en.style.opacity=sc.id==='end'?1:0;
+  if(sc.id==='end'){en.querySelector('h3').style.opacity=cl(lt/.15);en.querySelector('h3').style.transform=`scale(${.75+.25*ebk(lt/.4)})`;
+    [...$('#grid').children].forEach((e,j)=>{const a=.25+j*.08,q=ebk((lt-a)/.35);e.style.opacity=cl((lt-a)/.1);e.style.transform=`translateY(${(1-q)*60}px)`});
+    en.querySelector('.q').style.opacity=cl((lt-1.3)/.25);const bt=en.querySelector('.bt');bt.style.opacity=cl((lt-1.7)/.15);bt.style.transform=`scale(${.8+.2*ebk((lt-1.7)/.35)})`;
+    const fo=en.querySelector('.fol');const fs=FOL;const pq=ebk((lt-fs)/.4);fo.style.opacity=cl((lt-fs)/.12);fo.style.transform=`translateY(${(1-pq)*60}px) scale(${(.8+.2*pq)*(1+.04*Math.sin(Math.max(0,lt-fs-.5)*7))})`;}
+  // flash on scene starts
+  const fl=$('#flash');fl.style.opacity=(sc.id==='out'||sc.id==='c0')?Math.max(0,.7-lt/.2*.7):0;
+  await Promise.all(wait);
+};
+let FOL=3.3;
+</script></body></html>

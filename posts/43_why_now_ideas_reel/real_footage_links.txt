@@ -1,0 +1,9 @@
+실제 영상 후보 (허락받고 교체할 장면 / 3초씩 화면녹화로 보내주면 교체)
+01 노르웨이 자전거 엘리베이터: https://www.youtube.com/watch?v=JgOlnAx3WyU | https://www.youtube.com/watch?v=rlf-bJZa2-8 | https://www.youtube.com/shorts/GT0Zr2BTLAc
+02 일본 물탱크 세면대: https://www.youtube.com/watch?v=v8l_rwl2wq8 | https://www.youtube.com/watch?v=b_OUtsGYFB4
+03 싱가포르 Green Man+: https://www.youtube.com/watch?v=0ytbRa0gLOg (LTA 공식) | https://www.youtube.com/watch?v=Rm3gt1JDi18
+04 독일 Pfandring: https://www.youtube.com/watch?v=A-jfz4YkaKY
+05 네덜란드 무료 선크림: https://www.youtube.com/watch?v=SsHD1r_JO1s | https://www.youtube.com/watch?v=Y-MSEQOQog8
+06 일본 재난 자판기: https://www.youtube.com/shorts/jIldGet_R88
+07 덴마크 자전거 발받침: (유튜브 검색 결과 없음 - 인스타 #copenhagenfootrest 등 확인 필요)
+현재 v1은 Pexels 무료 대체 영상 + 무료 AI 목소리(SunHi).
